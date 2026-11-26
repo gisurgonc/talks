@@ -1,0 +1,135 @@
+---
+title: "Anal neoplasms"
+format: 
+  revealjs:
+    slide-number: c/t
+    width: 1600
+    height: 900
+    logo: "atriumlogo.jpg"
+    footer: "[GI Surgical Oncology Talks](https://gisurgonc.github.io/talks/)"
+    #css: ["theme/theme.css"]
+    theme: default
+      
+    echo: false
+editor: visual
+---
+
+
+## Anal Cancer Learning Objectives
+
+By the end of this lecture, the resident should be able to:
+1.	Describe the epidemiology of anal squamous cell carcinoma and the central etiologic role of HPV.
+2.	Identify high-risk populations and the rationale for anal precancer screening.
+3.	Outline the diagnostic workup and AJCC staging of anal cancer.
+4.	Explain why definitive chemoradiation — not radical surgery — is the standard of care, and recount the historical shift initiated by the Nigro protocol.
+5.	Define the surgeon's role: local excision for select anal margin lesions, and salvage abdominoperineal resection (APR) for persistent/recurrent disease.
+6.	Summarize management of persistent, recurrent, and metastatic disease, including the emerging role of immunotherapy.
+
+## Epidemiology and Etiology
+Anal cancer is uncommon but rising. It represents roughly 0.5% of all cancers, yet age-adjusted incidence has increased approximately 2.2% per year over the last decade (Kim et al., Lancet Oncology, 2025). Squamous cell carcinoma (SCC) is by far the most common histology (>90%), and it is a distinct disease from rectal adenocarcinoma — a distinction that dictates entirely different treatment (Tchelebi et al., CA: A Cancer Journal for Clinicians, 2022). Women are affected more often than men in the overall population (ASCRS, Stewart et al., Diseases of the Colon & Rectum, 2018).
+HPV is the primary cause. High-risk HPV, particularly HPV-16 and HPV-18, is identified in roughly 90–95% of anal SCC, making this a largely preventable, sexually transmitted malignancy analogous to cervical cancer (Russell et al., Diagnostic Cytopathology, 2026; Lin et al., Lancet Infectious Diseases, 2018). Carcinogenesis proceeds through a precursor high-grade squamous intraepithelial lesion (HSIL, formerly AIN 2/3).
+High-risk populations (Clifford et al., International Journal of Cancer, 2021; NCCN Cancer in People with HIV, 2025):
+•	People living with HIV — highest risk; HIV-positive MSM have incidence ~85/100,000 person-years (vs ~1.5–1.9/100,000 in the general population). PWH carry an approximately 15- to 20-fold increased risk overall.
+•	Men who have sex with men (independent of HIV status).
+•	Women with prior HPV-related gynecologic dysplasia/cancer (vulvar > cervical/vaginal risk).
+•	Solid organ transplant recipients and chronically immunosuppressed patients.
+•	Additional cofactors: cigarette smoking, receptive anal intercourse, multiple sexual partners, and other HPV-related disease.
+Key teaching point: A high index of suspicion is warranted in high-risk patients with "hemorrhoidal" symptoms — diagnostic delay is common because symptoms are attributed to benign anorectal disease (ASCRS, Stewart et al., 2018).
+
+## Anatomy and Definitions
+•	Anal canal: ~3–5 cm long, extending from the palpable upper border of the anal sphincter/puborectalis (anorectal ring) to the anal verge (NCCN Anal Carcinoma, v2.2026).
+•	Perianal (anal margin): skin within a 5-cm radius of the squamous mucocutaneous junction (anal verge). This distinction matters because select early anal margin cancers can be treated with local excision, whereas anal canal cancers are treated with chemoradiation (NCCN Anal Carcinoma, v2.2026).
+
+## Screening and Precancerous Lesions (HSIL)
+HSIL is the precursor to invasive SCC. The landmark ANCHOR trial (Palefsky et al., New England Journal of Medicine, 2022) demonstrated that treating anal HSIL in people with HIV reduced progression to anal cancer by approximately 57%, transforming screening from a debated practice into an evidence-based intervention.
+Screening (per NCCN Cancer in People with HIV, 2025, citing IANS and DHHS guidance): annual screening for MSM and transgender women with HIV aged ≥35 years, and other PWH aged ≥45 years. Modalities include digital anorectal examination (DARE), anal cytology, and high-risk HPV testing, with high-resolution anoscopy (HRA) as the diagnostic gold standard for identifying and biopsying HSIL. HSIL treatment options include topical therapy (fluorouracil, imiquimod), ablation (electrocautery), and excision.
+
+## Clinical Presentation and Workup
+Presentation: Bleeding and pain occur in about half of patients; others report a mass, pruritus, or foreign-body sensation. Up to 20% are asymptomatic. Inguinal pain may signal nodal metastasis (ASCRS, Stewart et al., 2018).
+Workup (NCCN Anal Carcinoma, v2.2026):
+•	Biopsy to confirm SCC histology (melanoma and adenocarcinoma follow different guidelines).
+•	Digital rectal examination (DRE) and anoscopy to define size, location, and sphincter/adjacent-organ involvement.
+•	Inguinal node evaluation; biopsy or FNA of suspicious nodes.
+•	CT chest/abdomen (IV + oral contrast) plus pelvic CT or MRI (MRI preferred for locoregional detail).
+•	Consider FDG-PET/CT or PET/MRI (does not replace diagnostic CT; useful for nodal and metastatic assessment).
+•	HIV testing if status unknown.
+•	Gynecologic exam including cervical cancer screening.
+•	Fertility risk discussion/counseling in appropriate patients.
+Practical note: Because pelvic radiation is central to treatment, counsel patients pre-treatment on sperm/ova banking and, in women, vaginal dilator use to prevent stenosis (ASCRS, Stewart et al., 2018).
+
+## AJCC Staging (9th edition, 2022)
+T category is defined by tumor size (a key exam-relevant point):
+•	T1: ≤2 cm
+•	T2: >2 cm to ≤5 cm
+•	T3: >5 cm
+•	T4: any size invading adjacent organ(s) (vagina, urethra, bladder) — note that invasion of sphincter, rectal wall, or perianal skin does NOT constitute T4.
+Nodal (N1) disease is subclassified by nodal location (N1a: inguinal, mesorectal, superior rectal, internal iliac, or obturator; N1b: external iliac; N1c: external iliac plus any N1a).
+Stage grouping ranges from Stage I (T1N0M0) through Stage IIIC (T4N1M0), with Stage IV defined by any M1 disease (NCCN Anal Carcinoma, AJCC TNM, v2.2026). Approximately 50% present with localized node-negative disease, one-third with nodal disease, and only 10–15% with distant metastases (ASCRS, Stewart et al., 2018).
+
+## The Nigro Protocol and the Shift to Organ Preservation
+Before the 1970s, anal SCC was treated with APR and permanent colostomy, yielding 5-year survival of only ~40–70% with significant morbidity (Tchelebi et al., 2022).
+In 1974, Norman Nigro at Wayne State University introduced preoperative chemoradiation — 5-fluorouracil (5-FU) plus mitomycin-C (MMC) with concurrent radiation — intended to precede APR. The first patients achieved pathologic complete responses, and it became clear that surgery could often be avoided altogether (Nigro et al., Diseases of the Colon & Rectum, 1974; Dee et al., Cancers, 2021). This launched the modern paradigm of sphincter-preserving definitive chemoradiation.
+Randomized trials cemented chemoradiation as standard:
+•	UKCCCR ACT I: chemoradiation reduced local failure (36% vs 59%) vs radiotherapy alone (UKCCCR Working Party, Lancet, 1996).
+•	EORTC: higher complete response (80% vs 54%) and improved colostomy-free/progression-free survival with chemoradiation vs radiotherapy alone (Bartelink et al., Journal of Clinical Oncology, 1997).
+•	Mitomycin is essential: substituting or omitting it worsens outcomes (Tchelebi et al., 2022).
+•	ACT II: MMC/5-FU and cisplatin/5-FU produced comparable complete response (~90%); maintenance chemotherapy provided no benefit (James et al., Lancet Oncology, 2013).
+
+## Primary Treatment by Clinical Scenario (NCCN v2.2026)
+Anal canal SCC (locoregional disease): Definitive concurrent chemoradiation.
+•	Preferred: Fluorouracil/mitomycin + RT, or Capecitabine/mitomycin + RT.
+•	Other recommended: Cisplatin/fluorouracil + RT (category 2B).
+Standard chemoradiation dosing (NCCN v2.2026):
+•	Continuous-infusion 5-FU 1000 mg/m²/day IV on days 1–4 and 29–32, plus MMC 10 mg/m² IV bolus on days 1 and 29 (capped at 20 mg); or MMC 12 mg/m² on day 1 only.
+•	Capecitabine alternative: 825 mg/m² PO BID on radiation days, with MMC as above.
+Radiation: IMRT is standard (favorable toxicity vs 3D-conformal). A typical shrinking-field approach delivers 30.6 Gy to low-risk elective nodal volume, up to 45 Gy to high-risk nodal volume, with boost to gross disease for total doses of ~50.4–59.4 Gy depending on T/N stage; the RTOG-0529 simultaneous integrated boost regimen is an alternative (NCCN Principles of Radiation Therapy, v2.2026).
+Perianal (anal margin) SCC:
+•	T1N0, well/moderately differentiated (or select T2N0 not involving the sphincter): local excision with 1-cm margins is appropriate. If margins are adequate → observe; if inadequate → re-excision (preferred) or local RT ± chemotherapy.
+•	T1N0 poorly differentiated, T2–T4, or any node-positive disease: treat as anal canal cancer with chemoradiation.
+Superficially invasive SCC (SISCCA): Often found incidentally in hemorrhoid/skin-tag/condyloma specimens. If margins are histologically negative, local excision alone with structured surveillance may be adequate in carefully selected patients (NCCN Principles of Surgery, v2.2026).
+Key teaching point: Response to chemoradiation can be slow — tumor regression may continue up to 26 weeks (6 months) after completing treatment. Do not rush to biopsy or salvage surgery in a responding patient without progression (James et al., ACT II, Lancet Oncology, 2013; NCCN v2.2026).
+
+8. The Surgeon's Role: Salvage Surgery
+APR is now reserved for persistent or recurrent locoregional disease, not primary treatment. Roughly 20–30% of patients develop persistent or recurrent disease after definitive chemoradiation (ASCRS, Stewart et al., 2018; Valadão et al., Journal of Surgical Oncology, 2024).
+Definitions:
+•	Persistent disease: biopsy-proven residual cancer that has not disappeared, generally assessed after allowing up to ~6 months for regression.
+•	Recurrent disease: disease appearing after a documented complete response and a disease-free interval (≥6 months).
+Principles of salvage APR (NCCN Principles of Surgery, v2.2026):
+•	Biopsy-confirm before proceeding.
+•	APR follows principles similar to distal rectal cancer, incorporating total mesorectal excision (TME), but often requires wider lateral perianal margins.
+•	The irradiated perineum heals poorly — strongly consider myocutaneous flap reconstruction (e.g., vertical rectus abdominis or gracilis) to reduce perineal wound complications.
+•	For isolated inguinal recurrence after prior groin radiation, consider inguinal node dissection (with or without APR).
+•	Consider a trial of immunotherapy before APR in selected cases (category 2B) — some patients respond and avoid surgery.
+Outcomes and morbidity of salvage APR:
+•	Pooled 5-year overall survival ~46%, with 2-year OS ~68%; R0 resection achieved in ~80% (Belfort et al., Colorectal Disease, 2026; Naessens et al., FFCD-ANABASE, European Journal of Surgical Oncology, 2025).
+•	R0 resection is the single most important prognostic factor. Positive margins, nodal disease, and lymphovascular invasion predict poor survival (Valadão et al., 2024; Naessens et al., 2025).
+•	Morbidity is substantial: overall complications ~50–83%, major (Clavien-Dindo ≥III) ~28–52%; 30-day mortality is low (~1%) (Belfort et al., 2026; Naessens et al., 2025).
+Emerging data — local excision vs APR: A large NCDB propensity-matched analysis found higher 5-year overall survival after local excision than APR (75% vs 46%) with lower 90-day mortality, despite higher positive-margin rates — likely reflecting selection of lower-burden disease (Burns et al., Surgery, 2026). This should be interpreted cautiously; APR remains the standard salvage operation for resectable locoregional failure with the goal of R0 resection (NCCN v2.2026).
+
+9. Persistent, Recurrent, and Metastatic Disease
+Initial follow-up: Re-evaluate at 8–12 weeks post-treatment with exam and DRE (NCCN Anal Carcinoma ANAL-3, v2.2026).
+•	Complete remission → surveillance.
+•	Persistent or progressive disease → restage; biopsy-confirm; serial exams for persistent disease given the potential for continued regression.
+Locoregional recurrence: Salvage APR (+ groin dissection if inguinal nodes positive). Isolated inguinal recurrence: definitive RT if feasible (preferred), or carboplatin/paclitaxel + retifanlimab, or groin dissection.
+Metastatic / unresectable disease — systemic therapy:
+•	First-line: platinum/taxane chemotherapy. Carboplatin + paclitaxel became standard based on the phase II InterAACT trial (superior tolerability vs cisplatin/5-FU) (Rao et al., Lancet, 2025).
+•	POD1UM-303/InterAACT-2 (phase III): adding the anti-PD-1 antibody retifanlimab to carboplatin/paclitaxel improved outcomes, establishing chemo-immunotherapy as a new first-line standard for advanced SCAC (Rao et al., Lancet, 2025).
+•	Checkpoint inhibitors (retifanlimab, nivolumab, pembrolizumab, and others) are options in the recurrent/metastatic and platinum-refractory settings.
+
+10. Surveillance After Complete Remission (NCCN v2.2026)
+•	DRE every 3–6 months for 5 years.
+•	Inguinal node palpation every 3–6 months for 5 years.
+•	Anoscopy every 6–12 months for 3 years.
+•	Chest/abdomen/pelvis CT with contrast (or chest CT plus abdomen/pelvis MRI) annually for 3 years in stage II–III disease.
+•	FDG-PET/CT is not indicated for routine surveillance.
+
+11. Special Population: HIV
+Anal cancer in people with HIV should be co-managed by oncology and HIV specialists. Treatment should not be modified solely on the basis of HIV status; well-controlled patients (e.g., CD4 ≥200) tolerate standard chemoradiation with outcomes comparable to HIV-negative patients (ASCRS, Stewart et al., 2018; NCCN Cancer in People with HIV, 2025). PWH may take longer to achieve complete response, so allow additional time before declaring persistent disease. Checkpoint inhibitors appear generally safe and effective in PWH with specific monitoring considerations.
+
+12. Take-Home Points
+1.	Anal SCC is an HPV-driven, rising, and largely preventable cancer; maintain suspicion in high-risk patients with anorectal symptoms.
+2.	Definitive chemoradiation (5-FU/mitomycin + RT — the Nigro legacy) is the standard of care and preserves the sphincter in most patients.
+3.	Surgery is a limited but critical role: local excision for select early anal margin/SISCCA lesions, and salvage APR for persistent/recurrent disease.
+4.	Allow slow responders time (up to ~6 months) before invoking salvage surgery.
+5.	In salvage APR, R0 resection drives survival; plan for flap reconstruction of the irradiated perineum.
+6.	Chemo-immunotherapy (carboplatin/paclitaxel + retifanlimab) is now first-line for advanced disease.
