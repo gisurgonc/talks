@@ -69,13 +69,13 @@ Laparoscopy prior to HIPEC. Exclusions for HIPEC:
 
 ## HIPEC for T4 tumors
 
-HIPECT4 trial shows improvement in local control with HIPEC but no change in DFS or OS ::::: columns ::: {.column width="50%"} Origin with bowel wall stomach- small intestine - colon - esophagus :::
+HIPECT4 trial shows improvement in local control with HIPEC but no change in DFS or OS \::::::: columns \::: {.column width="50%"} Origin with bowel wall stomach- small intestine - colon - esophagus \:::
 
 ::: {.column width="50%"}
 Tyrosine kinase gain of function mutations - KIT2 - PDGRFA3 Genetic inactivation - NF14 - succinate dehydrogenase (SDH)
 :::
 
-:::::
+\:::::::
 
 ::: aside
 [@shaheen2277]

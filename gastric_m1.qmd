@@ -1,0 +1,123 @@
+---
+title: "Gastric Cancer Stage IV"
+format: 
+  revealjs:
+    slide-number: c/t
+    width: 1600
+    height: 900
+    logo: "atriumlogo.jpg"
+    footer: "[GI Surgical Oncology Talks](https://gisurgonc.github.io/talks/)"
+    css: "lci_styles.css"
+    theme: [simple, lci.scss]
+    echo: false
+  #nanotes_pdf: default
+  pdf:
+    includes:
+      in-header: "preamble.tex"
+  #pptx: 
+    #reference-doc: talks.pptx
+editor: visual
+bibliography: zotero.bib
+---
+
+![](images/nccn_gastric_carcinomatosis.jpg)
+
+
+PERISCOPE I was a phase I–II safety and dose-finding study. It found that gastrectomy plus cytoreductive surgery (CRS) and HIPEC could be done safely using oxaliplatin 460 mg/m² at 41°C followed by docetaxel 50 mg/m² at 37°C, although morbidity was substantial. 
+[1-2] PERISCOPE II was the phase III randomized trial that followed it. It found that the same operation did not improve overall survival compared with continuing systemic therapy alone (median 15.7 vs 16.6 months; HR 1.10) and that it caused much more serious toxicity, including 3 treatment-related deaths. 
+[2] The PERISCOPE II authors concluded the approach should not be offered outside clinical trials. 
+[2]
+
+PERISCOPE I (Netherlands, 2014–2017)
+
+Design: A non-randomized dose-escalation study. Patients had resectable cT3–cT4a gastric adenocarcinoma with limited peritoneal metastases and/or positive peritoneal cytology, and no progression on prior systemic chemotherapy. 
+[1][3]
+
+HIPEC technique: Open HIPEC. Hyperthermic oxaliplatin 460 mg/m² was given for 30 minutes, followed by normothermic docetaxel for 90 minutes at escalating doses of 0, 50, and 75 mg/m². 
+[1]
+
+Enrollment and completion: Of 37 patients enrolled, 25 completed the full protocol. The other 12 did not, because of disease progression, chemotherapy toxicity, an unresectable primary tumor, or widespread peritoneal disease found at surgery. 
+[1][3]
+
+Maximum tolerated dose: Two dose-limiting toxicities, both postoperative ileus, occurred at 75 mg/m² docetaxel. This set the maximum tolerated dose of intraperitoneal docetaxel at 50 mg/m². 
+[1]
+
+Safety: Serious adverse events occurred in 17 of 25 patients. The reoperation rate was 16%, and treatment-related mortality was 8% (2 deaths, both at the 75 mg/m² dose). 
+[1]
+
+Perioperative care: Introducing a strict nutrition protocol lowered ileus-related complications from 50% to 18% and ICU readmission from 50% to 9%. This became the perioperative care pathway used in PERISCOPE II. 
+[4]
+
+Pharmacokinetics: Plasma levels of both drugs stayed below potentially toxic levels. 
+[5]
+
+Oncologic outcomes: Tumor features were unfavorable: 96% were ypT3–4, 64% were diffuse type, and none had a complete pathologic response. The R1 resection rate was 28%, although complete cytoreduction was achieved in all patients. Recurrence occurred in 68%, mostly in the peritoneum. Median disease-free survival was 12 months and median overall survival was 15 months. 
+[3][3]
+
+PERISCOPE II (8 European centers, 2017–2024)
+
+Eligible patients: Adults with resectable cT3/cT4a gastric adenocarcinoma, Peritoneal Cancer Index (PCI) below 7 and/or positive cytology, and no progression after 3 or more cycles of systemic therapy. 
+[2]
+
+Arms: 102 patients were randomized 1:1. One arm continued systemic therapy. The other underwent gastrectomy plus CRS and HIPEC using the PERISCOPE I regimen. 
+[2]
+
+Early closure: The trial closed early after an unplanned interim analysis for futility. 
+[2]
+
+Primary endpoint (overall survival, intention-to-treat): With a median follow-up of 67 months, median overall survival was 16.6 months with systemic therapy vs 15.7 months with surgery plus HIPEC (HR 1.10; 95% CI 0.69–1.74; p=0.70). 
+[2]
+
+Toxicity in the surgery/HIPEC arm vs the systemic therapy arm:
+
+Grade ≥3 adverse events: 42% vs 20%. 
+[2]
+
+Serious adverse events: 44% vs 6%. 
+[2]
+
+Treatment-related deaths within 100 days: 3, all in the surgery/HIPEC arm, from ARDS, anastomotic leak, and bleeding. 
+[2]
+
+Patients found to have more extensive disease at surgery: Some patients had a PCI of 7 or higher, or an unresectable tumor, found during the operation. They did not receive the planned procedure but were still analyzed in the surgery/HIPEC arm. 
+[2]
+
+Better-than-expected control arm: Patients who continued systemic therapy lived longer than expected, and some survived long term. The authors suggest systemic therapy may play a bigger role than previously thought in this selected, low-PCI population with good performance status. 
+[2]
+
+Critiques and context
+
+Limits of the trial's conclusion: Critics point out three features of PERISCOPE II:
+
+patients went to surgery after only brief systemic therapy;
+
+laparoscopic confirmation of peritoneal response before randomization was not required;
+
+the operation often interrupted ongoing systemic therapy.
+
+On this view, the trial rules out routine use of this particular operation, but it does not show that all peritoneal-directed treatment is futile. 
+[6]
+
+Other randomized trials:
+
+GASTRIPEC-I also found no overall survival benefit from adding HIPEC to CRS (14.9 vs 14.9 months). 
+[7]
+
+DRAGON-01 reported improved overall survival when repeated normothermic intraperitoneal paclitaxel was added to systemic therapy (19.4 vs 13.9 months). 
+[6][8]
+
+Current NCCN position: The NCCN gastric cancer guidelines (v4.2026) still list gastrectomy with CRS and IC/HIPEC as an option. It applies to selected patients with peritoneal-only disease who meet all of these conditions:
+
+at least 3 months of systemic therapy;
+
+PCI of 10 or less;
+
+stable or improved disease;
+
+complete cytoreduction is predicted.
+
+The other options in this setting are a clinical trial or continuing systemic therapy. 
+[9] The guidelines also state that no randomized trials show efficacy for IC/HIPEC, and this text has not yet been updated to reflect PERISCOPE II. 
+[9]
+
+The NCCN algorithm for peritoneal carcinoma as the only site of disease is shown below:

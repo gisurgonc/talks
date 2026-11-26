@@ -13,7 +13,1651 @@ format:
     echo: false
 editor: visual
 bibliography: zotero.bib
+
 ---
+
+## Learning objectives
+
+By the end of this session, residents should be able to:
+
+1.   Describe the anatomic basis of total mesorectal excision (TME) and why the circumferential resection margin (CRM) and plane of surgery drive local recurrence
+
+2.   Read a rectal MRI report for the features that change management
+
+3.   Trace how radiation and chemotherapy moved from postoperative to preoperative, and what each landmark trial did and did not show
+
+4.   Compare the total neoadjuvant therapy (TNT) trials and explain the local recurrence signal in RAPIDO
+
+5.   Apply clinical complete response criteria and counsel a patient about watch and wait
+
+6.   Explain why mismatch repair status is the first branch point, and summarize the PD-1 blockade data for mismatch repair-deficient (dMMR) rectal cancer
+
+## Five eras in one picture
+
+<svg viewBox="0 0 900 360" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <text x="450" y="24" text-anchor="middle" font-size="19" font-weight="bold">Local recurrence in landmark trials (cross-trial, not randomized comparisons)</text>
+  <g font-size="15">
+    <text x="420" y="66" text-anchor="end">Surgery alone, pre-TME (Swedish trial)</text>
+    <rect x="430" y="46" width="405" height="30" fill="#8c2d19"/>
+    <text x="842" y="66">27%</text>
+
+    <text x="420" y="116" text-anchor="end">5 x 5 Gy then surgery, pre-TME (Swedish trial)</text>
+    <rect x="430" y="96" width="165" height="30" fill="#c0562f"/>
+    <text x="602" y="116">11%</text>
+
+    <text x="420" y="166" text-anchor="end">TME alone (Dutch TME trial, 5 yr)</text>
+    <rect x="430" y="146" width="164" height="30" fill="#d98a3d"/>
+    <text x="601" y="166">10.9%</text>
+
+    <text x="420" y="216" text-anchor="end">Preoperative chemoradiation + TME (German trial, 5 yr)</text>
+    <rect x="430" y="196" width="90" height="30" fill="#5b8db8"/>
+    <text x="527" y="216">6%</text>
+
+    <text x="420" y="266" text-anchor="end">5 x 5 Gy + TME (Dutch TME trial, 5 yr)</text>
+    <rect x="430" y="246" width="84" height="30" fill="#3f73a3"/>
+    <text x="521" y="266">5.6%</text>
+
+    <text x="420" y="316" text-anchor="end">PROSPECT, either arm (5 yr)</text>
+    <rect x="430" y="296" width="27" height="30" fill="#1f4e79"/>
+    <text x="464" y="316">1.6 to 1.8%</text>
+  </g>
+  <line x1="430" y1="40" x2="430" y2="334" stroke="#333" stroke-width="1.5"/>
+</svg>
+
+
+Sources: Folkesson et al. 2005; Peeters et al. 2007; Sauer et al. 2004; Schrag et al. 2023.
+
+::: {.notes}
+Use this slide as the roadmap. Each step down the chart is a different lever: the operation itself, preoperative radiation, concurrent chemotherapy, MRI-based selection, and systemic therapy first. Stress that these are different populations and eras. PROSPECT enrolled lower-risk tumors and excluded T4, N2, and threatened margins.
+:::
+
+## Part 1. Anatomy, workup, and staging
+
+## The mesorectum and the plane that matters
+
+<svg viewBox="0 0 900 450" width="92%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <ellipse cx="300" cy="230" rx="205" ry="185" fill="none" stroke="#2e8b57" stroke-width="3" stroke-dasharray="9 6"/>
+  <ellipse cx="300" cy="230" rx="190" ry="170" fill="#fdf0b5" stroke="#1f5fa8" stroke-width="3"/>
+  <circle cx="300" cy="240" r="75" fill="#e8a0a0" stroke="#a33a3a" stroke-width="2"/>
+  <circle cx="300" cy="240" r="42" fill="#ffffff" stroke="#a33a3a" stroke-width="1"/>
+  <ellipse cx="385" cy="225" rx="55" ry="34" fill="#7a0f0f"/>
+  <circle cx="215" cy="130" r="11" fill="#666666"/>
+  <text x="300" y="245" text-anchor="middle" font-size="13">Lumen</text>
+
+  <line x1="440" y1="225" x2="489" y2="225" stroke="#000" stroke-width="2.5"/>
+  <line x1="440" y1="217" x2="440" y2="233" stroke="#000" stroke-width="2"/>
+  <line x1="489" y1="217" x2="489" y2="233" stroke="#000" stroke-width="2"/>
+
+  <line x1="402" y1="70" x2="520" y2="60" stroke="#2e8b57" stroke-width="1.5"/>
+  <text x="526" y="64" fill="#2e8b57">Dissection in the areolar plane outside the fascia</text>
+
+  <line x1="464" y1="145" x2="520" y2="112" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="526" y="116" fill="#1f5fa8">Mesorectal fascia (the envelope TME removes intact)</text>
+
+  <line x1="489" y1="225" x2="520" y2="225" stroke="#000" stroke-width="1.5"/>
+  <text x="526" y="222">CRM: closest tumor to fascia</text>
+  <text x="526" y="241">1 mm or less = involved</text>
+
+  <line x1="405" y1="248" x2="520" y2="292" stroke="#7a0f0f" stroke-width="1.5"/>
+  <text x="526" y="296" fill="#7a0f0f">Tumor through muscularis propria (T3)</text>
+
+  <line x1="340" y1="372" x2="520" y2="352" stroke="#8a6d00" stroke-width="1.5"/>
+  <text x="526" y="356" fill="#8a6d00">Mesorectal fat: nodes, vessels, tumor deposits</text>
+
+  <line x1="100" y1="66" x2="206" y2="124" stroke="#666" stroke-width="1.5"/>
+  <text x="14" y="58" fill="#444">Mesorectal node</text>
+
+  <line x1="250" y1="296" x2="150" y2="424" stroke="#a33a3a" stroke-width="1.5"/>
+  <text x="14" y="442" fill="#a33a3a">Rectal wall (muscularis propria)</text>
+</svg>
+
+
+Schematic axial view (original teaching diagram, not to scale).
+
+::: {.notes}
+The mesorectum is the fatty lymphovascular envelope around the rectum, bounded by the mesorectal fascia. Heald's argument was that tumor deposits and nodes sit inside this envelope, so breaching it leaves disease behind. The CRM on MRI is the shortest distance from tumor, deposit, involved node, or extramural vascular invasion to the fascia.
+:::
+
+## Workup of non-metastatic rectal cancer
+
+The NCCN Rectal Cancer Guidelines (version 2.2026) list, for rectal cancer without suspected metastases:
+
+·     Biopsy and pathology review; **MMR/MSI testing in every patient**
+
+·     Somatic PI3K pathway testing for stage II to III disease
+
+·     Colonoscopy; consider proctoscopy
+
+·     Chest CT and abdominal CT or MRI
+
+·     CBC, chemistry profile, CEA
+
+·     **Pelvic MRI** with or without contrast; endorectal ultrasound if MRI is contraindicated or inconclusive, or for superficial lesions
+
+·     Enterostomal therapy marking and teaching as indicated
+
+·     FDG-PET/CT is not indicated
+
+·     Multidisciplinary evaluation including formal surgical evaluation; fertility counseling where appropriate
+
+Surgeon's own examination (NCCN Principles of Surgery): proctosigmoidoscopy or flexible sigmoidoscopy with DRE documenting size, distance from the anal verge and anorectal ring, orientation, circumferential involvement, obstruction, fixation, sphincter involvement, and sphincter tone.
+
+## AJCC 8th edition staging
+
+::::: {.columns}
+::: {.column width="52%"}
+
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++=====+============================+=====+==================================================================+====+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | **Category**               |     | **Definition**                                                   |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | T1                         |     | Invades submucosa                                                |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | T2                         |     | Invades muscularis propria                                       |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | T3                         |     | Through muscularis propria into perirectal tissue                |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | T4a                        |     | Through visceral peritoneum                                      |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | T4b                        |     | Invades or adheres to adjacent organs or structures              |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | N1                         |     | 1 to 3 positive nodes (N1c: tumor deposits, no positive nodes)   |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | N2                         |     | 4 or more positive nodes (N2a 4 to 6; N2b 7 or more)             |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | M1a / M1b / M1c            |     | One site / two or more sites / peritoneal                        |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | :::                       |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | ::: {.column width="48%"} |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | Stage                      |     | TNM                                                              |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | ---                        |     | ---                                                              |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | I                          |     | T1 to T2, N0                                                     |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | IIA / IIB / IIC            |     | T3 / T4a / T4b, N0                                               |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | IIIA                       |     | T1 to T2 N1/N1c; T1 N2a                                          |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | IIIB                       |     | T3 to T4a N1/N1c; T2 to T3 N2a; T1 to T2 N2b                     |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | IIIC                       |     | T4a N2a; T3 to T4a N2b; T4b N1 to N2                             |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     | IVA / IVB / IVC            |     | M1a / M1b / M1c                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+|     |                            |     |                                                                  |    |
++-----+----------------------------+-----+------------------------------------------------------------------+----+
+
+Prefixes: **c** clinical, **p** pathologic, **yp** after neoadjuvant therapy, **mr** MRI-defined.
+:::
+:::::
+
+Source: NCCN Rectal Cancer Guidelines, version 2.2026 (AJCC 8th edition tables); ASCRS 2020.
+
+## MRI: the features that change the plan
+
+What the surgeon should look for in the synoptic report:
+
+·     Distance from anal verge or anorectal junction; relation to the **peritoneal reflection** and the **sphincter complex**
+
+·     T category and **extramural depth** of invasion
+
+·     **Mesorectal fascia (MRF) / CRM**: involved when tumor is within 1 mm of the fascia; for low tumors, within 1 mm of the levator or into the intersphincteric plane
+
+·     **Extramural vascular invasion (EMVI)** and **tumor deposits**
+
+·     Mesorectal nodes; **lateral (internal iliac, obturator) nodes** reported separately
+
+·     After neoadjuvant therapy: residual intermediate T2 signal versus low-signal fibrosis, regression from the MRF, EMVI status
+
+<!-- FIGURE SLOT: Figure 6 from Kassam et al., SAR user guide to the rectal MR synoptic report, Abdominal Radiology 2023 (T categories on MRI). Save as images/mri-t-categories.png, then uncomment:
+
+
+<image: mri-t-categories.png>{fig-align="center" height="330"}
+-->
+
+Sources: NCCN Principles of Imaging 2026; ASCO 2024; ESGAR 2026 consensus.
+
+## MRI predicts the margin and the outcome
+
+**MERCURY (BMJ 2006):** 408 patients, 11 centers. Specificity for predicting a clear margin 92%; 94% of the 349 patients predicted clear were clear at surgery.
+
+**MERCURY 5-year outcomes (Taylor et al., JCO 2014), n = 374.** MRI-involved versus MRI-clear CRM:
+
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     |                              |     |                      |     |                   |     |                  |    |
++=====+==============================+=====+======================+=====+===================+=====+==================+====+
+|     |                              |     |                      |     |                   |     |                  |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     | **Outcome**                  |     | **MRI CRM involved** |     | **MRI CRM clear** |     | **Hazard ratio** |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     |                              |     |                      |     |                   |     |                  |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     | 5-year overall survival      |     | 42.2%                |     | 62.2%             |     | 1.97             |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     |                              |     |                      |     |                   |     |                  |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     | 5-year disease-free survival |     | 47.3%                |     | 67.2%             |     | 1.65             |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     |                              |     |                      |     |                   |     |                  |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     | Local recurrence             |     |                      |     |                   |     | 3.50             |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+|     |                              |     |                      |     |                   |     |                  |    |
++-----+------------------------------+-----+----------------------+-----+-------------------+-----+------------------+----+
+
+·     **Good-prognosis MRI group** treated with surgery alone (n = 122): local recurrence 3% (Taylor et al., Ann Surg 2011)
+
+·     **MERCURY II** (low tumors, n = 279): an unsafe low rectal plane on MRI gave an odds ratio of 5.5 for an involved margin; EMVI 3.8; tumor under 4 cm from the verge 3.4; anterior tumor 2.8
+
+·     **EMVI** on baseline MRI: overall survival HR 1.84, disease-free survival HR 2.41 (Tan et al. 2021 meta-analysis)
+
+::: {.notes}
+Teaching point: MRI nodal staging is the weakest element. ASCO explicitly advises against basing treatment decisions solely on radiographic nodal assessment. CRM, EMVI, tumor deposits, and extramural depth carry the prognostic weight.
+:::
+
+# Part 2. Total mesorectal excision
+
+## Heald and the mesorectum
+
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     |                                           |     |                                         |     |                                                                                                                    |    |
++=====+===========================================+=====+=========================================+=====+====================================================================================================================+====+
+|     |                                           |     |                                         |     |                                                                                                                    |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     | **Report**                                |     | **Cohort**                              |     | **Result**                                                                                                         |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     |                                           |     |                                         |     |                                                                                                                    |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     | Heald and Ryall, Lancet 1986              |     | 115 consecutive curative resections     |     | 3 pelvic recurrences; corrected 5-year survival 87%; abdominoperineal excision in only 11%                         |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     |                                           |     |                                         |     |                                                                                                                    |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     | MacFarlane, Ryall, and Heald, Lancet 1993 |     | Independent review, no adjuvant therapy |     | Local recurrence 4% at 5 and 10 years after curative anterior resection; 5% in 135 high-risk Dukes B2/C patients   |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     |                                           |     |                                         |     |                                                                                                                    |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     | Heald et al., Arch Surg 1998              |     | 519 patients, 1978 to 1997              |     | Local recurrence 6% at 5 years, 8% at 10 years                                                                     |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+|     |                                           |     |                                         |     |                                                                                                                    |    |
++-----+-------------------------------------------+-----+-----------------------------------------+-----+--------------------------------------------------------------------------------------------------------------------+----+
+
+For context, the contemporaneous NCCTG trial reported local recurrence of 25% with surgery plus radiation and 13.5% with surgery plus chemoradiation.
+
+<!-- FIGURE SLOT: Figure 2 from Heald et al., Arch Surg 1998 (local recurrence in 519 patients). Save as images/heald1998-fig2.png, then uncomment:
+
+
+<image: heald1998-fig2.png>{fig-align="center" height="300"}
+-->
+
+**There is no randomized trial of TME versus conventional surgery.** The evidence is observational, but the effect size is large and reproduced.
+
+## Population-level proof
+
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     |                                                      |     |                                                     |     |                                          |    |
++=====+======================================================+=====+=====================================================+=====+==========================================+====+
+|     |                                                      |     |                                                     |     |                                          |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     | **Program**                                          |     | **Design**                                          |     | **Local recurrence**                     |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     |                                                      |     |                                                     |     |                                          |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     | Norwegian national audit (Wibe et al. 2003)          |     | 3,432 curative resections; 9% received radiotherapy |     | 28% (1986 to 1988) to 8%                 |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     |                                                      |     |                                                     |     |                                          |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     | Stockholm TME project (Martling et al., Lancet 2000) |     | Before and after surgeon training                   |     | 14% to 4.4% at 2 years (adjusted HR 0.4) |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     |                                                      |     |                                                     |     |                                          |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     | Netherlands (Kapiteijn et al. 2002)                  |     | Earlier national trial versus TME trial             |     | 16% to 9%                                |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+|     |                                                      |     |                                                     |     |                                          |    |
++-----+------------------------------------------------------+-----+-----------------------------------------------------+-----+------------------------------------------+----+
+
+Training surgeons in one operation changed national outcomes. That is the argument for standardization, specimen grading, and audit.
+
+## The circumferential resection margin
+
+·     **Quirke et al., Lancet 1986:** whole-mount sections of 52 specimens. Lateral margin involved in 14 (27%); 12 of those 14 recurred locally
+
+·     **Adam et al., Lancet 1994:** 190 patients. CRM involved in 25% of resections the surgeon judged curative. Local recurrence 78% versus 10% (HR 12.2); survival HR 3.2
+
+·     **Nagtegaal and Quirke, JCO 2008:** more than 17,500 patients. CRM involvement predicts local recurrence more strongly **after** neoadjuvant therapy (HR 6.3) than without it (HR 2.0), and also predicts distant metastasis (HR 2.8) and survival (HR 1.7)
+
+**Definition to remember:** a positive CRM is tumor 1 mm or less from the margin (NCCN pathology principles).
+
+::: {.notes}
+An involved margin after neoadjuvant therapy means the tumor was resistant and the operation was inadequate. Radiation does not rescue a positive margin: in the Dutch TME trial the benefit of radiation was confined to patients with a negative CRM.
+:::
+
+## Plane of surgery: the pathologist grades the surgeon
+
+<svg viewBox="0 0 700 380" width="62%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <text x="350" y="26" text-anchor="middle" font-size="18" font-weight="bold">3-year local recurrence by plane of surgery (MRC CR07, 1,156 specimens)</text>
+  <line x1="80" y1="300" x2="640" y2="300" stroke="#333" stroke-width="2"/>
+  <rect x="110" y="240" width="120" height="60" fill="#2e8b57"/>
+  <text x="170" y="230" text-anchor="middle" font-size="18" font-weight="bold">4%</text>
+  <text x="170" y="324" text-anchor="middle" font-size="15">Mesorectal</text>
+  <text x="170" y="344" text-anchor="middle" font-size="13">52% of specimens</text>
+
+  <rect x="290" y="195" width="120" height="105" fill="#d98a3d"/>
+  <text x="350" y="185" text-anchor="middle" font-size="18" font-weight="bold">7%</text>
+  <text x="350" y="324" text-anchor="middle" font-size="15">Intramesorectal</text>
+  <text x="350" y="344" text-anchor="middle" font-size="13">34% of specimens</text>
+
+  <rect x="470" y="105" width="120" height="195" fill="#8c2d19"/>
+  <text x="530" y="95" text-anchor="middle" font-size="18" font-weight="bold">13%</text>
+  <text x="530" y="324" text-anchor="middle" font-size="15">Muscularis propria</text>
+  <text x="530" y="344" text-anchor="middle" font-size="13">13% of specimens</text>
+</svg>
+
+
+·     Short-course radiation **plus** a mesorectal-plane resection: 3-year local recurrence 1% (Quirke et al., Lancet 2009)
+
+·     Confirmed in CAO/ARO/AIO-04 (n = 1,152): 3.2%, 4.8%, and 12.0% by plane; HR 4.19 for muscularis propria versus mesorectal plane (Kitz et al., JAMA Surg 2018)
+
+<!-- FIGURE SLOT: Figure 2 from Kitz et al., JAMA Surg 2018 (outcomes by TME plane). Save as images/kitz2018-fig2.png, then uncomment:
+
+
+<image: kitz2018-fig2.png>{fig-align="center" height="300"}
+-->
+
+## Technical principles
+
+From the NCCN Principles of Surgery (2026) and the ASCRS 2020 guideline:
+
+·     TME removes the draining lymphatics; excise mesorectum **4 to 5 cm below** the distal edge of the tumor
+
+·     For distal tumors (under 5 cm from the anal verge), a negative distal bowel wall margin of **1 to 2 cm** may be acceptable
+
+·     **Upper rectal tumors:** tumor-specific (partial) mesorectal excision 5 cm below the tumor; mid and low tumors: TME (ASCRS, grade 1A)
+
+·     Involved margins on MRI: assess feasibility of resection **beyond** the TME plane
+
+·     Extended lymph node resection is not indicated without clinically suspicious nodes
+
+·     Adequately staged, low-risk, upper rectal T3 N0: surgery alone is an appropriate option
+
+Supporting data:
+
+·     Distal intramural spread found in 3.8% of curative specimens, always within 1 cm in stage II to III (Shirouzu et al. 1995)
+
+·     Partial versus total mesorectal excision: anastomotic leak 1.3% versus 8.1% (Law and Chu, Ann Surg 2004). No randomized comparison was identified
+
+## Laparoscopic versus open TME
+
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++=====+=======================+=====+============+=====+================================+=====+==============================================================================================================+====+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     | **Trial**             |     | **n**      |     | **Primary endpoint**           |     | **Result**                                                                                                   |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     | CLASICC (2005)        |     | 381 rectal |     | Margins, mortality             |     | CRM positive after anterior resection 12.4% vs 6.3%; conversion 34%; 3-year local recurrence 9.7% vs 10.1%   |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     | COLOR II (2013, 2015) |     | 1,044      |     | 3-year locoregional recurrence |     | 5.0% in both arms; DFS 74.8% vs 70.8%                                                                        |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     | COREAN (2010 to 2021) |     | 340        |     | 3-year DFS                     |     | 79.2% vs 72.5%; 10-year local recurrence 3.4% vs 8.9%                                                        |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     | ACOSOG Z6051 (2015)   |     | 462        |     | Composite successful resection |     | 81.7% vs 86.9%: **non-inferiority not met** ; 2-year DFS 79.5% vs 83.2%                                      |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     | ALaCaRT (2015)        |     | 475        |     | Composite successful resection |     | 82% vs 89%: **non-inferiority not met** ; 2-year DFS 80% vs 82%                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     | LASRE (2022, 2025)    |     | 1,039      |     | 3-year DFS                     |     | 81.4% vs 79.8% (HR 0.92)                                                                                     |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+|     |                       |     |            |     |                                |     |                                                                                                              |    |
++-----+-----------------------+-----+------------+-----+--------------------------------+-----+--------------------------------------------------------------------------------------------------------------+----+
+
+Values are laparoscopic versus open.
+
+·     Meta-analysis of 12 randomized trials (n = 3,744): no difference in overall survival, DFS, or locoregional recurrence (Creavin et al. 2021)
+
+·     NCCN: minimally invasive TME is acceptable with an experienced surgeon; **open surgery is preferred when the CRM is threatened or high risk**
+
+::: {.notes}
+Discussion point: two trials failed a pathologic composite endpoint, yet survival and recurrence were similar. The composite was never validated against long-term outcomes, but in Z6051 an unsuccessful resection did predict worse DFS (HR 1.87).
+:::
+
+## Robotic TME
+
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     |                                                 |     |                                                                                  |    |
++=====+========================+=====+=================================================+=====+==================================================================================+====+
+|     |                        |     |                                                 |     |                                                                                  |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     | **ROLARR (JAMA 2017)**                          |     | **REAL (Lancet Gastroenterol Hepatol 2022; JAMA 2025)**                          |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     |                                                 |     |                                                                                  |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     | n                      |     | 471                                             |     | 1,240 randomized; 1,171 analyzed                                                 |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     |                                                 |     |                                                                                  |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     | Surgeon entry criteria |     | 30 or more minimally invasive rectal resections |     | 50 or more robotic and 50 or more laparoscopic                                   |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     |                                                 |     |                                                                                  |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     | Primary endpoint       |     | Conversion to open                              |     | 3-year locoregional recurrence                                                   |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     |                                                 |     |                                                                                  |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     | Result                 |     | 8.1% vs 12.2% (OR 0.61; not significant)        |     | **1.6% vs 4.0% (HR 0.45; p = 0.03)**                                             |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     |                                                 |     |                                                                                  |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     | CRM positive           |     | 5.1% vs 6.3%                                    |     | 4.0% vs 7.2%                                                                     |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     |                                                 |     |                                                                                  |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     | Other                  |     | Operating time 298.5 vs 261 minutes             |     | DFS 87.2% vs 83.4% (HR 0.74); better early urinary, sexual, and bowel function   |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+|     |                        |     |                                                 |     |                                                                                  |    |
++-----+------------------------+-----+-------------------------------------------------+-----+----------------------------------------------------------------------------------+----+
+
+Values are robotic versus laparoscopic.
+
+<!-- FIGURE SLOT: Figure 2 from Feng et al., JAMA 2025 (REAL trial 3-year oncologic outcomes). Save as images/real2025-fig2.png, then uncomment:
+
+
+<image: real2025-fig2.png>{fig-align="center" height="300"}
+-->
+
+REAL is the only randomized trial of surgical approach showing an oncologic advantage. It is a single-country trial with highly credentialed surgeons, and pooled estimates lose significance without it.
+
+## Transanal TME
+
+·     **Norway:** local recurrence 7.6% in 157 patients, 8 of 12 multifocal or extensive; estimated 2.4-year rate 11.6% versus 2.4% in the national registry (HR 6.71). National moratorium (Wasmuth et al., BJS 2020)
+
+·     **Dutch implementation:** 10% local recurrence in the first 10 cases per center, falling to 4.0% once those cases were excluded
+
+·     **TaLaR (JAMA 2025), n = 1,089:** 3-year DFS 82.1% vs 79.4% (non-inferior); local recurrence 3.6% vs 4.4%
+
+·     **COLOR III (2026, short-term):** conversion 1% vs 17%; CRM positive 1% vs under 1%; long-term oncologic results awaited
+
+**Take-home:** the technique is learning-curve sensitive. Guidelines restrict it to experienced, high-volume teams, and ASCRS 2020 called it controversial.
+
+## Lateral pelvic nodes
+
+**JCOG0212 (Fujita et al., Ann Surg 2017):** 701 patients, stage II to III below the peritoneal reflection, no lateral node 10 mm or larger, **no neoadjuvant therapy**
+
+·     5-year relapse-free survival 73.4% (with dissection) vs 73.3%; non-inferiority of mesorectal excision alone **not confirmed**
+
+·     Local recurrence 7.4% vs 12.6% (p = 0.024)
+
+·     Pathologically positive lateral nodes in 7.3%
+
+**Lateral Node Study Consortium (Ogura et al. 2019):** 1,216 patients with low cT3 to T4 tumors treated with (chemo)radiation and TME
+
+·     Short-axis lateral node **7 mm or larger** on baseline MRI: 5-year lateral recurrence 19.5%, reduced to 5.7% with lateral dissection
+
+·     On restaging MRI, nodes that shrink to 4 mm or less: no lateral recurrence at 3 years. Persistent internal iliac nodes over 4 mm: 52.3%
+
+**Practice:** no prophylactic dissection; selective ipsilateral dissection for clinically involved nodes (NCCN, ASCRS). Dissection raises urinary (OR 6.66) and sexual (OR 9.67) dysfunction.
+
+## The functional price of a low anastomosis
+
+·     Pooled incidence of **major low anterior resection syndrome: 44%** across 36 studies (Sun et al. 2021)
+
+·     Risk factors: long-course neoadjuvant radiation (OR 2.89), TME versus partial excision (OR 2.13), anastomotic leak (OR 1.98), diverting stoma (OR 1.89)
+
+·     At 5 or more years, 39.3% still report major symptoms (Civilka et al. 2026)
+
+·     Dutch TME trial: fecal incontinence 62% with radiation versus 38% without
+
+This is the motivation for the two de-escalation strategies that follow: **omit radiation** when it adds little, and **omit surgery** when the tumor is gone.
+
+# Part 3. Radiation and chemotherapy
+
+## The postoperative era
+
+·     **GITSG 7175 (NEJM 1985):** recurrence 55% with observation versus 33% with postoperative radiation plus chemotherapy
+
+·     **NCCTG 79-47-51 (Krook et al., NEJM 1991):** adding chemotherapy to postoperative radiation cut relapse by 34% and death by 29%; local recurrence 25% to 13.5%
+
+·     **NIH Consensus Conference 1990:** postoperative chemoradiation became the US standard for stage II to III rectal cancer
+
+·     **O'Connell et al., NEJM 1994:** protracted-infusion fluorouracil during radiation beat bolus dosing
+
+All of this predates TME and MRI staging.
+
+## Preoperative short-course radiation
+
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     |                                                 |     |                                                                       |     |                                                 |     |                                                      |    |
++=====+=================================================+=====+=======================================================================+=====+=================================================+=====+======================================================+====+
+|     |                                                 |     |                                                                       |     |                                                 |     |                                                      |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     | **Trial**                                       |     | **Design**                                                            |     | **Local recurrence**                            |     | **Overall survival**                                 |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     |                                                 |     |                                                                       |     |                                                 |     |                                                      |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     | Swedish Rectal Cancer Trial (n = 1,168; no TME) |     | 5 x 5 Gy then surgery vs surgery                                      |     | 11% vs 27% at 5 years; 9% vs 26% at 13 years    |     | **58% vs 48% at 5 years** ; 38% vs 30% at 13 years   |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     |                                                 |     |                                                                       |     |                                                 |     |                                                      |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     | Dutch TME trial (n = 1,861)                     |     | 5 x 5 Gy + TME vs TME                                                 |     | 5.6% vs 10.9% at 5 years; 5% vs 11% at 10 years |     | 64.2% vs 63.5% at 5 years; 48% vs 49% at 10 years    |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     |                                                 |     |                                                                       |     |                                                 |     |                                                      |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     | MRC CR07 (n = 1,350)                            |     | 5 x 5 Gy vs selective postoperative chemoradiation for involved CRM   |     | 4.4% vs 10.6% at 3 years (HR 0.39)              |     | No difference; DFS 77.5% vs 71.5%                    |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+|     |                                                 |     |                                                                       |     |                                                 |     |                                                      |    |
++-----+-------------------------------------------------+-----+-----------------------------------------------------------------------+-----+-------------------------------------------------+-----+------------------------------------------------------+----+
+
+·     The only radiation trial with a survival benefit is the one **without TME**
+
+·     Good surgery halves the absolute benefit of radiation but does not abolish it
+
+·     The cost: more bowel dysfunction, pad use, and erectile dysfunction, persisting at 14 years in the Dutch trial
+
+## Preoperative versus postoperative chemoradiation
+
+**German CAO/ARO/AIO-94 (Sauer et al., NEJM 2004; JCO 2012), n = 823**
+
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     |                             |     |                  |     |                   |     |       |    |
++=====+=============================+=====+==================+=====+===================+=====+=======+====+
+|     |                             |     |                  |     |                   |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     | **Outcome**                 |     | **Preoperative** |     | **Postoperative** |     | **p** |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     |                             |     |                  |     |                   |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     | 5-year local recurrence     |     | 6%               |     | 13%               |     | 0.006 |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     |                             |     |                  |     |                   |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     | 10-year local recurrence    |     | 7.1%             |     | 10.1%             |     | 0.048 |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     |                             |     |                  |     |                   |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     | 5-year overall survival     |     | 76%              |     | 74%               |     | 0.80  |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     |                             |     |                  |     |                   |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     | 10-year distant metastases  |     | 29.8%            |     | 29.6%             |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     |                             |     |                  |     |                   |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     | Grade 3 to 4 acute toxicity |     | 27%              |     | 40%               |     | 0.001 |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     |                             |     |                  |     |                   |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     | Chronic toxicity            |     | 14%              |     | 24%               |     | 0.01  |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+|     |                             |     |                  |     |                   |     |       |    |
++-----+-----------------------------+-----+------------------+-----+-------------------+-----+-------+----+
+
+·     18% of the postoperative arm turned out to be stage I: clinical overstaging is real
+
+·     **Distant failure, about 30%, was untouched.** This is the problem TNT set out to solve
+
+<!-- FIGURE SLOT: Figure 2 from Sauer et al., NEJM 2004 (cumulative incidence of local and distant recurrence). Save as images/sauer2004-fig2.png, then uncomment:
+
+
+<image: sauer2004-fig2.png>{fig-align="center" height="300"}
+-->
+
+## Refining preoperative therapy
+
+**Adding fluorouracil to radiation**
+
+·     EORTC 22921 (n = 1,011): 5-year local recurrence 17.1% with radiation alone versus 7.6% to 9.6% in the three chemotherapy-containing arms; no survival difference
+
+·     FFCD 9203 (n = 762): local recurrence 8.1% vs 16.5%; pathologic complete response 11.4% vs 3.6%; no survival difference
+
+**Short course versus long course**
+
+·     Polish I (n = 316): pathologic complete response 1% vs 16%; acute grade 3 or higher toxicity 3.2% vs 18.2%; 4-year local recurrence 9.0% vs 14.2%; same survival
+
+·     TROG 01.04 (n = 326): 3-year local recurrence 7.5% vs 4.4% (not significant); for distal tumors 6 of 48 vs 1 of 31
+
+·     Stockholm III (n = 840): delaying surgery 4 to 8 weeks after 5 x 5 Gy was non-inferior for local recurrence and reduced postoperative complications (41% vs 53%)
+
+**Radiosensitizer**
+
+·     Capecitabine is non-inferior to infusional fluorouracil (Hofheinz et al. 2012; NSABP R-04)
+
+·     **Concurrent oxaliplatin: more toxicity without consistent benefit** in STAR-01, ACCORD 12, NSABP R-04, and PETACC-6; only CAO/ARO/AIO-04 was positive (3-year DFS 75.9% vs 71.2%)
+
+## Adjuvant chemotherapy after preoperative therapy
+
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++=====+========================================================+=====+=======+=====+===========================================+=====+===========================================================================================+====+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     | **Trial**                                              |     | **n** |     | **Comparison**                            |     | **Result**                                                                                |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     | EORTC 22921 (10-year)                                  |     | 1,011 |     | Fluorouracil vs surveillance              |     | Overall survival 51.8% vs 48.4% (HR 0.91, p = 0.32); only about 43% completed treatment   |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     | I-CNR-RT                                               |     | 655   |     | Fluorouracil vs observation               |     | 5-year overall survival 69.1% vs 70%                                                      |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     | PROCTOR-SCRIPT                                         |     | 437   |     | Fluoropyrimidine vs observation           |     | Overall survival HR 0.93; DFS HR 0.80 (p = 0.13); closed early                            |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     | CHRONICLE                                              |     | 113   |     | XELOX vs observation                      |     | 3-year DFS 78% vs 71% (HR 0.80, p = 0.56); closed early                                   |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     | Individual patient meta-analysis (Breugom et al. 2015) |     | 1,196 |     | Any vs none                               |     | Overall survival HR 0.97; DFS HR 0.91                                                     |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     | ADORE                                                  |     | 321   |     | FOLFOX vs fluorouracil, ypStage II to III |     | **3-year DFS 71.6% vs 62.9%** (HR 0.657); 6-year 68.2% vs 56.8%                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+|     |                                                        |     |       |     |                                           |     |                                                                                           |    |
++-----+--------------------------------------------------------+-----+-------+-----+-------------------------------------------+-----+-------------------------------------------------------------------------------------------+----+
+
+·     Negative trials were limited by poor adherence and early closure
+
+·     Guidelines differ: NCCN and ASCRS favor adjuvant chemotherapy after preoperative chemoradiation; European guidance is more selective
+
+·     Moving chemotherapy **before** surgery was the logical next step
+
+## If surgery comes first: adjuvant therapy
+
+NCCN (version 2.2026), after upfront transabdominal resection, up to 6 months of perioperative treatment:
+
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     |                               |     |                                                                                                                                                          |    |
++=====+===============================+=====+==========================================================================================================================================================+====+
+|     |                               |     |                                                                                                                                                          |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     | **Pathology**                 |     | **Options**                                                                                                                                              |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     |                               |     |                                                                                                                                                          |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     | pT1 to T2, N0                 |     | Observe                                                                                                                                                  |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     |                               |     |                                                                                                                                                          |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     | pT3, N0                       |     | Long-course chemoradiation and FOLFOX or CAPEOX (either order); or FOLFOX or CAPEOX alone; or observation for selected favorable upper rectal tumors     |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     |                               |     |                                                                                                                                                          |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     | pT4 N0, or pT1 to T4 N1 to N2 |     | Long-course chemoradiation and FOLFOX or CAPEOX (either order); consider FOLFOX or CAPEOX alone for pT1 to T3, N1 only                                   |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+|     |                               |     |                                                                                                                                                          |    |
++-----+-------------------------------+-----+----------------------------------------------------------------------------------------------------------------------------------------------------------+----+
+
+·     For pT3 N0, postoperative radiation should be highly selective (for example an incomplete mesorectal specimen) because of toxicity
+
+·     ctDNA is prognostic, but NCCN does not support using it to de-escalate treatment outside a trial
+
+·     Stage II to III with a somatic PI3K pathway alteration: aspirin 100 to 162 mg daily for 3 years after recovery from surgery, unless contraindicated
+
+## Omitting radiation: PROSPECT
+
+**Schrag et al., NEJM 2023.** 1,194 randomized; cT2 N+ or cT3 N0 to N1, candidates for sphincter-sparing surgery. Excluded: T4, N2, tumor within 3 mm of the radial margin, tumors needing abdominoperineal resection.
+
+·     **FOLFOX x 6**, with chemoradiation only for under 20% regression or intolerance, versus standard chemoradiation
+
+·     Only **9.1%** of the FOLFOX arm needed preoperative chemoradiation
+
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     |                              |     |                                        |     |                    |    |
++=====+==============================+=====+========================================+=====+====================+====+
+|     |                              |     |                                        |     |                    |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     | **Outcome (5 years)**        |     | **FOLFOX, selective chemoradiation**   |     | **Chemoradiation** |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     |                              |     |                                        |     |                    |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     | Disease-free survival        |     | 80.8%                                  |     | 78.6%              |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     |                              |     |                                        |     |                    |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     | Overall survival             |     | 89.5%                                  |     | 90.2%              |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     |                              |     |                                        |     |                    |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     | Local recurrence             |     | 1.8%                                   |     | 1.6%               |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     |                              |     |                                        |     |                    |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     | Pathologic complete response |     | 21.9%                                  |     | 24.3%              |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     |                              |     |                                        |     |                    |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     | R0 resection                 |     | 98.9%                                  |     | 97.1%              |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+|     |                              |     |                                        |     |                    |    |
++-----+------------------------------+-----+----------------------------------------+-----+--------------------+----+
+
+DFS hazard ratio 0.92; non-inferiority p = 0.005. Sexual function was better with FOLFOX at 12 to 24 months.
+
+<!-- FIGURE SLOT: Figure 2 from Schrag et al., NEJM 2023 (non-inferiority plot and Kaplan-Meier curves). Save as images/prospect2023-fig2.png, then uncomment:
+
+
+<image: prospect2023-fig2.png>{fig-align="center" height="300"}
+-->
+
+Related: FOWARC (10-year DFS 52.5% / 62.6% / 60.5% across three arms, not significant) and CONVERT (non-inferiority not formally confirmed; very few events).
+
+## Summary: radiation and chemotherapy
+
+1.   Preoperative radiation roughly halves local recurrence, even with good TME
+
+2.   Preoperative beats postoperative chemoradiation for local control and toxicity
+
+3.   Neither improved overall survival once TME was standard
+
+4.   Concurrent fluoropyrimidine: yes. Concurrent oxaliplatin: no
+
+5.   Postoperative fluoropyrimidine alone after chemoradiation has not shown a survival benefit in randomized trials; delivery is poor
+
+6.   Pathologic complete response and local control were **not** valid surrogates for survival in pooled EORTC and FFCD data
+
+7.   In selected lower-risk tumors, FOLFOX can replace routine chemoradiation
+
+# Part 4. Total neoadjuvant therapy and organ preservation
+
+## Why move everything before surgery?
+
+·     Distant metastasis is now the dominant failure pattern (about 30% in the German trial)
+
+·     Postoperative chemotherapy is poorly delivered (about 43% completion in EORTC 22921)
+
+·     Earlier treatment of micrometastases
+
+·     More tumor regression, which opens the door to **organ preservation**
+
+·     Chemotherapy is completed before any ileostomy is created
+
+**Two sequences:** induction (chemotherapy, then radiation) or consolidation (radiation, then chemotherapy).
+
+## RAPIDO
+
+**Bahadoer et al., Lancet Oncol 2021.** 920 patients with MRI high-risk disease (cT4, EMVI, cN2, involved MRF, or enlarged lateral nodes).
+
+5 x 5 Gy, then 6 cycles CAPOX or 9 cycles FOLFOX4, then TME **versus** capecitabine chemoradiation, TME, and optional adjuvant chemotherapy.
+
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     |                                                            |     |         |     |                    |    |
++=====+============================================================+=====+=========+=====+====================+====+
+|     |                                                            |     |         |     |                    |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     | **Outcome**                                                |     | **TNT** |     | **Standard**       |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     |                                                            |     |         |     |                    |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     | 3-year disease-related treatment failure                   |     | 23.7%   |     | 30.4% (HR 0.75)    |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     |                                                            |     |         |     |                    |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     | 3-year distant metastasis                                  |     | 20.0%   |     | 26.8%              |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     |                                                            |     |         |     |                    |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     | Pathologic complete response                               |     | 28%     |     | 14%                |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     |                                                            |     |         |     |                    |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     | **5-year locoregional recurrence after R0/R1 resection**   |     | **10%** |     | **6% (p = 0.027)** |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     |                                                            |     |         |     |                    |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     | 5-year overall survival                                    |     | 81.7%   |     | 80.2%              |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+|     |                                                            |     |         |     |                    |    |
++-----+------------------------------------------------------------+-----+---------+-----+--------------------+----+
+
+·     Breached mesorectum in 21% versus 4% of patients who recurred locally (Dijkstra et al., Ann Surg 2023)
+
+·     8-year analysis: excess concentrated after sphincter-sparing surgery; with a distal margin of 10 mm or less, 25.4% vs 1.8% (Prata et al., BJS 2025)
+
+::: {.notes}
+This is the surgeon's slide. Proposed explanations for the local recurrence excess: a long interval of roughly 25 weeks between radiation and surgery, tumor fragmentation, and operating on a downsized tumor with margins that were too close. The practical lesson is to plan the resection against the baseline MRI, not only the restaging MRI. NCCN now carries a footnote cautioning about short-course radiation in high-risk disease based on these data.
+:::
+
+## PRODIGE 23
+
+**Conroy et al., Lancet Oncol 2021; Ann Oncol 2024.** 461 patients, cT3 to T4 M0.
+
+6 cycles mFOLFIRINOX, then capecitabine chemoradiation, TME, and 3 months adjuvant **versus** chemoradiation, TME, and 6 months adjuvant.
+
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     |                                 |     |           |     |                       |    |
++=====+=================================+=====+===========+=====+=======================+====+
+|     |                                 |     |           |     |                       |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     | **Outcome**                     |     | **TNT**   |     | **Standard**          |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     |                                 |     |           |     |                       |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     | 3-year disease-free survival    |     | 76%       |     | 69% (HR 0.69)         |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     |                                 |     |           |     |                       |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     | Pathologic complete response    |     | 28%       |     | 12%                   |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     |                                 |     |           |     |                       |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     | Locoregional recurrence         |     | 4%        |     | 6%                    |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     |                                 |     |           |     |                       |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     | 7-year metastasis-free survival |     | 79.2%     |     | 72.3%                 |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     |                                 |     |           |     |                       |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     | **7-year overall survival**     |     | **81.9%** |     | **76.1% (p = 0.033)** |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+|     |                                 |     |           |     |                       |    |
++-----+---------------------------------+-----+-----------+-----+-----------------------+----+
+
+·     92% completed all 6 induction cycles
+
+·     The only TNT trial with a convincing long-term overall survival benefit, shown by restricted mean survival time
+
+## The other phase 3 trials
+
+<svg viewBox="0 0 760 380" width="62%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <text x="380" y="26" text-anchor="middle" font-size="18" font-weight="bold">Pathologic complete response: TNT versus chemoradiation</text>
+  <line x1="60" y1="300" x2="720" y2="300" stroke="#333" stroke-width="2"/>
+
+  <rect x="100" y="104" width="70" height="196" fill="#1f4e79"/>
+  <text x="135" y="96" text-anchor="middle" font-size="16" font-weight="bold">28%</text>
+  <rect x="180" y="202" width="70" height="98" fill="#9bb7d4"/>
+  <text x="215" y="194" text-anchor="middle" font-size="16" font-weight="bold">14%</text>
+  <text x="175" y="324" text-anchor="middle" font-size="15">RAPIDO</text>
+
+  <rect x="320" y="104" width="70" height="196" fill="#1f4e79"/>
+  <text x="355" y="96" text-anchor="middle" font-size="16" font-weight="bold">28%</text>
+  <rect x="400" y="216" width="70" height="84" fill="#9bb7d4"/>
+  <text x="435" y="208" text-anchor="middle" font-size="16" font-weight="bold">12%</text>
+  <text x="395" y="324" text-anchor="middle" font-size="15">PRODIGE 23</text>
+
+  <rect x="540" y="115" width="70" height="185" fill="#1f4e79"/>
+  <text x="575" y="107" text-anchor="middle" font-size="16" font-weight="bold">26.4%</text>
+  <rect x="620" y="231" width="70" height="69" fill="#9bb7d4"/>
+  <text x="655" y="223" text-anchor="middle" font-size="16" font-weight="bold">9.8%</text>
+  <text x="615" y="324" text-anchor="middle" font-size="15">TNTCRT</text>
+
+  <rect x="250" y="346" width="18" height="18" fill="#1f4e79"/>
+  <text x="274" y="361" font-size="14">TNT</text>
+  <rect x="340" y="346" width="18" height="18" fill="#9bb7d4"/>
+  <text x="364" y="361" font-size="14">Chemoradiation</text>
+</svg>
+
+
+·     **STELLAR** (n = 599; 5 x 5 Gy then CAPOX): 3-year DFS 64.5% vs 62.3% (non-inferior); 5-year overall survival 78.1% vs 69.7%, without a DFS or metastasis difference
+
+·     **TNTCRT** (n = 458): 3-year DFS 74.8% vs 66.0% (HR 0.674)
+
+·     **Polish II** (n = 515): early survival gain (73% vs 65% at 3 years) gone by 8 years (49% in both arms)
+
+·     **ASCO 2024 pooled analysis of four phase 3 trials:** pathologic complete response RR 1.74; 5-year overall survival HR 0.78; 3-year DFS HR 0.86 (not significant); grade 3 to 4 adverse events RR 1.56
+
+## Sequencing: induction or consolidation?
+
+**CAO/ARO/AIO-12 (n = 306):** pathologic complete response 17% with induction versus **25% with consolidation**; 3-year DFS 73% in both arms
+
+**OPRA (Garcia-Aguilar et al., JCO 2022; Verheij et al., JCO 2024), n = 324, stage II to III**
+
+·     4 months FOLFOX or CAPEOX before or after chemoradiation; watch and wait offered for complete or near-complete response
+
+·     5-year DFS 71% vs 69%: no difference
+
+·     **5-year TME-free survival 39% (induction) vs 54% (consolidation), p = 0.012**
+
+·     81 regrowths: 94% within 2 years, 99% within 3 years
+
+·     DFS after TME for regrowth equaled DFS after TME at restaging (64% vs 64%)
+
+·     Regrowth by response grade: 22% after complete, 52% after near-complete, 63% after incomplete response
+
+<!-- FIGURE SLOT: Figure 2 from Thompson et al., JAMA Netw Open 2024 (OPRA organ preservation by clinical response grade). Save as images/opra2024-fig2.png, then uncomment:
+
+
+<image: opra2024-fig2.png>{fig-align="center" height="300"}
+-->
+
+**If organ preservation is the goal, give radiation first.**
+
+## Watch and wait: the evidence
+
+·     **Habr-Gama et al., Ann Surg 2004:** 71 of 265 (26.8%) had a complete clinical response and were observed; 5-year overall survival 100%, DFS 92%. Entry required a response sustained for 12 months, which excluded early regrowths
+
+·     **International Watch and Wait Database (van der Valk et al., Lancet 2018):** 880 patients, 47 centers
+
+·     2-year regrowth **25.2%**; 88% within 2 years; 97% in the bowel wall
+
+·     Distant metastasis 8%; 5-year overall survival 85%; disease-specific survival 94%
+
+·     Of regrowths with data, 78% had TME and 88% of those were R0
+
+·     **Conditional risk:** after 1, 3, and 5 years of sustained response, the chance of remaining regrowth-free for 2 more years is 88.1%, 97.3%, and 98.6%
+
+·     **OPERA** (early cT2 to T3b, contact brachytherapy boost): 5-year organ preservation 79% vs 56%
+
+## The caution: regrowth and distant metastasis
+
+·     In the database, regrowth was an independent risk factor for distant metastasis
+
+·     Regrowth versus near-complete pathologic response after TME: distant metastasis **22.8% vs 10.2%**; 3-year distant metastasis-free survival 75% vs 87% (Fernandez et al., JCO 2025)
+
+·     US Rectal Cancer Research Group (n = 545): 14.2% vs 3.5%
+
+·     Counterpoints: a meta-analysis put the maximum excess from watch and wait at 0 to 6.5%; pooled CAO/ARO/AIO-12 and OPRA data found no survival difference between mandatory TME and selective watch and wait
+
+·     There is **no randomized trial** of watch and wait versus TME
+
+**Unresolved:** does regrowth cause metastasis, or mark aggressive biology? Either way, salvage should not be delayed, and local excision of a regrowth is a weak substitute for TME.
+
+## Defining a complete clinical response
+
+NCCN Principles of Nonoperative Management (2026): **all** criteria must be met.
+
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     |                        |     |                                                                                                      |     |                                                                         |    |
++=====+========================+=====+======================================================================================================+=====+=========================================================================+====+
+|     |                        |     |                                                                                                      |     |                                                                         |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     | **Modality**           |     | **Complete clinical response**                                                                       |     | **Near-complete response**                                              |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     |                        |     |                                                                                                      |     |                                                                         |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     | Endoscopy              |     | Pale, smooth scar with or without telangiectasia; no ulcer, nodularity, irregularity, or stricture   |     | Small mucosal nodules, superficial ulcer, or mild persistent erythema   |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     |                        |     |                                                                                                      |     |                                                                         |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     | Digital exam           |     | Smooth, flat scar; no nodularity                                                                     |     | Smooth induration or minor superficial irregularity                     |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     |                        |     |                                                                                                      |     |                                                                         |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     | MRI (T2 and diffusion) |     | Linear low-signal scar; no diffusion restriction; no suspicious nodes                                |     | Downstaging, small residual signal, partial nodal regression            |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+|     |                        |     |                                                                                                      |     |                                                                         |    |
++-----+------------------------+-----+------------------------------------------------------------------------------------------------------+-----+-------------------------------------------------------------------------+----+
+
+·     Biopsy adds nothing when the criteria are met; **ctDNA has no proven role**
+
+·     Timing: after induction-sequence TNT, assess no earlier than 8 weeks after radiation; after consolidation, within a month of finishing chemotherapy
+
+·     Near-complete response in a patient who wants to avoid surgery: a further 8 weeks, then reassess
+
+·     Suspected residual tumor or regrowth: operate; a negative biopsy does not exclude tumor
+
+·     In OPRA, sigmoidoscopy outperformed MRI for identifying true responders
+
+## Surveillance during watch and wait
+
+NCCN (version 2.2026):
+
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     |                                                        |     |                                                                   |    |
++=====+========================================================+=====+===================================================================+====+
+|     |                                                        |     |                                                                   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     | **Test**                                               |     | **Schedule**                                                      |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     |                                                        |     |                                                                   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     | History, exam, CEA                                     |     | Every 3 to 6 months for 2 years, then every 6 months to 5 years   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     |                                                        |     |                                                                   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     | Digital exam and proctoscopy or flexible sigmoidoscopy |     | Every 3 to 4 months for 2 years, then every 6 months to 5 years   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     |                                                        |     |                                                                   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     | Rectal MRI                                             |     | Every 6 months for up to 3 years                                  |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     |                                                        |     |                                                                   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     | CT chest and abdomen                                   |     | Every 6 to 12 months for 5 years; add pelvis once MRI stops       |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     |                                                        |     |                                                                   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     | Colonoscopy                                            |     | 1 year after completing therapy                                   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+|     |                                                        |     |                                                                   |    |
++-----+--------------------------------------------------------+-----+-------------------------------------------------------------------+----+
+
+Nonoperative management belongs in centers with experienced multidisciplinary teams and patients committed to intensive surveillance.
+
+## NCCN algorithm: pMMR locally advanced disease
+
+flowchart TD
+  A["pMMR/MSS<br/>T3, N any; T1-2, N1-2; T4, N any"] --> B["Long-course chemoradiation<br/>or short-course radiation"]
+  B --> C["Chemotherapy 12 to 16 weeks<br/>FOLFOX or CAPEOX; consider FOLFIRINOX"]
+  A --> D["Chemotherapy 12 to 16 weeks<br/>FOLFOX or CAPEOX; consider FOLFIRINOX"]
+  D --> E["Long-course chemoradiation<br/>or short-course radiation"]
+  C --> F["Restaging"]
+  E --> F
+  F --> G["Transabdominal resection"]
+  F --> H["Complete clinical response:<br/>consider surveillance"]
+  A --> I["Non-T4, eligible for sphincter-sparing surgery:<br/>chemotherapy 12 to 16 weeks, FOLFOX or CAPEOX"]
+  I --> J["Restage: sigmoidoscopy with or without MRI"]
+  J --> K["Regression more than 20%: surgery"]
+  J --> L["Regression 20% or less, or high-risk features remain:<br/>consider chemoradiation or short-course radiation, then surgery"]
+
+
+Paraphrased from the NCCN Rectal Cancer Guidelines, version 2.2026 (category 2A). NCCN notes that for high-risk disease (cT4, EMVI, cN2, involved MRF, enlarged lateral nodes) the 5-year RAPIDO data show higher locoregional recurrence with short-course radiation.
+
+## ASCO 2024 guideline in four lines
+
+·     ASCO guidelines recommend MMR or MSI testing and high-resolution rectal MRI with a synoptic report before treatment
+
+·     ASCO guidelines recommend **TNT** as initial treatment for low rectal tumors and for higher-risk disease: T4, EMVI or tumor deposits on MRI, threatened MRF, or threatened intersphincteric plane (strong recommendation)
+
+·     ASCO guidelines recommend that mid or upper T3 N0 to N1 tumors meeting PROSPECT criteria **may** receive fluoropyrimidine and oxaliplatin chemotherapy with selective chemoradiation (conditional)
+
+·     ASCO guidelines recommend chemotherapy **after** radiation when TNT is used (conditional), prefer long-course chemoradiation over short-course radiation within TNT, and state that nonoperative management may be discussed after a complete clinical response
+
+## Matching the strategy to the goal
+
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     |                                               |     |                                                                                        |     |                                    |    |
++=====+===============================================+=====+========================================================================================+=====+====================================+====+
+|     |                                               |     |                                                                                        |     |                                    |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     | **Clinical priority**                         |     | **Reasonable strategy**                                                                |     | **Key evidence**                   |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     |                                               |     |                                                                                        |     |                                    |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     | Low tumor, wants to avoid a permanent stoma   |     | Chemoradiation, then consolidation chemotherapy; watch and wait if complete response   |     | OPRA; CAO/ARO/AIO-12               |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     |                                               |     |                                                                                        |     |                                    |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     | High metastatic risk (EMVI, cN2, deposits)    |     | Induction triplet, then chemoradiation                                                 |     | PRODIGE 23                         |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     |                                               |     |                                                                                        |     |                                    |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     | Threatened MRF or cT4                         |     | TNT with long-course chemoradiation; plan resection against the baseline MRI           |     | RAPIDO 5-year data; NCCN footnote  |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     |                                               |     |                                                                                        |     |                                    |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     | Mid or upper T3 N0 to N1, clear MRF           |     | FOLFOX with selective chemoradiation                                                   |     | PROSPECT                           |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     |                                               |     |                                                                                        |     |                                    |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     | Upper rectal, low-risk T3 N0, or cT1 to T2 N0 |     | Surgery first                                                                          |     | NCCN; MERCURY good-prognosis group |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     |                                               |     |                                                                                        |     |                                    |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     | Frail, not a candidate for intensive therapy  |     | Chemoradiation or radiation alone before surgery                                       |     | NCCN                               |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+|     |                                               |     |                                                                                        |     |                                    |    |
++-----+-----------------------------------------------+-----+----------------------------------------------------------------------------------------+-----+------------------------------------+----+
+
+This table is a teaching synthesis, not a guideline. No randomized trial has compared the PRODIGE 23, RAPIDO, and OPRA regimens head to head.
+
+# Part 5. Immunotherapy for dMMR / MSI-high rectal cancer
+
+## A small group with different biology
+
+·     dMMR or MSI-high accounts for a small minority of rectal cancers. Estimates vary by source: roughly **2 to 5%** in most cohorts, up to 5 to 10% in some guideline text
+
+·     **Strongly linked to Lynch syndrome:** 84% (42 of 50) in the Memorial Sloan Kettering series, with enrichment for MSH2 and MSH6 variants
+
+·     **Poor response to chemotherapy:** 29% (6 of 21) progressed on neoadjuvant FOLFOX or CAPOX, versus 0 of 63 pMMR tumors (Cercek et al., Clin Cancer Res 2020)
+
+·     Response to chemoradiation is debated: some series show poor regression, others more downstaging
+
+·     **Universal MMR or MSI testing at diagnosis** (NCCN, ASCO); refer dMMR patients for germline evaluation
+
+**This is why MMR status is the first branch point, before the MRI risk features.**
+
+## Dostarlimab: the 2022 report
+
+**Cercek et al., NEJM 2022.** Single-center phase 2; stage II to III dMMR rectal cancer.
+
+·     Dostarlimab 500 mg every 3 weeks for 6 months; chemoradiation and surgery planned afterward unless a complete clinical response
+
+·     **12 of 12** patients who completed treatment had a complete clinical response (95% CI 74 to 100)
+
+·     No chemoradiation, no surgery, no progression at a median of 12 months
+
+·     No grade 3 or higher adverse events
+
+·     Symptoms resolved within 9 weeks in 81%
+
+·     Endoscopic response preceded radiographic response
+
+<!-- FIGURE SLOT: Figure 1 from Cercek et al., NEJM 2022 (endoscopy, MRI, and PET at baseline, 3 months, and 6 months). Save as images/cercek2022-fig1.png, then uncomment:
+
+
+<image: cercek2022-fig1.png>{fig-align="center" height="320"}
+-->
+
+## Dostarlimab: the 2025 update
+
+**Cercek et al., NEJM 2025.** 117 patients: cohort 1 rectal, cohort 2 non-rectal dMMR tumors.
+
+·     **Rectal cohort: all 49** who completed treatment had a complete clinical response and chose nonoperative management
+
+·     37 had a response sustained at 12 months (the efficacy criterion)
+
+·     **2-year recurrence-free survival 96%** in the rectal cohort; 92% across the whole study
+
+·     No tumor became unresectable during treatment
+
+·     95% had grade 1 to 2 adverse events or none
+
+·     Non-rectal cohort: complete clinical response 65%
+
+·     Time to a negative biopsy was a median of 1.5 months; time to complete response on imaging 6.1 months
+
+<!-- FIGURE SLOT: Figure 2 from Cercek et al., NEJM 2025 (swimmer plot by tumor type). Save as images/cercek2025-fig2.png, then uncomment:
+
+
+<image: cercek2025-fig2.png>{fig-align="center" height="320"}
+-->
+
+::: {.notes}
+Secondary sources differ on whether there were recurrences in the rectal cohort at the latest follow-up (two events retreated with immunotherapy in one summary, none in another). Check the primary paper before quoting a number.
+:::
+
+## The multicenter reality check: AZUR-1
+
+**Cercek et al., Ann Oncol 2026.** Global single-arm phase 2; dostarlimab 500 mg every 3 weeks for 9 cycles; 154 patients.
+
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     |                                                                          |     |                              |    |
++=====+==========================================================================+=====+==============================+====+
+|     |                                                                          |     |                              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     | **Endpoint**                                                             |     | **Result**                   |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     |                                                                          |     |                              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     | Complete clinical response sustained 12 months, investigator             |     | 68% (98 of 144)              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     |                                                                          |     |                              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     | Same endpoint, independent central review                                |     | 47% (54 of 116); less mature |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     |                                                                          |     |                              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     | Pathologic complete response in those operated after dostarlimab alone   |     | 12 of 15 (80%)               |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     |                                                                          |     |                              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     | No further treatment needed                                              |     | 71%                          |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     |                                                                          |     |                              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     | Surgery                                                                  |     | 17%                          |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     |                                                                          |     |                              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     | Grade 3 or higher immune-mediated adverse events                         |     | 3%                           |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+|     |                                                                          |     |                              |    |
++-----+--------------------------------------------------------------------------+-----+------------------------------+----+
+
+·     **FDA:** dostarlimab has accelerated approval for previously untreated stage II to III dMMR or MSI-high locally advanced rectal cancer; continued approval may depend on confirmatory data
+
+·     Progression on PD-1 blockade does occur: 4 deaths were in patients who never responded
+
+**The single-center 100% figure does not generalize.** Expect most, not all, patients to avoid surgery.
+
+## Other PD-1 studies
+
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     |                                                |     |                                          |     |                     |     |                                                                                         |    |
++=====+================================================+=====+==========================================+=====+=====================+=====+=========================================================================================+====+
+|     |                                                |     |                                          |     |                     |     |                                                                                         |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     | **Study**                                      |     | **Regimen**                              |     | **Rectal patients** |     | **Result**                                                                              |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     |                                                |     |                                          |     |                     |     |                                                                                         |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     | Chen et al., Lancet Gastroenterol Hepatol 2023 |     | Sintilimab                               |     | 16 evaluable        |     | Complete response 12 of 16 (75%): 9 clinical, 3 pathologic                              |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     |                                                |     |                                          |     |                     |     |                                                                                         |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     | Ludford et al., JCO 2023                       |     | Pembrolizumab, tumor-agnostic            |     | 8                   |     | Pathologic complete response 79% in resected colorectal tumors; rectal results mixed    |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     |                                                |     |                                          |     |                     |     |                                                                                         |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     | PICC-2, Lancet Oncol 2026                      |     | Toripalimab with or without celecoxib    |     | Colon and rectal    |     | Pathologic complete response 89% vs 69%; 7 obstructions or perforations in cT4 tumors   |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     |                                                |     |                                          |     |                     |     |                                                                                         |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     | BASKET, 2026                                   |     | Sintilimab x 6                           |     | 15 low rectal       |     | Complete clinical response 13 of 13 per protocol; no recurrence at 37.7 months          |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     |                                                |     |                                          |     |                     |     |                                                                                         |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     | RESET-R, 2026 (interim)                        |     | Nivolumab plus ipilimumab, 1 to 2 cycles |     | Interim             |     | Complete responses in all interim patients                                              |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+|     |                                                |     |                                          |     |                     |     |                                                                                         |    |
++-----+------------------------------------------------+-----+------------------------------------------+-----+---------------------+-----+-----------------------------------------------------------------------------------------+----+
+
+Context from colon cancer, NICHE-2 (Chalabi et al., NEJM 2024; Lancet 2026): nivolumab plus ipilimumab before surgery gave pathologic complete response in 68% and 3-year DFS of 100%.
+
+## NCCN algorithm: dMMR locally advanced disease
+
+flowchart TD
+  A["dMMR/MSI-H or POLE/POLD1 ultra-hypermutated<br/>T3, N any; T1-2, N1-2; T4, N any"] --> B["Checkpoint inhibitor for up to 6 months<br/>(neoadjuvant/definitive immunotherapy is the preferred approach)"]
+  B --> C["Re-evaluate every 2 to 3 months"]
+  C --> D["Complete clinical response:<br/>surveillance"]
+  C --> E["Consistent response:<br/>continue checkpoint inhibitor"]
+  E --> C
+  C --> F["Persistent disease at 6 months:<br/>long-course chemoradiation or short-course radiation"]
+  F --> G["Transabdominal resection,<br/>or consider surveillance if complete clinical response"]
+  A --> H["Alternative: total neoadjuvant therapy"]
+
+
+Paraphrased from the NCCN Rectal Cancer Guidelines, version 2.2026 (category 2A). ASCO guidelines recommend immunotherapy for MSI-high or dMMR locally advanced rectal cancer.
+
+## What the surgeon needs to know
+
+·     **Do not operate early.** Imaging lags behind endoscopy and biopsy; median time to radiographic complete response was 6.1 months
+
+·     **Nodes mislead.** Inflammatory nodes in dMMR tumors can lead to overstaging
+
+·     **Watch bulky cT4 tumors.** Obstruction and perforation during immune response were reported in PICC-2
+
+·     **Primary resistance exists.** A patient with persistent disease at 6 months goes to radiation-based therapy and TME
+
+·     **Follow-up is short.** Median about 2.5 years in the largest rectal cohort; long-term relapse risk is not yet known
+
+·     **Lynch syndrome:** germline testing, family counseling, and surveillance of the rest of the colon
+
+·     Fertility and sexual function are preserved; three patients in the rectal cohort later delivered healthy infants
+
+## What about MSS tumors?
+
+Adding PD-1 blockade to radiation-based neoadjuvant therapy in pMMR disease:
+
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     |                              |     |                                                                                      |     |                                                                                                    |    |
++=====+==============================+=====+======================================================================================+=====+====================================================================================================+====+
+|     |                              |     |                                                                                      |     |                                                                                                    |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     | **Trial**                    |     | **Design**                                                                           |     | **Result**                                                                                         |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     |                              |     |                                                                                      |     |                                                                                                    |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     | UNION (phase 3, n = 231)     |     | Short-course radiation, then camrelizumab plus CAPOX vs chemoradiation, then CAPOX   |     | Pathologic complete response 39.8% vs 15.3%; 3-year event-free survival 91.3% vs 77.4% (HR 0.33)   |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     |                              |     |                                                                                      |     |                                                                                                    |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     | NRG-GI002 (phase 2, n = 185) |     | TNT with or without pembrolizumab                                                    |     | Primary endpoint negative; pathologic complete response 31.9% vs 29.4%                             |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     |                              |     |                                                                                      |     |                                                                                                    |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     | TORCH (phase 2, n = 121)     |     | Short-course radiation plus toripalimab and CAPOX, two sequences                     |     | Complete response about 55% in both arms; no non-immunotherapy control                             |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+|     |                              |     |                                                                                      |     |                                                                                                    |    |
++-----+------------------------------+-----+--------------------------------------------------------------------------------------+-----+----------------------------------------------------------------------------------------------------+----+
+
+·     Meta-analysis of 6 randomized trials: pathologic complete response RR 1.79
+
+·     **Investigational.** The NCCN pMMR algorithm contains no checkpoint inhibitor
+
+# Putting it together
+
+## A decision framework
+
+flowchart TD
+  S["New rectal adenocarcinoma, no metastases"] --> M{"MMR / MSI status"}
+  M -->|"dMMR or MSI-high"| IO["PD-1 blockade up to 6 months<br/>reassess every 2 to 3 months"]
+  IO --> IO1["Complete response: surveillance"]
+  IO --> IO2["Persistent disease: radiation-based therapy, then TME"]
+  M -->|"pMMR / MSS"| R{"MRI risk and tumor height"}
+  R -->|"cT1-2 N0, or low-risk upper T3 N0"| SX["Surgery first"]
+  R -->|"Mid or upper T3 N0-1, clear MRF"| P["FOLFOX with selective chemoradiation,<br/>or TNT, or chemoradiation"]
+  R -->|"Low tumor, T4, EMVI, deposits,<br/>threatened MRF"| T["Total neoadjuvant therapy"]
+  P --> RS["Restage: exam, endoscopy, MRI"]
+  T --> RS
+  RS --> W["Complete clinical response:<br/>discuss watch and wait"]
+  RS --> X["Residual tumor: TME in the mesorectal plane"]
+
+
+Teaching synthesis of the NCCN (version 2.2026) and ASCO (2024) guidance; not a reproduction of either algorithm. Individual decisions belong in a multidisciplinary conference.
+
+## Take-home points
+
+1.   **The operation is the foundation.** Mesorectal plane and a clear CRM; the pathologist's grade of the specimen predicts recurrence
+
+2.   **MRI selects treatment.** CRM, EMVI, tumor deposits, depth, and height matter more than nodal size
+
+3.   **Radiation buys local control, not survival,** and costs function
+
+4.   **TNT** doubles complete response and reduces distant failure; survival benefit is clearest with induction mFOLFIRINOX
+
+5.   **RAPIDO is a warning for surgeons:** downsizing does not license a closer margin
+
+6.   **Radiation first, then chemotherapy,** when organ preservation is the goal; about half avoid TME at 5 years
+
+7.   **Watch and wait** means roughly one in four regrow, mostly within 2 years; surveillance must be strict and salvage prompt
+
+8.   **Test MMR in everyone.** dMMR tumors get PD-1 blockade first, and most patients avoid radiation and surgery
+
+## Cases for discussion
+
+**Case 1.** 52-year-old, tumor 4 cm from the anal verge, mrT3c N1, EMVI positive, MRF clear, pMMR. Strongly wishes to avoid a permanent stoma.
+
+**Case 2.** 61-year-old, tumor 10 cm from the verge, mrT3b N0, MRF clear by 8 mm, no EMVI, pMMR. Sexually active and worried about function.
+
+**Case 3.** 38-year-old, tumor 6 cm from the verge, mrT3 N1, MSH2 and MSH6 loss on immunohistochemistry.
+
+::: {.notes}
+Case 1: low tumor with EMVI. TNT is indicated. With organ preservation as a priority, chemoradiation followed by consolidation chemotherapy (OPRA) gives the best chance of a complete clinical response. Counsel about a regrowth rate of roughly one in four and the surveillance schedule. If the tumor persists, plan TME against the baseline MRI.
+
+Case 2: PROSPECT-eligible. FOLFOX for 6 cycles with chemoradiation only if regression is under 20%; local recurrence was under 2% in both arms and sexual function was better without radiation. Upfront surgery is also defensible for a low-risk upper rectal T3 N0 tumor.
+
+Case 3: dMMR. PD-1 blockade for up to 6 months with reassessment every 2 to 3 months. Do not start FOLFOX. Refer for germline testing. Counsel that the multicenter sustained complete response rate is about two thirds by investigator assessment, not 100%.
+:::
+
+# References
+
+## References: TME, margins, and imaging
+
+·     Adam, I. J., et al. "Role of Circumferential Margin Involvement in the Local Recurrence of Rectal Cancer." *Lancet*, 1994.
+
+·     Battersby, N. J., et al. "Prospective Validation of a Low Rectal Cancer Magnetic Resonance Imaging Staging System and Development of a Local Recurrence Risk Stratification Model: The MERCURY II Study." *Annals of Surgery*, 2016.
+
+·     Heald, R. J., and R. D. Ryall. "Recurrence and Survival After Total Mesorectal Excision for Rectal Cancer." *Lancet*, 1986.
+
+·     Heald, R. J., et al. "Rectal Cancer: The Basingstoke Experience of Total Mesorectal Excision, 1978-1997." *Archives of Surgery*, 1998.
+
+·     Kapiteijn, E., et al. "Impact of the Introduction and Training of Total Mesorectal Excision on Recurrence and Survival in Rectal Cancer in the Netherlands." *British Journal of Surgery*, 2002.
+
+·     Kassam, Z., et al. "SAR User Guide to the Rectal MR Synoptic Report (Primary Staging)." *Abdominal Radiology*, 2023.
+
+·     Kitz, J., et al. "Association of Plane of Total Mesorectal Excision With Prognosis of Rectal Cancer: Secondary Analysis of the CAO/ARO/AIO-04 Phase 3 Randomized Clinical Trial." *JAMA Surgery*, 2018.
+
+·     Law, W. L., and K. W. Chu. "Anterior Resection for Rectal Cancer With Mesorectal Excision: A Prospective Evaluation of 622 Patients." *Annals of Surgery*, 2004.
+
+·     MacFarlane, J. K., et al. "Mesorectal Excision for Rectal Cancer." *Lancet*, 1993.
+
+·     Martling, A. L., et al. "Effect of a Surgical Training Programme on Outcome of Rectal Cancer in the County of Stockholm." *Lancet*, 2000.
+
+·     MERCURY Study Group. "Diagnostic Accuracy of Preoperative Magnetic Resonance Imaging in Predicting Curative Resection of Rectal Cancer: Prospective Observational Study." *BMJ*, vol. 333, no. 7572, 2006, p. 779.
+
+·     Nagtegaal, I. D., and P. Quirke. "What Is the Role for the Circumferential Margin in the Modern Treatment of Rectal Cancer?" *Journal of Clinical Oncology*, 2008.
+
+·     Quirke, P., et al. "Local Recurrence of Rectal Adenocarcinoma Due to Inadequate Surgical Resection: Histopathological Study of Lateral Tumour Spread and Surgical Excision." *Lancet*, 1986.
+
+·     Quirke, P., et al. "Effect of the Plane of Surgery Achieved on Local Recurrence in Patients With Operable Rectal Cancer: A Prospective Study Using Data From the MRC CR07 and NCIC-CTG CO16 Randomised Clinical Trial." *Lancet*, 2009.
+
+·     Shirouzu, K., et al. "Distal Spread of Rectal Cancer and Optimal Distal Margin of Resection for Sphincter-Preserving Surgery." *Cancer*, 1995.
+
+·     Tan, J. J., et al. "Prognostic Importance of MRI-Detected Extramural Venous Invasion in Rectal Cancer: A Literature Review and Systematic Meta-Analysis." *International Journal of Radiation Oncology, Biology, Physics*, 2021.
+
+·     Taylor, F. G., et al. "Preoperative High-Resolution Magnetic Resonance Imaging Can Identify Good Prognosis Stage I, II, and III Rectal Cancer Best Managed by Surgery Alone." *Annals of Surgery*, 2011.
+
+·     Taylor, F. G., et al. "Preoperative Magnetic Resonance Imaging Assessment of Circumferential Resection Margin Predicts Disease-Free Survival and Local Recurrence: 5-Year Follow-Up Results of the MERCURY Study." *Journal of Clinical Oncology*, 2014.
+
+·     Wibe, A., et al. "Total Mesorectal Excision for Rectal Cancer: What Can Be Achieved by a National Audit?" *Colorectal Disease*, 2003.
+
+## References: surgical approach and lateral nodes
+
+·     Bonjer, H. J., et al. "A Randomized Trial of Laparoscopic versus Open Surgery for Rectal Cancer." *New England Journal of Medicine*, 2015.
+
+·     Civilka, A., et al. "Long-Term (5 Years or More) Low Anterior Resection Syndrome and Health Related Quality of Life in Rectal Cancer Patients: A Systematic Review." *Diseases of the Colon and Rectum*, 2026.
+
+·     Creavin, B., et al. "Oncological Outcomes of Laparoscopic Versus Open Rectal Cancer Resections: Meta-Analysis of Randomized Clinical Trials." *British Journal of Surgery*, 2021.
+
+·     Feng, Q., et al. "Robotic Versus Laparoscopic Surgery for Middle and Low Rectal Cancer (REAL): Short-Term Outcomes of a Multicentre Randomised Controlled Trial." *Lancet Gastroenterology and Hepatology*, 2022.
+
+·     Feng, Q., et al. "Robotic vs Laparoscopic Surgery for Middle and Low Rectal Cancer: The REAL Randomized Clinical Trial." *JAMA*, 2025.
+
+·     Fleshman, J., et al. "Effect of Laparoscopic-Assisted Resection vs Open Resection of Stage II or III Rectal Cancer on Pathologic Outcomes: The ACOSOG Z6051 Randomized Clinical Trial." *JAMA*, 2015.
+
+·     Fleshman, J., et al. "Disease-Free Survival and Local Recurrence for Laparoscopic Resection Compared With Open Resection of Stage II to III Rectal Cancer: Follow-Up Results of the ACOSOG Z6051 Randomized Controlled Trial." *Annals of Surgery*, 2019.
+
+·     Fujita, S., et al. "Mesorectal Excision With or Without Lateral Lymph Node Dissection for Clinical Stage II/III Lower Rectal Cancer (JCOG0212): A Multicenter, Randomized Controlled, Noninferiority Trial." *Annals of Surgery*, 2017.
+
+·     Guillou, P. J., et al. "Short-Term Endpoints of Conventional Versus Laparoscopic-Assisted Surgery in Patients With Colorectal Cancer (MRC CLASICC Trial): Multicentre, Randomised Controlled Trial." *Lancet*, 2005.
+
+·     Hajibandeh, S., et al. "Meta-Analysis of Survival and Functional Outcomes After Total Mesorectal Excision With or Without Lateral Pelvic Lymph Node Dissection in Rectal Cancer Surgery." *Surgery*, 2020.
+
+·     Jayne, D., et al. "Effect of Robotic-Assisted vs Conventional Laparoscopic Surgery on Risk of Conversion to Open Laparotomy Among Patients Undergoing Resection for Rectal Cancer: The ROLARR Randomized Clinical Trial." *JAMA*, 2017.
+
+·     Jiang, W., et al. "Laparoscopy-Assisted Versus Open Surgery for Low Rectal Cancer (LASRE): 3-Year Survival Outcomes of a Multicentre, Randomised, Controlled, Non-Inferiority Trial." *Lancet Gastroenterology and Hepatology*, 2025.
+
+·     Ogura, A., et al. "Neoadjuvant (Chemo)radiotherapy With Total Mesorectal Excision Only Is Not Sufficient to Prevent Lateral Local Recurrence in Enlarged Nodes: Results of the Multicenter Lateral Node Study of Patients With Low cT3/4 Rectal Cancer." *Journal of Clinical Oncology*, 2019.
+
+·     Ogura, A., et al. "Lateral Nodal Features on Restaging Magnetic Resonance Imaging Associated With Lateral Local Recurrence in Low Rectal Cancer After Neoadjuvant Chemoradiotherapy or Radiotherapy." *JAMA Surgery*, 2019.
+
+·     Park, J. W., et al. "Open Versus Laparoscopic Surgery for Mid or Low Rectal Cancer After Neoadjuvant Chemoradiotherapy (COREAN Trial): 10-Year Follow-Up of an Open-Label, Non-Inferiority, Randomised Controlled Trial." *Lancet Gastroenterology and Hepatology*, 2021.
+
+·     Stevenson, A. R., et al. "Effect of Laparoscopic-Assisted Resection vs Open Resection on Pathological Outcomes in Rectal Cancer: The ALaCaRT Randomized Clinical Trial." *JAMA*, 2015.
+
+·     Stevenson, A. R. L., et al. "Disease-Free Survival and Local Recurrence After Laparoscopic-Assisted Resection or Open Resection for Rectal Cancer: The Australasian Laparoscopic Cancer of the Rectum Randomized Clinical Trial." *Annals of Surgery*, 2019.
+
+·     Sun, R., et al. "The Incidence and Risk Factors of Low Anterior Resection Syndrome (LARS) After Sphincter-Preserving Surgery of Rectal Cancer: A Systematic Review and Meta-Analysis." *Supportive Care in Cancer*, 2021.
+
+·     Tuynman, J. B., et al. "Transanal Total Mesorectal Excision Versus Laparoscopic Total Mesorectal Excision for Mid and Low Rectal Cancer (COLOR III): Short-Term Outcomes of an International, Multicentre, Phase 3, Randomised, Controlled, Non-Inferiority Trial." *Lancet Gastroenterology and Hepatology*, 2026.
+
+·     van Oostendorp, S. E., et al. "Locoregional Recurrences After Transanal Total Mesorectal Excision of Rectal Cancer During Implementation." *British Journal of Surgery*, 2020.
+
+·     Wasmuth, H. H., et al. "Transanal Total Mesorectal Excision for Rectal Cancer Has Been Suspended in Norway." *British Journal of Surgery*, 2020.
+
+·     Zeng, Z., et al. "Transanal vs Laparoscopic Total Mesorectal Excision and 3-Year Disease-Free Survival in Rectal Cancer: The TaLaR Randomized Clinical Trial." *JAMA*, 2025.
+
+## References: radiation and chemotherapy
+
+·     Allegra, C. J., et al. "Neoadjuvant 5-FU or Capecitabine Plus Radiation With or Without Oxaliplatin in Rectal Cancer Patients: A Phase III Randomized Clinical Trial." *Journal of the National Cancer Institute*, 2015.
+
+·     Aschele, C., et al. "Primary Tumor Response to Preoperative Chemoradiation With or Without Oxaliplatin in Locally Advanced Rectal Cancer: Pathologic Results of the STAR-01 Randomized Phase III Trial." *Journal of Clinical Oncology*, vol. 29, no. 20, 2011, pp. 2773-80.
+
+·     Bonnetain, F., et al. "What Is the Clinical Benefit of Preoperative Chemoradiotherapy With 5FU/Leucovorin for T3-4 Rectal Cancer in a Pooled Analysis of EORTC 22921 and FFCD 9203 Trials: Surrogacy in Question?" *European Journal of Cancer*, vol. 48, no. 12, 2012, pp. 1781-90.
+
+·     Bosset, J. F., et al. "Chemotherapy with Preoperative Radiotherapy in Rectal Cancer." *New England Journal of Medicine*, 2006.
+
+·     Bosset, J. F., et al. "Fluorouracil-Based Adjuvant Chemotherapy After Preoperative Chemoradiotherapy in Rectal Cancer: Long-Term Results of the EORTC 22921 Randomised Study." *Lancet Oncology*, vol. 15, no. 2, 2014, pp. 184-90.
+
+·     Breugom, A. J., et al. "Adjuvant Chemotherapy After Preoperative (Chemo)radiotherapy and Surgery for Patients With Rectal Cancer: A Systematic Review and Meta-Analysis of Individual Patient Data." *Lancet Oncology*, vol. 16, no. 2, 2015, pp. 200-07.
+
+·     Breugom, A. J., et al. "Adjuvant Chemotherapy for Rectal Cancer Patients Treated With Preoperative (Chemo)radiotherapy and Total Mesorectal Excision: A Dutch Colorectal Cancer Group (DCCG) Randomized Phase III Trial." *Annals of Oncology*, vol. 26, no. 4, 2015, pp. 696-701.
+
+·     Deng, Y., et al. "Neoadjuvant Modified FOLFOX6 With or Without Radiation Versus Fluorouracil Plus Radiation for Locally Advanced Rectal Cancer: Final Results of the Chinese FOWARC Trial." *Journal of Clinical Oncology*, vol. 37, no. 34, 2019, pp. 3223-33.
+
+·     Erlandsson, J., et al. "Optimal Fractionation of Preoperative Radiotherapy and Timing to Surgery for Rectal Cancer (Stockholm III): A Multicentre, Randomised, Non-Blinded, Phase 3, Non-Inferiority Trial." *Lancet Oncology*, vol. 18, no. 3, 2017, pp. 336-46.
+
+·     Folkesson, J., et al. "Swedish Rectal Cancer Trial: Long Lasting Benefits From Radiotherapy on Survival and Local Recurrence Rate." *Journal of Clinical Oncology*, vol. 23, no. 24, 2005, pp. 5644-50.
+
+·     Gastrointestinal Tumor Study Group. "Prolongation of the Disease-Free Interval in Surgically Treated Rectal Carcinoma." *New England Journal of Medicine*, 1985.
+
+·     Gérard, J. P., et al. "Preoperative Radiotherapy With or Without Concurrent Fluorouracil and Leucovorin in T3-4 Rectal Cancers: Results of FFCD 9203." *Journal of Clinical Oncology*, 2006.
+
+·     Gérard, J. P., et al. "Clinical Outcome of the ACCORD 12/0405 PRODIGE 2 Randomized Trial in Rectal Cancer." *Journal of Clinical Oncology*, 2012.
+
+·     Glynne-Jones, R., et al. "Chronicle: Results of a Randomised Phase III Trial in Locally Advanced Rectal Cancer After Neoadjuvant Chemoradiation Randomising Postoperative Adjuvant Capecitabine Plus Oxaliplatin (XELOX) Versus Control." *Annals of Oncology*, 2014.
+
+·     Hofheinz, R. D., et al. "Chemoradiotherapy With Capecitabine Versus Fluorouracil for Locally Advanced Rectal Cancer: A Randomised, Multicentre, Non-Inferiority, Phase 3 Trial." *Lancet Oncology*, 2012.
+
+·     Hong, Y. S., et al. "Oxaliplatin-Based Adjuvant Chemotherapy for Rectal Cancer After Preoperative Chemoradiotherapy (ADORE): Long-Term Results of a Randomized Controlled Trial." *Journal of Clinical Oncology*, 2019.
+
+·     Kapiteijn, E., et al. "Preoperative Radiotherapy Combined with Total Mesorectal Excision for Resectable Rectal Cancer." *New England Journal of Medicine*, 2001.
+
+·     Krook, J. E., et al. "Effective Surgical Adjuvant Therapy for High-Risk Rectal Carcinoma." *New England Journal of Medicine*, 1991.
+
+·     Mei, W. J., et al. "Neoadjuvant Chemotherapy With CAPOX Versus Chemoradiation for Locally Advanced Rectal Cancer With Uninvolved Mesorectal Fascia (CONVERT): Final Results of a Phase III Trial." *Journal of Clinical Oncology*, 2026.
+
+·     Narang, A. K., and J. Meyer. "Neoadjuvant Short-Course Radiation Therapy for Rectal Cancer: Trends and Controversies." *Current Oncology Reports*, 2018.
+
+·     Ngan, S. Y., et al. "Randomized Trial of Short-Course Radiotherapy Versus Long-Course Chemoradiation Comparing Rates of Local Recurrence in Patients With T3 Rectal Cancer: Trans-Tasman Radiation Oncology Group Trial 01.04." *Journal of Clinical Oncology*, 2012.
+
+·     Peeters, K. C., et al. "Late Side Effects of Short-Course Preoperative Radiotherapy Combined With Total Mesorectal Excision for Rectal Cancer: Increased Bowel Dysfunction in Irradiated Patients." *Journal of Clinical Oncology*, 2005.
+
+·     Peeters, K. C., et al. "The TME Trial After a Median Follow-Up of 6 Years: Increased Local Control but No Survival Benefit in Irradiated Patients With Resectable Rectal Carcinoma." *Annals of Surgery*, 2007.
+
+·     Rödel, C., et al. "Oxaliplatin Added to Fluorouracil-Based Preoperative Chemoradiotherapy and Postoperative Chemotherapy of Locally Advanced Rectal Cancer (the German CAO/ARO/AIO-04 Study): Final Results of the Multicentre, Open-Label, Randomised, Phase 3 Trial." *Lancet Oncology*, 2015.
+
+·     Sainato, A., et al. "No Benefit of Adjuvant Fluorouracil Leucovorin Chemotherapy After Neoadjuvant Chemoradiotherapy in Locally Advanced Cancer of the Rectum (LARC): Long Term Results of a Randomized Trial (I-CNR-RT)." *Radiotherapy and Oncology*, vol. 113, no. 2, 2014, pp. 223-29.
+
+·     Sauer, R., et al. "Preoperative versus Postoperative Chemoradiotherapy for Rectal Cancer." *New England Journal of Medicine*, 2004.
+
+·     Sauer, R., et al. "Preoperative Versus Postoperative Chemoradiotherapy for Locally Advanced Rectal Cancer: Results of the German CAO/ARO/AIO-94 Randomized Phase III Trial After a Median Follow-Up of 11 Years." *Journal of Clinical Oncology*, vol. 30, no. 16, 2012, pp. 1926-33.
+
+·     Schmoll, H. J., et al. "Pre- and Postoperative Capecitabine Without or With Oxaliplatin in Locally Advanced Rectal Cancer: PETACC 6 Trial." *Journal of Clinical Oncology*, 2021.
+
+·     Schrag, D., et al. "Preoperative Treatment of Locally Advanced Rectal Cancer." *New England Journal of Medicine*, 2023.
+
+·     Sebag-Montefiore, D., et al. "Preoperative Radiotherapy Versus Selective Postoperative Chemoradiotherapy in Patients With Rectal Cancer (MRC CR07 and NCIC-CTG C016): A Multicentre, Randomised Trial." *Lancet*, 2009.
+
+·     van Gijn, W., et al. "Preoperative Radiotherapy Combined With Total Mesorectal Excision for Resectable Rectal Cancer: 12-Year Follow-Up of the Multicentre, Randomised Controlled TME Trial." *Lancet Oncology*, 2011.
+
+·     Wolpin, B. M., et al. "Adjuvant Treatment of Colorectal Cancer." *CA: A Cancer Journal for Clinicians*, 2007.
+
+·     Zhang, J., et al. "Neoadjuvant Modified Infusional Fluorouracil, Leucovorin, and Oxaliplatin With or Without Radiation Versus Fluorouracil Plus Radiation for Locally Advanced Rectal Cancer: Updated Results of the FOWARC Study After a Median Follow-Up of 10 Years." *Journal of Clinical Oncology*, vol. 43, no. 6, 2025, pp. 633-40.
+
+## References: TNT and organ preservation
+
+·     Bahadoer, R. R., et al. "Short-Course Radiotherapy Followed by Chemotherapy Before Total Mesorectal Excision (TME) Versus Preoperative Chemoradiotherapy, TME, and Optional Adjuvant Chemotherapy in Locally Advanced Rectal Cancer (RAPIDO): A Randomised, Open-Label, Phase 3 Trial." *Lancet Oncology*, vol. 22, no. 1, 2021, pp. 29-42.
+
+·     Baron, D., et al. "A Phase III Randomised Trial on the Addition of a Contact X-Ray Brachytherapy Boost to Standard Neoadjuvant Chemo-Radiotherapy for Organ Preservation in Early Rectal Adenocarcinoma: 5 Year Results of the OPERA Trial." *Annals of Oncology*, 2025.
+
+·     Ciseł, B., et al. "Long-Course Preoperative Chemoradiation Versus 5 x 5 Gy and Consolidation Chemotherapy for Clinical T4 and Fixed Clinical T3 Rectal Cancer: Long-Term Results of the Randomized Polish II Study." *Annals of Oncology*, 2019.
+
+·     Conroy, T., et al. "Neoadjuvant Chemotherapy With FOLFIRINOX and Preoperative Chemoradiotherapy for Patients With Locally Advanced Rectal Cancer (UNICANCER-PRODIGE 23): A Multicentre, Randomised, Open-Label, Phase 3 Trial." *Lancet Oncology*, vol. 22, no. 5, 2021, pp. 702-15.
+
+·     Conroy, T., et al. "Total Neoadjuvant Therapy With mFOLFIRINOX Versus Preoperative Chemoradiotherapy in Patients With Locally Advanced Rectal Cancer: Long-Term Results of the UNICANCER-PRODIGE 23 Trial." *Annals of Oncology*, vol. 35, no. 10, 2024, pp. 873-81.
+
+·     Dijkstra, E. A., et al. "Locoregional Failure During and After Short-Course Radiotherapy Followed by Chemotherapy and Surgery Compared With Long-Course Chemoradiotherapy and Surgery: A 5-Year Follow-Up of the RAPIDO Trial." *Annals of Surgery*, vol. 278, no. 4, 2023, pp. e766-e772.
+
+·     Fernandez, L. M., et al. "Conditional Recurrence-Free Survival of Clinical Complete Responders Managed by Watch and Wait After Neoadjuvant Chemoradiotherapy for Rectal Cancer in the International Watch and Wait Database." *Lancet Oncology*, 2021.
+
+·     Fernandez, L. M., et al. "Risks of Organ Preservation in Rectal Cancer: Data From Two International Registries on Rectal Cancer." *Journal of Clinical Oncology*, 2025.
+
+·     Fokas, E., et al. "Randomized Phase II Trial of Chemoradiotherapy Plus Induction or Consolidation Chemotherapy as Total Neoadjuvant Therapy for Locally Advanced Rectal Cancer: CAO/ARO/AIO-12." *Journal of Clinical Oncology*, vol. 37, no. 34, 2019, pp. 3212-22.
+
+·     Fokas, E., et al. "Chemoradiotherapy Plus Induction or Consolidation Chemotherapy as Total Neoadjuvant Therapy for Patients With Locally Advanced Rectal Cancer: Long-term Results of the CAO/ARO/AIO-12 Randomized Clinical Trial." *JAMA Oncology*, 2022.
+
+·     Garcia-Aguilar, J., et al. "Organ Preservation in Patients With Rectal Adenocarcinoma Treated With Total Neoadjuvant Therapy." *Journal of Clinical Oncology*, vol. 40, no. 23, 2022, pp. 2546-56.
+
+·     Habr-Gama, A., et al. "Operative Versus Nonoperative Treatment for Stage 0 Distal Rectal Cancer Following Chemoradiation Therapy: Long-Term Results." *Annals of Surgery*, 2004.
+
+·     Jin, J., et al. "Multicenter, Randomized, Phase III Trial of Short-Term Radiotherapy Plus Chemotherapy Versus Long-Term Chemoradiotherapy in Locally Advanced Rectal Cancer (STELLAR)." *Journal of Clinical Oncology*, 2022.
+
+·     Lai, S. H., et al. "Rectal Cancer Watch-and-Wait Management: Experience of 545 Patients From the US Rectal Cancer Research Group." *Diseases of the Colon and Rectum*, 2025.
+
+·     Prata, I., et al. "Factors Influencing Locoregional Recurrence Rates in Locally Advanced Rectal Cancer After Total Neoadjuvant Treatment Versus Chemoradiotherapy in the RAPIDO Trial." *British Journal of Surgery*, 2025.
+
+·     Scott, A. J., et al. "Management of Locally Advanced Rectal Cancer: ASCO Guideline." *Journal of Clinical Oncology*, 2024.
+
+·     Socha, J., et al. "The Risk of Distant Metastases in Rectal Cancer Managed by a Watch-and-Wait Strategy: A Systematic Review and Meta-Analysis." *Radiotherapy and Oncology*, 2020.
+
+·     Tang, Y., et al. "Five-Year Outcomes of Short-Term Radiotherapy Plus Chemotherapy Versus Long-Term Chemoradiotherapy for Locally Advanced Rectal Cancer: Updated Results of the STELLAR Trial." *Journal of Clinical Oncology*, 2026.
+
+·     Thompson, H. M., et al. "Organ Preservation and Survival by Clinical Response Grade in Patients With Rectal Cancer Treated With Total Neoadjuvant Therapy: A Secondary Analysis of the OPRA Randomized Clinical Trial." *JAMA Network Open*, 2024.
+
+·     van der Valk, M. J. M., et al. "Long-Term Outcomes of Clinical Complete Responders After Neoadjuvant Treatment for Rectal Cancer in the International Watch and Wait Database (IWWD): An International Multicentre Registry Study." *Lancet*, vol. 391, no. 10139, 2018, pp. 2537-45.
+
+·     Verheij, F. S., et al. "Long-Term Results of Organ Preservation in Patients With Rectal Adenocarcinoma Treated With Total Neoadjuvant Therapy: The Randomized Phase II OPRA Trial." *Journal of Clinical Oncology*, vol. 42, no. 5, 2024, pp. 500-06.
+
+·     Wang, X., et al. "Total Neoadjuvant Therapy With Long-Course Radiotherapy Versus Chemoradiotherapy in High-Risk Locally Advanced Rectal Cancer (TNTCRT): A Multicenter, Randomized, Phase III Trial." *Journal of Clinical Oncology*, vol. 44, no. 25, 2026, pp. 2409-21.
+
+·     Williams, H., et al. "Accuracy of Flexible Sigmoidoscopy and MRI in Restaging Rectal Cancer After Neoadjuvant Therapy: A Secondary Analysis of the OPRA Randomized Clinical Trial." *Annals of Surgery*, 2025.
+
+·     Williams, H., et al. "Survival Among Patients Treated With Total Mesorectal Excision or Selective Watch-and-Wait After Total Neoadjuvant Therapy: A Pooled Analysis of the CAO/ARO/AIO-12 and OPRA Randomized Phase II Trials." *Annals of Oncology*, vol. 36, no. 5, 2025, pp. 543-47.
+
+## References: immunotherapy and guidelines
+
+·     Cercek, A., et al. "Mismatch Repair-Deficient Rectal Cancer and Resistance to Neoadjuvant Chemotherapy." *Clinical Cancer Research*, 2020.
+
+·     Cercek, A., et al. "PD-1 Blockade in Mismatch Repair-Deficient, Locally Advanced Rectal Cancer." *New England Journal of Medicine*, 2022.
+
+·     Cercek, A., et al. "Nonoperative Management of Mismatch Repair-Deficient Tumors." *New England Journal of Medicine*, 2025.
+
+·     Cercek, A., et al. "Clinical Complete Response With Dostarlimab Monotherapy in dMMR/MSI-H Locally Advanced Rectal Cancer: First Results From the Global AZUR-1 Trial." *Annals of Oncology*, 2026.
+
+·     Chalabi, M., et al. "Neoadjuvant Immunotherapy in Locally Advanced Mismatch Repair-Deficient Colon Cancer." *New England Journal of Medicine*, 2024.
+
+·     Chalabi, M., et al. "Disease-Free Survival and Overall Survival After Neoadjuvant Immunotherapy in Mismatch Repair-Deficient Colon Cancer in the Netherlands: Results of the Single-Arm, Multicentre, Phase 2, NICHE-2 Trial." *Lancet*, 2026.
+
+·     Chen, G., et al. "Neoadjuvant PD-1 Blockade With Sintilimab in Mismatch-Repair Deficient, Locally Advanced Rectal Cancer: An Open-Label, Single-Centre Phase 2 Study." *Lancet Gastroenterology and Hepatology*, 2023.
+
+·     Elez, E. "Nonoperative Management of dMMR Tumors: A Patient-Centered Approach." *New England Journal of Medicine*, 2025.
+
+·     ESGAR Rectal Imaging Guideline Group. "MRI to Guide Clinical Management of Rectal Cancer: Updated Consensus Recommendations From the European Society of Gastrointestinal and Abdominal Radiology (ESGAR), Part I: Primary Staging." *European Radiology*, 2026.
+
+·     Food and Drug Administration. *Jemperli (Dostarlimab-gxly) Prescribing Information*. 2026.
+
+·     Hu, H., et al. "Neoadjuvant Toripalimab Plus Celecoxib Versus Toripalimab Monotherapy for Mismatch Repair-Deficient or Microsatellite Instability-High, Locally Advanced Colorectal Cancer (PICC-2): An Open-Label, Multicentre, Randomised, Phase 2 Trial." *Lancet Oncology*, 2026.
+
+·     Langenfeld, S. J., et al. "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Rectal Cancer 2023 Supplement." *Diseases of the Colon and Rectum*, 2024.
+
+·     Li, Y., et al. "Neoadjuvant Chemoradiotherapy With or Without PD-1 Inhibitors in MMR-Proficient Non-Metastatic Rectal Cancer: A Meta-Analysis of Randomized Controlled Trials." *Frontiers in Immunology*, 2026.
+
+·     Ludford, K., et al. "Neoadjuvant Pembrolizumab in Localized Microsatellite Instability High/Deficient Mismatch Repair Solid Tumors." *Journal of Clinical Oncology*, vol. 41, no. 12, 2023, pp. 2181-90.
+
+·     Marmorino, F., et al. "Neoadjuvant Immunotherapy for dMMR/MSI-H Locally Advanced Rectal Cancer Patients: Demystifying the 100% Clinical Complete Response Paradigm." *Oncologist*, 2025.
+
+·     National Comprehensive Cancer Network. *NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer*. Version 2.2026, 7 Apr. 2026.
+
+·     Pei, F., et al. "Watch-and-Wait After Neoadjuvant PD-1 Blockade in Nonmetastatic dMMR/MSI-H Lower Rectal Cancer: A Phase 2 Trial (BASKET)." *Cancer Immunology Research*, 2026.
+
+·     Rahma, O. E., et al. "Use of Total Neoadjuvant Therapy for Locally Advanced Rectal Cancer: Initial Results From the Pembrolizumab Arm of a Phase 2 Randomized Clinical Trial." *JAMA Oncology*, 2021.
+
+·     Tao, K., et al. "Neoadjuvant Short-Course Radiotherapy Followed by Camrelizumab and Chemotherapy Versus Standard of Care for Locally Advanced Rectal Cancer (UNION): A Prespecified Interim Analysis of a Multicentre, Open-Label, Randomised, Phase 3 Trial." *Lancet Oncology*, 2026.
+
+·     Tarpgaard, L. S., et al. "Effect of One or Two Cycles of Dual Immunotherapy With Nivolumab and Ipilimumab in Patients With Mismatch Repair-Deficient Rectal Cancer (RESET-R): Interim Results From a Multicentre, Single-Arm, Phase 2 Trial." *Lancet Gastroenterology and Hepatology*, 2026.
+
+·     Xia, F., et al. "Randomized Phase II Trial of Immunotherapy-Based Total Neoadjuvant Therapy for Proficient Mismatch Repair or Microsatellite Stable Locally Advanced Rectal Cancer (TORCH)." *Journal of Clinical Oncology*, 2024.
+
+·     You, Y. N., et al. "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Rectal Cancer." *Diseases of the Colon and Rectum*, 2020.
 
 ## GI Stromal Tumors
 
@@ -21,9 +1665,9 @@ bibliography: zotero.bib
 
 | Category               |   Stage    | Treatment                  |
 |------------------------|:----------:|:---------------------------|
-| \[Dyplasia\]           |    Tis     | Radiofrequency Ablation    |
-| \[Superficial Tumors\] |    T1a     | Endoscopic Therapy         |
-| \[Localized Tumors\]   |   T1b T2   | Surgery                    |
+| [Dyplasia]           |    Tis     | Radiofrequency Ablation    |
+| [Superficial Tumors] |    T1a     | Endoscopic Therapy         |
+| [Localized Tumors]   |   T1b T2   | Surgery                    |
 | [Locally-advanced]     | T3 or N^+^ | ChemoRT → Surgery          |
 | [Metastatic]           |     M1     | Chemotherapy +/- Radiation |
 
@@ -51,7 +1695,7 @@ Tyrosine kinase gain of function mutations - KIT2 - PDGRFA3 Genetic inactivation
 
 ::::: columns
 ::: {.column width="30%"}
-Short-course RT $\rightarrow$ Chemo $\rightarrow$ Surgery vs ChemoRT $\rightarrow$ TME +/- Chemo
+Short-course RT $rightarrow$ Chemo $rightarrow$ Surgery vs ChemoRT $rightarrow$ TME +/- Chemo
 :::
 
 ::: {.column width="70%"}
@@ -75,12 +1719,12 @@ Consolidation Chemotherapy
 
 ## EORTC 22921
 
--   Bossset Lancet Oncol p 184 2014
+- Bossset Lancet Oncol p 184 2014
 
 ## Prodige 23
 
--   PHase 3 RCT n=461
--   mFOLFIRINOX -\> CRT -\> Surgery -\> Adjuvant Chemo
+- PHase 3 RCT n=461
+- mFOLFIRINOX -\> CRT -\> Surgery -\> Adjuvant Chemo
 
 Patients with dysphagia almost always are T3 tumors (and don't need EUS)
 
@@ -88,9 +1732,9 @@ Patients with dysphagia almost always are T3 tumors (and don't need EUS)
 
 Patients with dysphagia to solids or weight loss or tumor length \>3cm are unlikely to have T1-2 tumors and can be initially evaluated with \[PET Scan\]
 
--   Disease confined to the esophagus and regional nodes $\rightarrow$ [Locally-advanced]
--   Metastatic disease $\rightarrow$ [Metastatic]
--   N3 $\rightarrow$ induction chemotherapy followed by chemoradiation and surgical evaluation.
+- Disease confined to the esophagus and regional nodes $\rightarrow$ [Locally-advanced]
+- Metastatic disease $\rightarrow$ [Metastatic]
+- N3 $\rightarrow$ induction chemotherapy followed by chemoradiation and surgical evaluation.
 
 ## ACOSOG ZZ9001
 
@@ -124,18 +1768,18 @@ Genetic mutations can predict respoinse to imatinib [^1]
 
 For patients with locally-advanced esophageal cancer, improved survival with adjunctive therapy. There are two options:
 
--   ChemoRT $\rightarrow$ Surgery (\[CROSS Trial\])
--   Chemo $\rightarrow$ Surgery $\rightarrow$ Chemo ([EsoPEC Trial])
+- ChemoRT $\rightarrow$ Surgery (\[CROSS Trial\])
+- Chemo $\rightarrow$ Surgery $\rightarrow$ Chemo ([EsoPEC Trial])
 
 ## Positive Margins
 
--   368 esophageal cancer patients randomized:
-    -   Surgery alone
-    -   Chemo+RT $\rightarrow$ Surgery
--   75% adenocarcinoma
--   T3: 80%. T2: 17%
--   median age=60
--   longer survival with Chemo+RT $\rightarrow$ Surgery
+- 368 esophageal cancer patients randomized:
+  - Surgery alone
+  - Chemo+RT $\rightarrow$ Surgery
+- 75% adenocarcinoma
+- T3: 80%. T2: 17%
+- median age=60
+- longer survival with Chemo+RT $\rightarrow$ Surgery
 
 ::: aside
 Gronchi JAMA Surg 2020
@@ -143,13 +1787,13 @@ Gronchi JAMA Surg 2020
 
 ## Imatinib 1yr vs 3 yr
 
--   368 esophageal cancer patients randomized:
-    -   Surgery alone
-    -   Chemo+RT $\rightarrow$ Surgery
--   75% adenocarcinoma
--   T3: 80%. T2: 17%
--   median age=60
--   longer survival with Chemo+RT $\rightarrow$ Surgery
+- 368 esophageal cancer patients randomized:
+  - Surgery alone
+  - Chemo+RT $\rightarrow$ Surgery
+- 75% adenocarcinoma
+- T3: 80%. T2: 17%
+- median age=60
+- longer survival with Chemo+RT $\rightarrow$ Surgery
 
 ::: aside
 Joensuu JAMA Oncology 2020
@@ -157,13 +1801,13 @@ Joensuu JAMA Oncology 2020
 
 ## Wild-Type GIST
 
--   SDH-Deficient
-    -   SDHx mutation
-    -   SDH wild-type
-    -   Associated with Carney-Stratakis syndrome
--   No SDH Deficiency
-    -   NF1-GIST
-    -   Sporadic Wild-Type GIST
+- SDH-Deficient
+  - SDHx mutation
+  - SDH wild-type
+  - Associated with Carney-Stratakis syndrome
+- No SDH Deficiency
+  - NF1-GIST
+  - Sporadic Wild-Type GIST
 
 ::: aside
 Weldon JCS 2017
@@ -171,9 +1815,9 @@ Weldon JCS 2017
 
 ## NF1-associated GIST
 
--   Multicentric (33%)
--   Median age 46
--   Small bowel \>\> Duodenum \>\> Stomach
+- Multicentric (33%)
+- Median age 46
+- Small bowel \>\> Duodenum \>\> Stomach
 
 ::: aside
 Weldon JCS 2017
@@ -271,10 +1915,10 @@ Adjuvant nivolumab group had better survival
 
 ## Neoadjuvant Chemo for EsoCA
 
--   MAGIC trial (gastric): ECF[^2]$\rightarrow$Surgery$\rightarrow$ECF *vs* Surgery\
--   OEO2 Trial: (esophageal) Chemo$\rightarrow$Surgery$\rightarrow$ Chemo *vs* Surgery\
--   FLOT (gastric): FLOT[^3]$\rightarrow$Surgery$\rightarrow$ FLOT *vs* ECF$\rightarrow$Surgery$\rightarrow$ECF
--   EsoPEC: (esophageal):FLOT$\rightarrow$Surgery$\rightarrow$FLOT *vs* ChemoRT$\rightarrow$Surgery (CROSS)
+- MAGIC trial (gastric): ECF[^2]$\rightarrow$Surgery$\rightarrow$ECF *vs* Surgery\
+- OEO2 Trial: (esophageal) Chemo$\rightarrow$Surgery$\rightarrow$ Chemo *vs* Surgery\
+- FLOT (gastric): FLOT[^3]$\rightarrow$Surgery$\rightarrow$ FLOT *vs* ECF$\rightarrow$Surgery$\rightarrow$ECF
+- EsoPEC: (esophageal):FLOT$\rightarrow$Surgery$\rightarrow$FLOT *vs* ChemoRT$\rightarrow$Surgery (CROSS)
 
 [^2]: Epirubicin, Cisplatin, 5FU
 
@@ -282,13 +1926,13 @@ Adjuvant nivolumab group had better survival
 
 ## OEO2 Clinical Trial
 
--   802 Esophageal adenocarcinoma and squamous cell
+- 802 Esophageal adenocarcinoma and squamous cell
 
--   Randomized to Chemo $\rightarrow$ Surgery $\rightarrow$ Chemo *vs* Surgery alone
+- Randomized to Chemo $\rightarrow$ Surgery $\rightarrow$ Chemo *vs* Surgery alone
 
--   Chemotherapy with ECF (Epirubicin, Cisplatin, 5FU)
+- Chemotherapy with ECF (Epirubicin, Cisplatin, 5FU)
 
--   5-year survival 23% for chemo+surgery vs 17% for surgery (HR 0.84 p=0.03)
+- 5-year survival 23% for chemo+surgery vs 17% for surgery (HR 0.84 p=0.03)
 
 ::: aside
 [@allum5062]
@@ -296,17 +1940,17 @@ Adjuvant nivolumab group had better survival
 
 ## EsoPEC Trial
 
--   Esophageal cancer
+- Esophageal cancer
 
--   Randomized to CROSS vs FLOT
+- Randomized to CROSS vs FLOT
 
--   Better survival with FLOT
+- Better survival with FLOT
 
 ## Metastatic
 
 FOLFOX is first-line systemic therapy for metastatic GI cancers
 
--   Dose-limiting toxicity is frequently peripheral neuropathy
+- Dose-limiting toxicity is frequently peripheral neuropathy
 
 # Orientation Manual
 
