@@ -1,5 +1,5 @@
 ---
-title: "Appendiceal neoplasms"
+title: "Anal Cancer"
 format: 
   revealjs:
     slide-number: c/t
@@ -14,400 +14,121 @@ format:
 editor: visual
 ---
 
-## Appendiceal Epithelial Neoplasms WHO Classification (2019)
-
-- Serrated lesions and polyps
-- Mucinous neoplasms (LAMN, HAMN)
-- Adenocarcinoma
-- Goblet cell adenocarcinoma (GCA)
-- Neuroendocrine neoplasms
-
-## Low-grade mucinous Neoplasms (LAMN)
-
-- Low-grade epithelial neoplasm of the appendix
-- Mucinous epithelium with "pushing" growth pattern
-  - *Not* infiltrative pattern with desmoplasia
-- 0.5% of all GI neoplams
-- 2.1% of appendectomy specimens
-
-
-## Low-grade Mucinous Neoplasms (LAMN) - Pathology
-
-- Distinct "pushing border" invasion (NOT infiltrative with desmoplasia)
-- Atrophy of the appendiceal wall
-- Loss of lymphoid tissue
-- Effacement of the muscularis mucosa
-- Common mucin pools that can extend into serosa and beyond
-- Genetics:
-  - Microsatellite stable (MSS)
-  - BRAF V600E negative
-  - KRAS mutations frequently present (approximately 50% of cases)
-  - GNAS mutations may be present
-
-## Low-grade Mucinous Neoplasms (LAMN) - Behavior
-
-Biologic equivalent of ovarian cystadenoma
-
-Not invasive - equivalent of a polyp
-
-If rutured, can cause PMP = pseudomyxoma peritonei
-
-## Mucinous adenocarcinoma
-
-In the ovary - mucinous carcinoma
-
-
-## High-grade appendiceal mucinous neoplasm (HAMN)
-
-
-
-## Low-grade mucinous Neoplasms (LAMN) Staging AJCC 9^e^ - Tumor
-
-- T1 and T2 are NOT applicable to LAMN
-- pTis (LAMN): Confined to muscularis propria (including acellular mucin or mucinous epithelium)
-- pT3: Acellular mucin or mucinous epithelium extends into subserosa
-- pT4a: Acellular mucin or mucinous epithelium involves serosa of appendix or mesoappendix
-- pT4b: Direct invasion of adjacent organs/structures
-
-## Low-grade mucinous Neoplasms (LAMN) Staging AJCC 9^e^ - Metastasis
-
-- pM1a: Intraperitoneal acellular mucin WITHOUT identifiable tumor cells
-- pM1b: Intraperitoneal metastasis with peritoneal mucinous deposits CONTAINING tumor cells
-- pM1c: Metastasis to sites other than peritoneum
-
-## Pseudomyxoma Peritonei (PMP)
-
-*Clinical* syndrome
-
-- Progressive accumulation of gelatinous mucinous ascites
-- Diffuse peritoneal deposits
-
-Typically results from rupture of a mucinous appendiceal neoplasm
-
-Clinical Features
-
-Common presentations:
-
-- Gradually increasing abdominal girth (most common)
-- Ovarian mass in women (often right-sided)
-- New-onset hernia in men (sac filled with mucin)
-- Appendicitis (from ruptured appendiceal mucocele)
-
-Characteristic distribution:
-
-"Omental cake" (thickened, infiltrated omentum)
-
-Right and left hemidiaphragm undersurfaces
-
-Right subhepatic space, splenic hilum
-
-Abdominal gutters, pelvis, cul-de-sac
-
-Spares mobile portions of small bowel (critical surgical feature)
-
-## Pseudomyxoma Peritonei (PMP) - Prognosis by Peritoneal Disease Grade
-
-- Acellular mucin (pM1a): Low risk of progression, especially if confined to right lower quadrant
-- Low-grade cellular mucin: Intermediate prognosis
-- High-grade cellular mucin with signet ring cells: Much worse prognosis
-
-Clinical Presentation Diagnosis
-
-Presenting Symptoms
-- Acute appendicitis (most common)
-- Abdominal pain or mass
-- Incidental finding on imaging
-- Mucocele on imaging
-
-Diagnostic Workup
-
-CT abdomen/pelvis with oral and IV contrast
-
-Complete blood count, comprehensive metabolic panel
-
-Tumor markers: CEA, CA 19-9, CA-125
-
-Colonoscopy (to rule out synchronous colorectal malignancies)
-
-For suspected metastatic disease:
-
-CT chest/abdomen/pelvis
-
-Consider diagnostic laparoscopy by experienced surgeon
-
-Assess Peritoneal Cancer Index (PCI) score
-
-Obtain biopsies and/or appendectomy if feasible
-
-Note: FDG-PET/CT is NOT routinely indicated
-
-## Surgical Management
-
-Localized Disease (Appendix Only)
-
-Standard approach:
-
-Negative margin appendectomy is sufficient for LAMN confined to appendix
-
-Ileocecectomy may be considered if appendectomy not feasible
-
-Right hemicolectomy is NOT routinely recommended for LAMN
-
-Critical surgical principle: Avoid unnecessary right hemicolectomy. Studies show approximately 20% of patients undergo pre-referral right hemicolectomy without oncologic benefit—no nodal metastases are typically found in LAMN.
-
-Margin considerations:
-
-If positive margins: Consider cecal cuff resection
-
-Perforation is a risk factor for peritoneal recurrence → warrants closer surveillance
-
-Peritoneal Disease
-
-Surgical principles:
-
-Refer to experienced peritoneal surface malignancy surgeon
-
-Focus on DIAGNOSIS during initial exploration, not extensive resection
-
-Staging laparoscopy helpful to estimate PCI and extent of surgery required
-
-Cytoreductive Surgery (CRS) + Intraperitoneal Chemotherapy (IPCT):
-
-Indications:
-
-Peritoneal-only disease with cellular mucin
-
-Multi-quadrant acellular mucin
-
-Select cases with localized acellular mucin
-
-Goals:
-
-Optimal cytoreduction (CC score 0 or 1)
-
-NOT debulking—complete cytoreduction is the goal
-
-Organ preservation when possible
-
-IPCT agents:
-
-Mitomycin C (most commonly used, preferred)
-
-Oxaliplatin (alternative, less preferred if patient receiving IV oxaliplatin)
-
-Candidacy determined by:
-
-Patient's overall health
-
-Disease biology and extent
-
-Tumor resectability
-
-Multidisciplinary evaluation
-
-Special Considerations
-
-Acellular mucin localized to periappendix:
-
-Observation if appendectomy already performed, OR
-
-Localized CRS ± IPCT
-
-Complete CRS not possible:
-
-Observation
-
-Clinical trial
-
-Consider palliative CRS ± IPCT if symptomatic
-
-Consider systemic therapy (with early discontinuation if no response)
-
-Repeat CRS/IPCT:
-
-May be considered for patients with prior CRS
-
-Particularly for low-grade peritoneal tumors with limited spread
-
-Time since prior surgery important for high-grade disease
-
-Prognosis Outcomes
-
-Disease Confined to Appendix
-
-Excellent prognosis:
-
-No recurrences reported in multiple studies with median follow-up of 5-6 years
-
-Essentially benign behavior when completely resected
-
-Some experts advocate for term "mucinous adenoma" for these cases
-
-Peritoneal Disease
-
-Overall outcomes:
-
-5-year survival: 79-86%
-
-10-year survival: 45-46%
-
-Recurrence-free survival after CRS/HIPEC: 94% at 5 years
-
-Prognostic factors:
-
-Most important: Presence and cellularity of peritoneal deposits
-
-Completeness of cytoreduction (CC score)
-
-Bulk of peritoneal disease
-
-High-grade cytology
-
-Architectural complexity
-
-Risk of Progression
-
-Overall recurrence risk: 4-6% at 5-10 years for localized disease
-
-Higher risk features:
-
-Extra-appendiceal cellular mucin
-
-Mucin beyond right lower quadrant
-
-M1b staging
-
-Tumor size 2 cm with acellular mucin in RLQ (paradoxically higher risk)
-
-Perforation
-
-Median time to recurrence: 23-24 months (most within first 3 years)
-
-Surveillance Recommendations (NCCN Guidelines)
-
-Resected Localized Disease
-
-For completely resected LAMN confined to appendix WITHOUT high-risk features:
-
-Surveillance may NOT be needed
-For other localized disease:
-
-History physical: Every 6-12 months × 2 years, then annually up to 10 years
-
-Tumor markers (CEA, CA 19-9, CA-125): Every 6-12 months × 2 years, then annually up to 10 years
-
-CT or MRI abdomen/pelvis: Every 6-12 months × 2 years, then every 12-24 months up to 10 years
-
-Colonoscopy if not done preoperatively
-
-FDG-PET/CT NOT indicated
-
-Resected Metastatic Disease
-
-History physical: Every 6 months × 2 years, then annually up to 10 years
-
-Tumor markers: Every 6-12 months × 2 years, then annually up to 10 years
-
-CT or MRI chest/abdomen/pelvis: Every 6 months × 2 years, then every 12 months up to 10 years
-
-Colonoscopy if not done preoperatively
-
-Indications for further workup:
-Rising tumor markers
-
-Unexplained abdominal symptoms
-
-Documented recurrence
-
-Radiographic progression
-
-Key Controversies Pitfalls
-
-Common Errors in Management
-
-Unnecessary right hemicolectomy: LAMN rarely has nodal metastases; appendectomy with negative margins is sufficient
-
-Routine diagnostic laparoscopy: Low yield in era of high-quality cross-sectional imaging
-
-Aggressive surgery at initial presentation: Focus should be on diagnosis, not extensive resection
-
-Inadequate pathologic evaluation: Entire appendix should be submitted for histologic evaluation in dilated specimens
-
-Diagnostic Challenges
-
-Extensive epithelial denudation in markedly dilated LAMNs makes diagnosis difficult
-
-Distinction from ruptured diverticula (look for wall atrophy, loss of lymphoid tissue)
-
-Determining cellularity of peritoneal mucin (requires thorough sampling)
-
-Discordant cases: Low-grade appendiceal tumor with high-grade peritoneal disease
-
-Management Controversies
-
-Role of HAMN management (some advocate right colectomy)
-
-Optimal surveillance intensity and duration
-
-Role of systemic chemotherapy (limited data, generally not responsive)
-
-Timing and candidacy for repeat CRS/HIPEC
-
-Take-Home Points
-
-LAMN is a distinct entity with "pushing" invasion, NOT infiltrative growth like adenocarcinoma
-
-Appendectomy with negative margins is sufficient for localized disease—avoid unnecessary right hemicolectomy
-
-Prognosis depends primarily on peritoneal involvement: Confined to appendix = excellent; cellular peritoneal disease = guarded
-
-Acellular vs. cellular peritoneal mucin is the critical prognostic distinction
-
-CRS + HIPEC is standard treatment for peritoneal disease at specialized centers
-
-Surveillance is risk-stratified: May not be needed for completely resected appendix-confined disease without high-risk features
-
-Refer early to peritoneal surface malignancy specialists for suspected or confirmed peritoneal disease
-
-Small bowel sparing in PMP is a key surgical feature allowing peritonectomy
-
-Recurrence risk is low but real: Most recurrences occur within first 3 years
-
-Multidisciplinary approach is essential for optimal outcomes
-
-Questions for Discussion
-
-How would you counsel a 55-year-old woman with LAMN pTis found incidentally on appendectomy for acute appendicitis?
-
-What are the indications for referral to a peritoneal surface malignancy center?
-
-How do you distinguish LAMN from appendiceal adenocarcinoma on pathology?
-
-What is your approach to a patient with acellular mucin confined to the right lower quadrant?
-
-When would you recommend surveillance imaging, and for how long?
-
-This comprehensive lecture on low-grade appendiceal mucinous neoplasms (LAMN) synthesizes current evidence from the NCCN Guidelines, German S2k Guidelines, and multiple high-quality studies. [1-4] The content emphasizes the unique pathologic features of LAMN, including the characteristic "pushing" invasion pattern and the critical distinction between acellular and cellular peritoneal mucin. [1][3]
-
-Key evidence-based recommendations include the sufficiency of appendectomy for localized disease, the role of cytoreductive surgery with hyperthermic intraperitoneal chemotherapy (CRS/HIPEC) for peritoneal disease, and risk-stratified surveillance strategies. [1-2][5] The lecture highlights common pitfalls, including unnecessary right hemicolectomy—studies show approximately 20% of patients undergo this procedure without oncologic benefit, as nodal metastases are exceedingly rare in LAMN. [6]
-
-The prognosis section reflects recent data showing excellent outcomes for appendix-confined disease with essentially no recurrences, while peritoneal disease has 5-year survival rates of 79-86% and 10-year survival of 45-46%. [7-9] The lecture emphasizes that the presence and cellularity of peritoneal deposits are the most important prognostic factors. [1][7]
-
-## Serrated Sessile Lesions (SSL)
-
-Rare: less than 1% of appendectomy specimens.
-Typically small (<1cm)
-Distinct from LAMN
-Typically KRAS mutations
-Appendectomy adequate for lesions with negative margins and no high-grade dysplasia
-Associated with incrased risk of synchronous or metachronous colorectal polyps/cancer
-- Follow-up colonoscopy 
-
-
-Foote MB, Walch H, Chatila W, et al. Molecular classification of appendiceal adenocarcinoma. J Clin Oncol. 2022;41(8):1553-1564.
-
-
-## Guidelines
-
-Godfrey EL, Mahoney F, Bansal VV, et al. Consensus Guideline for the Management of Patients with Appendiceal Tumors, Part 1: Appendiceal Tumors Without Peritoneal Involvement. Ann Surg Oncol. Published online June 25, 2025.
-Godfrey EL, Mahoney F, Bansal VV, et al. Consensus Guideline for the Management of Patients with Appendiceal Tumors, Part 2: Appendiceal Tumors with Peritoneal Involvement. Ann Surg Oncol. Published online June 25, 2025.
+## Anal Cancer: A Lecture for Surgical Residents
+Learning Objectives
+By the end of this lecture, the resident should be able to:
+1.	Describe the epidemiology of anal squamous cell carcinoma and the central etiologic role of HPV.
+2.	Identify high-risk populations and the rationale for anal precancer screening.
+3.	Outline the diagnostic workup and AJCC staging of anal cancer.
+4.	Explain why definitive chemoradiation — not radical surgery — is the standard of care, and recount the historical shift initiated by the Nigro protocol.
+5.	Define the surgeon's role: local excision for select anal margin lesions, and salvage abdominoperineal resection (APR) for persistent/recurrent disease.
+6.	Summarize management of persistent, recurrent, and metastatic disease, including the emerging role of immunotherapy.
+
+## Epidemiology and Etiology
+Anal cancer is uncommon but rising. It represents roughly 0.5% of all cancers, yet age-adjusted incidence has increased approximately 2.2% per year over the last decade (Kim et al., Lancet Oncology, 2025). Squamous cell carcinoma (SCC) is by far the most common histology (>90%), and it is a distinct disease from rectal adenocarcinoma — a distinction that dictates entirely different treatment (Tchelebi et al., CA: A Cancer Journal for Clinicians, 2022). Women are affected more often than men in the overall population (ASCRS, Stewart et al., Diseases of the Colon & Rectum, 2018).
+HPV is the primary cause. High-risk HPV, particularly HPV-16 and HPV-18, is identified in roughly 90–95% of anal SCC, making this a largely preventable, sexually transmitted malignancy analogous to cervical cancer (Russell et al., Diagnostic Cytopathology, 2026; Lin et al., Lancet Infectious Diseases, 2018). Carcinogenesis proceeds through a precursor high-grade squamous intraepithelial lesion (HSIL, formerly AIN 2/3).
+High-risk populations (Clifford et al., International Journal of Cancer, 2021; NCCN Cancer in People with HIV, 2025):
+•	People living with HIV — highest risk; HIV-positive MSM have incidence ~85/100,000 person-years (vs ~1.5–1.9/100,000 in the general population). PWH carry an approximately 15- to 20-fold increased risk overall.
+•	Men who have sex with men (independent of HIV status).
+•	Women with prior HPV-related gynecologic dysplasia/cancer (vulvar > cervical/vaginal risk).
+•	Solid organ transplant recipients and chronically immunosuppressed patients.
+•	Additional cofactors: cigarette smoking, receptive anal intercourse, multiple sexual partners, and other HPV-related disease.
+Key teaching point: A high index of suspicion is warranted in high-risk patients with "hemorrhoidal" symptoms — diagnostic delay is common because symptoms are attributed to benign anorectal disease (ASCRS, Stewart et al., 2018).
+
+## Anatomy and Definitions
+•	Anal canal: ~3–5 cm long, extending from the palpable upper border of the anal sphincter/puborectalis (anorectal ring) to the anal verge (NCCN Anal Carcinoma, v2.2026).
+•	Perianal (anal margin): skin within a 5-cm radius of the squamous mucocutaneous junction (anal verge). This distinction matters because select early anal margin cancers can be treated with local excision, whereas anal canal cancers are treated with chemoradiation (NCCN Anal Carcinoma, v2.2026).
+
+## Screening and Precancerous Lesions (HSIL)
+HSIL is the precursor to invasive SCC. The landmark ANCHOR trial (Palefsky et al., New England Journal of Medicine, 2022) demonstrated that treating anal HSIL in people with HIV reduced progression to anal cancer by approximately 57%, transforming screening from a debated practice into an evidence-based intervention.
+Screening (per NCCN Cancer in People with HIV, 2025, citing IANS and DHHS guidance): annual screening for MSM and transgender women with HIV aged ≥35 years, and other PWH aged ≥45 years. Modalities include digital anorectal examination (DARE), anal cytology, and high-risk HPV testing, with high-resolution anoscopy (HRA) as the diagnostic gold standard for identifying and biopsying HSIL. HSIL treatment options include topical therapy (fluorouracil, imiquimod), ablation (electrocautery), and excision.
+
+## Clinical Presentation and Workup
+Presentation: Bleeding and pain occur in about half of patients; others report a mass, pruritus, or foreign-body sensation. Up to 20% are asymptomatic. Inguinal pain may signal nodal metastasis (ASCRS, Stewart et al., 2018).
+Workup (NCCN Anal Carcinoma, v2.2026):
+•	Biopsy to confirm SCC histology (melanoma and adenocarcinoma follow different guidelines).
+•	Digital rectal examination (DRE) and anoscopy to define size, location, and sphincter/adjacent-organ involvement.
+•	Inguinal node evaluation; biopsy or FNA of suspicious nodes.
+•	CT chest/abdomen (IV + oral contrast) plus pelvic CT or MRI (MRI preferred for locoregional detail).
+•	Consider FDG-PET/CT or PET/MRI (does not replace diagnostic CT; useful for nodal and metastatic assessment).
+•	HIV testing if status unknown.
+•	Gynecologic exam including cervical cancer screening.
+•	Fertility risk discussion/counseling in appropriate patients.
+Practical note: Because pelvic radiation is central to treatment, counsel patients pre-treatment on sperm/ova banking and, in women, vaginal dilator use to prevent stenosis (ASCRS, Stewart et al., 2018).
+
+## AJCC Staging (9th edition, 2022)
+T category is defined by tumor size (a key exam-relevant point):
+•	T1: ≤2 cm
+•	T2: >2 cm to ≤5 cm
+•	T3: >5 cm
+•	T4: any size invading adjacent organ(s) (vagina, urethra, bladder) — note that invasion of sphincter, rectal wall, or perianal skin does NOT constitute T4.
+Nodal (N1) disease is subclassified by nodal location (N1a: inguinal, mesorectal, superior rectal, internal iliac, or obturator; N1b: external iliac; N1c: external iliac plus any N1a).
+Stage grouping ranges from Stage I (T1N0M0) through Stage IIIC (T4N1M0), with Stage IV defined by any M1 disease (NCCN Anal Carcinoma, AJCC TNM, v2.2026). Approximately 50% present with localized node-negative disease, one-third with nodal disease, and only 10–15% with distant metastases (ASCRS, Stewart et al., 2018).
+
+## The Nigro Protocol and the Shift to Organ Preservation
+Before the 1970s, anal SCC was treated with APR and permanent colostomy, yielding 5-year survival of only ~40–70% with significant morbidity (Tchelebi et al., 2022).
+In 1974, Norman Nigro at Wayne State University introduced preoperative chemoradiation — 5-fluorouracil (5-FU) plus mitomycin-C (MMC) with concurrent radiation — intended to precede APR. The first patients achieved pathologic complete responses, and it became clear that surgery could often be avoided altogether (Nigro et al., Diseases of the Colon & Rectum, 1974; Dee et al., Cancers, 2021). This launched the modern paradigm of sphincter-preserving definitive chemoradiation.
+Randomized trials cemented chemoradiation as standard:
+•	UKCCCR ACT I: chemoradiation reduced local failure (36% vs 59%) vs radiotherapy alone (UKCCCR Working Party, Lancet, 1996).
+•	EORTC: higher complete response (80% vs 54%) and improved colostomy-free/progression-free survival with chemoradiation vs radiotherapy alone (Bartelink et al., Journal of Clinical Oncology, 1997).
+•	Mitomycin is essential: substituting or omitting it worsens outcomes (Tchelebi et al., 2022).
+•	ACT II: MMC/5-FU and cisplatin/5-FU produced comparable complete response (~90%); maintenance chemotherapy provided no benefit (James et al., Lancet Oncology, 2013).
+
+## Primary Treatment by Clinical Scenario (NCCN v2.2026)
+Anal canal SCC (locoregional disease): Definitive concurrent chemoradiation.
+•	Preferred: Fluorouracil/mitomycin + RT, or Capecitabine/mitomycin + RT.
+•	Other recommended: Cisplatin/fluorouracil + RT (category 2B).
+Standard chemoradiation dosing (NCCN v2.2026):
+•	Continuous-infusion 5-FU 1000 mg/m²/day IV on days 1–4 and 29–32, plus MMC 10 mg/m² IV bolus on days 1 and 29 (capped at 20 mg); or MMC 12 mg/m² on day 1 only.
+•	Capecitabine alternative: 825 mg/m² PO BID on radiation days, with MMC as above.
+Radiation: IMRT is standard (favorable toxicity vs 3D-conformal). A typical shrinking-field approach delivers 30.6 Gy to low-risk elective nodal volume, up to 45 Gy to high-risk nodal volume, with boost to gross disease for total doses of ~50.4–59.4 Gy depending on T/N stage; the RTOG-0529 simultaneous integrated boost regimen is an alternative (NCCN Principles of Radiation Therapy, v2.2026).
+Perianal (anal margin) SCC:
+•	T1N0, well/moderately differentiated (or select T2N0 not involving the sphincter): local excision with 1-cm margins is appropriate. If margins are adequate → observe; if inadequate → re-excision (preferred) or local RT ± chemotherapy.
+•	T1N0 poorly differentiated, T2–T4, or any node-positive disease: treat as anal canal cancer with chemoradiation.
+Superficially invasive SCC (SISCCA): Often found incidentally in hemorrhoid/skin-tag/condyloma specimens. If margins are histologically negative, local excision alone with structured surveillance may be adequate in carefully selected patients (NCCN Principles of Surgery, v2.2026).
+Key teaching point: Response to chemoradiation can be slow — tumor regression may continue up to 26 weeks (6 months) after completing treatment. Do not rush to biopsy or salvage surgery in a responding patient without progression (James et al., ACT II, Lancet Oncology, 2013; NCCN v2.2026).
+
+## The Surgeon's Role: Salvage Surgery
+APR is now reserved for persistent or recurrent locoregional disease, not primary treatment. Roughly 20–30% of patients develop persistent or recurrent disease after definitive chemoradiation (ASCRS, Stewart et al., 2018; Valadão et al., Journal of Surgical Oncology, 2024).
+Definitions:
+•	Persistent disease: biopsy-proven residual cancer that has not disappeared, generally assessed after allowing up to ~6 months for regression.
+•	Recurrent disease: disease appearing after a documented complete response and a disease-free interval (≥6 months).
+Principles of salvage APR (NCCN Principles of Surgery, v2.2026):
+•	Biopsy-confirm before proceeding.
+•	APR follows principles similar to distal rectal cancer, incorporating total mesorectal excision (TME), but often requires wider lateral perianal margins.
+•	The irradiated perineum heals poorly — strongly consider myocutaneous flap reconstruction (e.g., vertical rectus abdominis or gracilis) to reduce perineal wound complications.
+•	For isolated inguinal recurrence after prior groin radiation, consider inguinal node dissection (with or without APR).
+•	Consider a trial of immunotherapy before APR in selected cases (category 2B) — some patients respond and avoid surgery.
+Outcomes and morbidity of salvage APR:
+•	Pooled 5-year overall survival ~46%, with 2-year OS ~68%; R0 resection achieved in ~80% (Belfort et al., Colorectal Disease, 2026; Naessens et al., FFCD-ANABASE, European Journal of Surgical Oncology, 2025).
+•	R0 resection is the single most important prognostic factor. Positive margins, nodal disease, and lymphovascular invasion predict poor survival (Valadão et al., 2024; Naessens et al., 2025).
+•	Morbidity is substantial: overall complications ~50–83%, major (Clavien-Dindo ≥III) ~28–52%; 30-day mortality is low (~1%) (Belfort et al., 2026; Naessens et al., 2025).
+Emerging data — local excision vs APR: A large NCDB propensity-matched analysis found higher 5-year overall survival after local excision than APR (75% vs 46%) with lower 90-day mortality, despite higher positive-margin rates — likely reflecting selection of lower-burden disease (Burns et al., Surgery, 2026). This should be interpreted cautiously; APR remains the standard salvage operation for resectable locoregional failure with the goal of R0 resection (NCCN v2.2026).
+
+## Persistent, Recurrent, and Metastatic Disease
+Initial follow-up: Re-evaluate at 8–12 weeks post-treatment with exam and DRE (NCCN Anal Carcinoma ANAL-3, v2.2026).
+•	Complete remission → surveillance.
+•	Persistent or progressive disease → restage; biopsy-confirm; serial exams for persistent disease given the potential for continued regression.
+Locoregional recurrence: Salvage APR (+ groin dissection if inguinal nodes positive). Isolated inguinal recurrence: definitive RT if feasible (preferred), or carboplatin/paclitaxel + retifanlimab, or groin dissection.
+Metastatic / unresectable disease — systemic therapy:
+•	First-line: platinum/taxane chemotherapy. Carboplatin + paclitaxel became standard based on the phase II InterAACT trial (superior tolerability vs cisplatin/5-FU) (Rao et al., Lancet, 2025).
+•	POD1UM-303/InterAACT-2 (phase III): adding the anti-PD-1 antibody retifanlimab to carboplatin/paclitaxel improved outcomes, establishing chemo-immunotherapy as a new first-line standard for advanced SCAC (Rao et al., Lancet, 2025).
+•	Checkpoint inhibitors (retifanlimab, nivolumab, pembrolizumab, and others) are options in the recurrent/metastatic and platinum-refractory settings.
+
+## Surveillance After Complete Remission (NCCN v2.2026)
+•	DRE every 3–6 months for 5 years.
+•	Inguinal node palpation every 3–6 months for 5 years.
+•	Anoscopy every 6–12 months for 3 years.
+•	Chest/abdomen/pelvis CT with contrast (or chest CT plus abdomen/pelvis MRI) annually for 3 years in stage II–III disease.
+•	FDG-PET/CT is not indicated for routine surveillance.
+
+## Special Population: HIV
+Anal cancer in people with HIV should be co-managed by oncology and HIV specialists. Treatment should not be modified solely on the basis of HIV status; well-controlled patients (e.g., CD4 ≥200) tolerate standard chemoradiation with outcomes comparable to HIV-negative patients (ASCRS, Stewart et al., 2018; NCCN Cancer in People with HIV, 2025). PWH may take longer to achieve complete response, so allow additional time before declaring persistent disease. Checkpoint inhibitors appear generally safe and effective in PWH with specific monitoring considerations.
+
+## Take-Home Points
+1.	Anal SCC is an HPV-driven, rising, and largely preventable cancer; maintain suspicion in high-risk patients with anorectal symptoms.
+2.	Definitive chemoradiation (5-FU/mitomycin + RT — the Nigro legacy) is the standard of care and preserves the sphincter in most patients.
+3.	Surgery is a limited but critical role: local excision for select early anal margin/SISCCA lesions, and salvage APR for persistent/recurrent disease.
+4.	Allow slow responders time (up to ~6 months) before invoking salvage surgery.
+5.	In salvage APR, R0 resection drives survival; plan for flap reconstruction of the irradiated perineum.
+6.	Chemo-immunotherapy (carboplatin/paclitaxel + retifanlimab) is now first-line for advanced disease.
