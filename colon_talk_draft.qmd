@@ -67,15 +67,20 @@ Laparoscopy prior to HIPEC. Exclusions for HIPEC:
 - Long-segment ureteral involvement
 - Multipe intrahepatic parenchymal liver nodules
 
+Peritoneal surface malignancy guidelines:
+
+1.  Schultz KS, Bansal VV, Wach MM, et al. Consensus Guideline for the Management of Colorectal Cancer with Peritoneal Metastases. [*Ann Surg Oncol*](https://pubmed.ncbi.nlm.nih.gov/40560497/). Published online June 25, 2025.
+
+MSKCC perspective on HIPEC
+
+1.  Quénet F, Elias D, Roca L, et al. Cytoreductive surgery plus hyperthermic intraperitoneal chemotherapy versus cytoreductive surgery alone for colorectal peritoneal metastases (PRODIGE 7): a multicentre, randomised, open-label, phase 3 trial. [*Lancet Oncol*](https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(20)30599-4/fulltext). 2021;22(2):256-266.
+
+2.  Nash GM, Garcia-Aguilar J, Paty P, et al. Colorectal cohort analysis from the Intraperitoneal Chemotherapy After Cytoreductive Surgery for Peritoneal Metastasis (ICARuS) clinical trial. [*J Clin Oncol*](https://ascopubs.org/doi/10.1200/JCO.2023.41.4_suppl.160). 2023; 41:4_suppl, 160-160.
+
 ## HIPEC for T4 tumors
 
-HIPECT4 trial shows improvement in local control with HIPEC but no change in DFS or OS \::::::: columns \::: {.column width="50%"} Origin with bowel wall stomach- small intestine - colon - esophagus \:::
+HIPECT4 trial shows improvement in local control with HIPEC but no change in DFS or OS 
 
-::: {.column width="50%"}
-Tyrosine kinase gain of function mutations - KIT2 - PDGRFA3 Genetic inactivation - NF14 - succinate dehydrogenase (SDH)
-:::
-
-\:::::::
 
 ::: aside
 [@shaheen2277]
