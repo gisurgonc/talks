@@ -34,26 +34,7 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-    /* CSS for citations */
-    div.csl-bib-body { }
-    div.csl-entry {
-      clear: both;
-    }
-    .hanging-indent div.csl-entry {
-      margin-left:2em;
-      text-indent:-2em;
-    }
-    div.csl-left-margin {
-      min-width:2em;
-      float:left;
-    }
-    div.csl-right-inline {
-      margin-left:2em;
-      padding-left:1em;
-    }
-    div.csl-indent {
-      margin-left: 2em;
-    }  </style>
+  </style>
   <link rel="stylesheet" href="site_libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link href="site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -146,6 +127,9 @@
       margin-right: 0; 
     }
   </style>
+  <script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -168,17 +152,10 @@
 <p>5.&nbsp;&nbsp; Apply clinical complete response criteria and counsel a patient about watch and wait</p>
 <p>6.&nbsp;&nbsp; Explain why mismatch repair status is the first branch point, and summarize the PD-1 blockade data for mismatch repair-deficient (dMMR) rectal cancer</p>
 </section>
-<section id="five-eras-in-one-picture" class="slide level2">
-<h2>Five eras in one picture</h2>
-<svg viewbox="0 0 900 360" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
-</svg><p>&nbsp; <text x="450" y="24" text-anchor="middle" font-size="19" font-weight="bold">Local recurrence in landmark trials (cross-trial, not randomized comparisons)</text> &nbsp; <g font-size="15"> &nbsp;&nbsp;&nbsp; <text x="420" y="66" text-anchor="end">Surgery alone, pre-TME (Swedish trial)</text> &nbsp;&nbsp;&nbsp; <rect x="430" y="46" width="405" height="30" fill="#8c2d19"> &nbsp;&nbsp;&nbsp; <text x="842" y="66">27%</text></rect></g></p>
-<p>&nbsp;&nbsp;&nbsp; <text x="420" y="116" text-anchor="end">5 x 5 Gy then surgery, pre-TME (Swedish trial)</text> &nbsp;&nbsp;&nbsp; <rect x="430" y="96" width="165" height="30" fill="#c0562f"> &nbsp;&nbsp;&nbsp; <text x="602" y="116">11%</text></rect></p>
-<p>&nbsp;&nbsp;&nbsp; <text x="420" y="166" text-anchor="end">TME alone (Dutch TME trial, 5 yr)</text> &nbsp;&nbsp;&nbsp; <rect x="430" y="146" width="164" height="30" fill="#d98a3d"> &nbsp;&nbsp;&nbsp; <text x="601" y="166">10.9%</text></rect></p>
-<p>&nbsp;&nbsp;&nbsp; <text x="420" y="216" text-anchor="end">Preoperative chemoradiation + TME (German trial, 5 yr)</text> &nbsp;&nbsp;&nbsp; <rect x="430" y="196" width="90" height="30" fill="#5b8db8"> &nbsp;&nbsp;&nbsp; <text x="527" y="216">6%</text></rect></p>
-<p>&nbsp;&nbsp;&nbsp; <text x="420" y="266" text-anchor="end">5 x 5 Gy + TME (Dutch TME trial, 5 yr)</text> &nbsp;&nbsp;&nbsp; <rect x="430" y="246" width="84" height="30" fill="#3f73a3"> &nbsp;&nbsp;&nbsp; <text x="521" y="266">5.6%</text></rect></p>
-&nbsp;&nbsp;&nbsp; <text x="420" y="316" text-anchor="end">PROSPECT, either arm (5 yr)</text> &nbsp;&nbsp;&nbsp; <rect x="430" y="296" width="27" height="30" fill="#1f4e79"> &nbsp;&nbsp;&nbsp; <text x="464" y="316">1.6 to 1.8%</text> &nbsp;  &nbsp; <line x1="430" y1="40" x2="430" y2="334" stroke="#333" stroke-width="1.5">
+<section id="local-recurrence-from-rectal-cancer-five-eras" class="slide level2">
+<h2>Local Recurrence from Rectal Cancer: Five Eras</h2>
 
-<p>Sources: Folkesson et al.&nbsp;2005; Peeters et al.&nbsp;2007; Sauer et al.&nbsp;2004; Schrag et al.&nbsp;2023.</p>
+<img data-src="images/rectal_adjuvant_5eras.jpg" class="r-stretch"><p>Sources: Folkesson et al.&nbsp;2005; Peeters et al.&nbsp;2007; Sauer et al.&nbsp;2004; Schrag et al.&nbsp;2023.</p>
 <aside class="notes">
 <p>Use this slide as the roadmap. Each step down the chart is a different lever: the operation itself, preoperative radiation, concurrent chemotherapy, MRI-based selection, and systemic therapy first. Stress that these are different populations and eras. PROSPECT enrolled lower-risk tumors and excluded T4, N2, and threatened margins.</p>
 <style type="text/css">
@@ -192,24 +169,14 @@
           overflow: hidden!important;
           display:block!important;
       }</style></aside>
-</line></rect></section>
+</section>
 <section id="part-1.-anatomy-workup-and-staging" class="slide level2">
 <h2>Part 1. Anatomy, workup, and staging</h2>
 </section>
 <section id="the-mesorectum-and-the-plane-that-matters" class="slide level2">
 <h2>The mesorectum and the plane that matters</h2>
-<svg viewbox="0 0 900 450" width="92%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="15">
-</svg><p>&nbsp; <ellipse cx="300" cy="230" rx="205" ry="185" fill="none" stroke="#2e8b57" stroke-width="3" stroke-dasharray="9 6"> &nbsp; <ellipse cx="300" cy="230" rx="190" ry="170" fill="#fdf0b5" stroke="#1f5fa8" stroke-width="3"> &nbsp; <circle cx="300" cy="240" r="75" fill="#e8a0a0" stroke="#a33a3a" stroke-width="2"> &nbsp; <circle cx="300" cy="240" r="42" fill="#ffffff" stroke="#a33a3a" stroke-width="1"> &nbsp; <ellipse cx="385" cy="225" rx="55" ry="34" fill="#7a0f0f"> &nbsp; <circle cx="215" cy="130" r="11" fill="#666666"> &nbsp; <text x="300" y="245" text-anchor="middle" font-size="13">Lumen</text></circle></ellipse></circle></circle></ellipse></ellipse></p>
-<p>&nbsp; <line x1="440" y1="225" x2="489" y2="225" stroke="#000" stroke-width="2.5"> &nbsp; <line x1="440" y1="217" x2="440" y2="233" stroke="#000" stroke-width="2"> &nbsp; <line x1="489" y1="217" x2="489" y2="233" stroke="#000" stroke-width="2"></line></line></line></p>
-<p>&nbsp; <line x1="402" y1="70" x2="520" y2="60" stroke="#2e8b57" stroke-width="1.5"> &nbsp; <text x="526" y="64" fill="#2e8b57">Dissection in the areolar plane outside the fascia</text></line></p>
-<p>&nbsp; <line x1="464" y1="145" x2="520" y2="112" stroke="#1f5fa8" stroke-width="1.5"> &nbsp; <text x="526" y="116" fill="#1f5fa8">Mesorectal fascia (the envelope TME removes intact)</text></line></p>
-<p>&nbsp; <line x1="489" y1="225" x2="520" y2="225" stroke="#000" stroke-width="1.5"> &nbsp; <text x="526" y="222">CRM: closest tumor to fascia</text> &nbsp; <text x="526" y="241">1 mm or less = involved</text></line></p>
-<p>&nbsp; <line x1="405" y1="248" x2="520" y2="292" stroke="#7a0f0f" stroke-width="1.5"> &nbsp; <text x="526" y="296" fill="#7a0f0f">Tumor through muscularis propria (T3)</text></line></p>
-<p>&nbsp; <line x1="340" y1="372" x2="520" y2="352" stroke="#8a6d00" stroke-width="1.5"> &nbsp; <text x="526" y="356" fill="#8a6d00">Mesorectal fat: nodes, vessels, tumor deposits</text></line></p>
-<p>&nbsp; <line x1="100" y1="66" x2="206" y2="124" stroke="#666" stroke-width="1.5"> &nbsp; <text x="14" y="58" fill="#444">Mesorectal node</text></line></p>
-&nbsp; <line x1="250" y1="296" x2="150" y2="424" stroke="#a33a3a" stroke-width="1.5"> &nbsp; <text x="14" y="442" fill="#a33a3a">Rectal wall (muscularis propria)</text>
 
-<p>Schematic axial view (original teaching diagram, not to scale).</p>
+<img data-src="images/TME_schematic.jpg" class="r-stretch"><p>Schematic axial view (original teaching diagram, not to scale).</p>
 <aside class="notes">
 <p>The mesorectum is the fatty lymphovascular envelope around the rectum, bounded by the mesorectal fascia. Heald’s argument was that tumor deposits and nodes sit inside this envelope, so breaching it leaves disease behind. The CRM on MRI is the shortest distance from tumor, deposit, involved node, or extramural vascular invasion to the fascia.</p>
 <style type="text/css">
@@ -223,7 +190,7 @@
           overflow: hidden!important;
           display:block!important;
       }</style></aside>
-</line></section>
+</section>
 <section id="workup-of-non-metastatic-rectal-cancer" class="slide level2">
 <h2>Workup of non-metastatic rectal cancer</h2>
 <p>The NCCN Rectal Cancer Guidelines (version 2.2026) list, for rectal cancer without suspected metastases:</p>
@@ -236,7 +203,7 @@
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Enterostomal therapy marking and teaching as indicated</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; FDG-PET/CT is not indicated</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Multidisciplinary evaluation including formal surgical evaluation; fertility counseling where appropriate</p>
-<p>Surgeon’s own examination (NCCN Principles of Surgery): proctosigmoidoscopy or flexible sigmoidoscopy with DRE documenting size, distance from the anal verge and anorectal ring, orientation, circumferential involvement, obstruction, fixation, sphincter involvement, and sphincter tone.</p>
+<p>Surgeon’s own examination : proctosigmoidoscopy or flexible sigmoidoscopy with DRE documenting size, distance from the anal verge and anorectal ring, orientation, circumferential involvement, obstruction, fixation, sphincter involvement, and sphincter tone.</p>
 </section>
 <section id="ajcc-8th-edition-staging" class="slide level2">
 <h2>AJCC 8th edition staging</h2>
@@ -538,7 +505,8 @@
 
 <image: mri-t-categories.png>{fig-align="center" height="330"}
 -->
-<p>Sources: NCCN Principles of Imaging 2026; ASCO 2024; ESGAR 2026 consensus.</p>
+
+<img data-src="images/261_2022_3578_Fig6_HTML.jpg" class="r-stretch"><p>Sources: NCCN Principles of Imaging 2026; ASCO 2024; ESGAR 2026 consensus.</p>
 </section>
 <section id="mri-predicts-the-margin-and-the-outcome" class="slide level2">
 <h2>MRI predicts the margin and the outcome</h2>
@@ -777,12 +745,13 @@
 </tbody>
 </table>
 <p>For context, the contemporaneous NCCTG trial reported local recurrence of 25% with surgery plus radiation and 13.5% with surgery plus chemoradiation.</p>
+
 <!-- FIGURE SLOT: Figure 2 from Heald et al., Arch Surg 1998 (local recurrence in 519 patients). Save as images/heald1998-fig2.png, then uncomment:
 
 
 <image: heald1998-fig2.png>{fig-align="center" height="300"}
 -->
-<p><strong>There is no randomized trial of TME versus conventional surgery.</strong> The evidence is observational, but the effect size is large and reproduced.</p>
+<img data-src="images/heald_recurrence_survival.jpg" class="r-stretch"><p><strong>There is no randomized trial of TME versus conventional surgery.</strong> The evidence is observational, but the effect size is large and reproduced.</p>
 </section>
 <section id="population-level-proof" class="slide level2">
 <h2>Population-level proof</h2>
@@ -904,19 +873,19 @@
 </section>
 <section id="plane-of-surgery-the-pathologist-grades-the-surgeon" class="slide level2">
 <h2>Plane of surgery: the pathologist grades the surgeon</h2>
-<svg viewbox="0 0 700 380" width="62%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
-</svg><p>&nbsp; <text x="350" y="26" text-anchor="middle" font-size="18" font-weight="bold">3-year local recurrence by plane of surgery (MRC CR07, 1,156 specimens)</text> &nbsp; <line x1="80" y1="300" x2="640" y2="300" stroke="#333" stroke-width="2"> &nbsp; <rect x="110" y="240" width="120" height="60" fill="#2e8b57"> &nbsp; <text x="170" y="230" text-anchor="middle" font-size="18" font-weight="bold">4%</text> &nbsp; <text x="170" y="324" text-anchor="middle" font-size="15">Mesorectal</text> &nbsp; <text x="170" y="344" text-anchor="middle" font-size="13">52% of specimens</text></rect></line></p>
-<p>&nbsp; <rect x="290" y="195" width="120" height="105" fill="#d98a3d"> &nbsp; <text x="350" y="185" text-anchor="middle" font-size="18" font-weight="bold">7%</text> &nbsp; <text x="350" y="324" text-anchor="middle" font-size="15">Intramesorectal</text> &nbsp; <text x="350" y="344" text-anchor="middle" font-size="13">34% of specimens</text></rect></p>
-&nbsp; <rect x="470" y="105" width="120" height="195" fill="#8c2d19"> &nbsp; <text x="530" y="95" text-anchor="middle" font-size="18" font-weight="bold">13%</text> &nbsp; <text x="530" y="324" text-anchor="middle" font-size="15">Muscularis propria</text> &nbsp; <text x="530" y="344" text-anchor="middle" font-size="13">13% of specimens</text>
-
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Short-course radiation <strong>plus</strong> a mesorectal-plane resection: 3-year local recurrence 1% (Quirke et al., Lancet 2009)</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Confirmed in CAO/ARO/AIO-04 (n = 1,152): 3.2%, 4.8%, and 12.0% by plane; HR 4.19 for muscularis propria versus mesorectal plane (Kitz et al., JAMA Surg 2018)</p>
+
 <!-- FIGURE SLOT: Figure 2 from Kitz et al., JAMA Surg 2018 (outcomes by TME plane). Save as images/kitz2018-fig2.png, then uncomment:
 
 
 <image: kitz2018-fig2.png>{fig-align="center" height="300"}
 -->
-</rect></section>
+<img data-src="images/kitz_jama_surg_2018.jpg" class="r-stretch"></section>
+<section id="outcomes-by-the-tme-plane" class="slide level2">
+<h2>Outcomes by the TME Plane</h2>
+
+<img data-src="images/soi180027f2.jpg" class="r-stretch"></section>
 <section id="technical-principles" class="slide level2">
 <h2>Technical principles</h2>
 <p>From the NCCN Principles of Surgery (2026) and the ASCRS 2020 guideline:</p>
@@ -1280,20 +1249,13 @@
 </tbody>
 </table>
 <p>Values are robotic versus laparoscopic.</p>
+
 <!-- FIGURE SLOT: Figure 2 from Feng et al., JAMA 2025 (REAL trial 3-year oncologic outcomes). Save as images/real2025-fig2.png, then uncomment:
 
 
 <image: real2025-fig2.png>{fig-align="center" height="300"}
 -->
-<p>REAL is the only randomized trial of surgical approach showing an oncologic advantage. It is a single-country trial with highly credentialed surgeons, and pooled estimates lose significance without it.</p>
-</section>
-<section id="transanal-tme" class="slide level2">
-<h2>Transanal TME</h2>
-<p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>Norway:</strong> local recurrence 7.6% in 157 patients, 8 of 12 multifocal or extensive; estimated 2.4-year rate 11.6% versus 2.4% in the national registry (HR 6.71). National moratorium (Wasmuth et al., BJS 2020)</p>
-<p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>Dutch implementation:</strong> 10% local recurrence in the first 10 cases per center, falling to 4.0% once those cases were excluded</p>
-<p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>TaLaR (JAMA 2025), n = 1,089:</strong> 3-year DFS 82.1% vs 79.4% (non-inferior); local recurrence 3.6% vs 4.4%</p>
-<p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>COLOR III (2026, short-term):</strong> conversion 1% vs 17%; CRM positive 1% vs under 1%; long-term oncologic results awaited</p>
-<p><strong>Take-home:</strong> the technique is learning-curve sensitive. Guidelines restrict it to experienced, high-volume teams, and ASCRS 2020 called it controversial.</p>
+<img data-src="images/rectal_real.png" class="r-stretch"><p>REAL is the only randomized trial of surgical approach showing an oncologic advantage. It is a single-country trial with highly credentialed surgeons, and pooled estimates lose significance without it.</p>
 </section>
 <section id="lateral-pelvic-nodes" class="slide level2">
 <h2>Lateral pelvic nodes</h2>
@@ -1631,7 +1593,7 @@
 </tbody>
 </table>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; 18% of the postoperative arm turned out to be stage I: clinical overstaging is real</p>
-<p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>Distant failure, about 30%, was untouched.</strong> This is the problem TNT set out to solve</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>Distant failure, about 30%, was untouched.</strong> This is the problem TNT set out to solve <img data-src="images/NEJMoa040694_f2.jpg"></p>
 <!-- FIGURE SLOT: Figure 2 from Sauer et al., NEJM 2004 (cumulative incidence of local and distant recurrence). Save as images/sauer2004-fig2.png, then uncomment:
 
 
@@ -2054,12 +2016,13 @@
 </tbody>
 </table>
 <p>DFS hazard ratio 0.92; non-inferiority p = 0.005. Sexual function was better with FOLFOX at 12 to 24 months.</p>
+
 <!-- FIGURE SLOT: Figure 2 from Schrag et al., NEJM 2023 (non-inferiority plot and Kaplan-Meier curves). Save as images/prospect2023-fig2.png, then uncomment:
 
 
 <image: prospect2023-fig2.png>{fig-align="center" height="300"}
 -->
-<p>Related: FOWARC (10-year DFS 52.5% / 62.6% / 60.5% across three arms, not significant) and CONVERT (non-inferiority not formally confirmed; very few events).</p>
+<img data-src="images/NEJMoa2303269_f2.jpg" class="r-stretch"><p>Related: FOWARC (10-year DFS 52.5% / 62.6% / 60.5% across three arms, not significant) and CONVERT (non-inferiority not formally confirmed; very few events).</p>
 </section>
 <section id="summary-radiation-and-chemotherapy" class="slide level2">
 <h2>Summary: radiation and chemotherapy</h2>
@@ -2374,18 +2337,12 @@
 </section>
 <section id="the-other-phase-3-trials" class="slide level2">
 <h2>The other phase 3 trials</h2>
-<svg viewbox="0 0 760 380" width="62%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
-</svg><p>&nbsp; <text x="380" y="26" text-anchor="middle" font-size="18" font-weight="bold">Pathologic complete response: TNT versus chemoradiation</text> &nbsp; <line x1="60" y1="300" x2="720" y2="300" stroke="#333" stroke-width="2"></line></p>
-<p>&nbsp; <rect x="100" y="104" width="70" height="196" fill="#1f4e79"> &nbsp; <text x="135" y="96" text-anchor="middle" font-size="16" font-weight="bold">28%</text> &nbsp; <rect x="180" y="202" width="70" height="98" fill="#9bb7d4"> &nbsp; <text x="215" y="194" text-anchor="middle" font-size="16" font-weight="bold">14%</text> &nbsp; <text x="175" y="324" text-anchor="middle" font-size="15">RAPIDO</text></rect></rect></p>
-<p>&nbsp; <rect x="320" y="104" width="70" height="196" fill="#1f4e79"> &nbsp; <text x="355" y="96" text-anchor="middle" font-size="16" font-weight="bold">28%</text> &nbsp; <rect x="400" y="216" width="70" height="84" fill="#9bb7d4"> &nbsp; <text x="435" y="208" text-anchor="middle" font-size="16" font-weight="bold">12%</text> &nbsp; <text x="395" y="324" text-anchor="middle" font-size="15">PRODIGE 23</text></rect></rect></p>
-<p>&nbsp; <rect x="540" y="115" width="70" height="185" fill="#1f4e79"> &nbsp; <text x="575" y="107" text-anchor="middle" font-size="16" font-weight="bold">26.4%</text> &nbsp; <rect x="620" y="231" width="70" height="69" fill="#9bb7d4"> &nbsp; <text x="655" y="223" text-anchor="middle" font-size="16" font-weight="bold">9.8%</text> &nbsp; <text x="615" y="324" text-anchor="middle" font-size="15">TNTCRT</text></rect></rect></p>
-&nbsp; <rect x="250" y="346" width="18" height="18" fill="#1f4e79"> &nbsp; <text x="274" y="361" font-size="14">TNT</text> &nbsp; <rect x="340" y="346" width="18" height="18" fill="#9bb7d4"> &nbsp; <text x="364" y="361" font-size="14">Chemoradiation</text>
 
-<p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>STELLAR</strong> (n = 599; 5 x 5 Gy then CAPOX): 3-year DFS 64.5% vs 62.3% (non-inferior); 5-year overall survival 78.1% vs 69.7%, without a DFS or metastasis difference</p>
+<img data-src="images/rectal_stellar.jpg" class="r-stretch"><p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>STELLAR</strong> (n = 599; 5 x 5 Gy then CAPOX): 3-year DFS 64.5% vs 62.3% (non-inferior); 5-year overall survival 78.1% vs 69.7%, without a DFS or metastasis difference</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>TNTCRT</strong> (n = 458): 3-year DFS 74.8% vs 66.0% (HR 0.674)</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>Polish II</strong> (n = 515): early survival gain (73% vs 65% at 3 years) gone by 8 years (49% in both arms)</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; <strong>ASCO 2024 pooled analysis of four phase 3 trials:</strong> pathologic complete response RR 1.74; 5-year overall survival HR 0.78; 3-year DFS HR 0.86 (not significant); grade 3 to 4 adverse events RR 1.56</p>
-</rect></rect></section>
+</section>
 <section id="sequencing-induction-or-consolidation" class="slide level2">
 <h2>Sequencing: induction or consolidation?</h2>
 <p><strong>CAO/ARO/AIO-12 (n = 306):</strong> pathologic complete response 17% with induction versus <strong>25% with consolidation</strong>; 3-year DFS 73% in both arms</p>
@@ -2396,12 +2353,13 @@
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; 81 regrowths: 94% within 2 years, 99% within 3 years</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; DFS after TME for regrowth equaled DFS after TME at restaging (64% vs 64%)</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Regrowth by response grade: 22% after complete, 52% after near-complete, 63% after incomplete response</p>
+
 <!-- FIGURE SLOT: Figure 2 from Thompson et al., JAMA Netw Open 2024 (OPRA organ preservation by clinical response grade). Save as images/opra2024-fig2.png, then uncomment:
 
 
 <image: opra2024-fig2.png>{fig-align="center" height="300"}
 -->
-<p><strong>If organ preservation is the goal, give radiation first.</strong></p>
+<img data-src="images/zoi231490f2.jpg" class="r-stretch"><p><strong>If organ preservation is the goal, give radiation first.</strong></p>
 </section>
 <section id="watch-and-wait-the-evidence" class="slide level2">
 <h2>Watch and wait: the evidence</h2>
@@ -2634,7 +2592,31 @@
 </section>
 <section id="nccn-algorithm-pmmr-locally-advanced-disease" class="slide level2">
 <h2>NCCN algorithm: pMMR locally advanced disease</h2>
-<p>flowchart TD &nbsp; A[“pMMR/MSS<br>T3, N any; T1-2, N1-2; T4, N any”] –&gt; B[“Long-course chemoradiation<br>or short-course radiation”] &nbsp; B –&gt; C[“Chemotherapy 12 to 16 weeks<br>FOLFOX or CAPEOX; consider FOLFIRINOX”] &nbsp; A –&gt; D[“Chemotherapy 12 to 16 weeks<br>FOLFOX or CAPEOX; consider FOLFIRINOX”] &nbsp; D –&gt; E[“Long-course chemoradiation<br>or short-course radiation”] &nbsp; C –&gt; F[“Restaging”] &nbsp; E –&gt; F &nbsp; F –&gt; G[“Transabdominal resection”] &nbsp; F –&gt; H[“Complete clinical response:<br>consider surveillance”] &nbsp; A –&gt; I[“Non-T4, eligible for sphincter-sparing surgery:<br>chemotherapy 12 to 16 weeks, FOLFOX or CAPEOX”] &nbsp; I –&gt; J[“Restage: sigmoidoscopy with or without MRI”] &nbsp; J –&gt; K[“Regression more than 20%: surgery”] &nbsp; J –&gt; L[“Regression 20% or less, or high-risk features remain:<br>consider chemoradiation or short-course radiation, then surgery”]</p>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TD
+&nbsp; A["pMMR/MSS&lt;br/&gt;T3, N any; T1-2, N1-2; T4, N any"] --&gt; B["Long-course chemoradiation&lt;br/&gt;or short-course radiation"]
+&nbsp; B --&gt; C["Chemotherapy 12 to 16 weeks&lt;br/&gt;FOLFOX or CAPEOX; consider FOLFIRINOX"]
+&nbsp; A --&gt; D["Chemotherapy 12 to 16 weeks&lt;br/&gt;FOLFOX or CAPEOX; consider FOLFIRINOX"]
+&nbsp; D --&gt; E["Long-course chemoradiation&lt;br/&gt;or short-course radiation"]
+&nbsp; C --&gt; F["Restaging"]
+&nbsp; E --&gt; F
+&nbsp; F --&gt; G["Transabdominal resection"]
+&nbsp; F --&gt; H["Complete clinical response:&lt;br/&gt;consider surveillance"]
+&nbsp; A --&gt; I["Non-T4, eligible for sphincter-sparing surgery:&lt;br/&gt;chemotherapy 12 to 16 weeks, FOLFOX or CAPEOX"]
+&nbsp; I --&gt; J["Restage: sigmoidoscopy with or without MRI"]
+&nbsp; J --&gt; K["Regression more than 20%: surgery"]
+&nbsp; J --&gt; L["Regression 20% or less, or high-risk features remain:&lt;br/&gt;consider chemoradiation or short-course radiation, then surgery"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 <p>Paraphrased from the NCCN Rectal Cancer Guidelines, version 2.2026 (category 2A). NCCN notes that for high-risk disease (cT4, EMVI, cN2, involved MRF, enlarged lateral nodes) the 5-year RAPIDO data show higher locoregional recurrence with short-course radiation.</p>
 </section>
 <section id="asco-2024-guideline-in-four-lines" class="slide level2">
@@ -2819,11 +2801,11 @@
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; No grade 3 or higher adverse events</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Symptoms resolved within 9 weeks in 81%</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Endoscopic response preceded radiographic response</p>
-<!-- FIGURE SLOT: Figure 1 from Cercek et al., NEJM 2022 (endoscopy, MRI, and PET at baseline, 3 months, and 6 months). Save as images/cercek2022-fig1.png, then uncomment:
+<p><img data-src="images/NEJMoa2201445_f1.jpg"> <!-- FIGURE SLOT: Figure 1 from Cercek et al., NEJM 2022 (endoscopy, MRI, and PET at baseline, 3 months, and 6 months). Save as images/cercek2022-fig1.png, then uncomment:
 
 
 <image: cercek2022-fig1.png>{fig-align="center" height="320"}
--->
+--></p>
 </section>
 <section id="dostarlimab-the-2025-update" class="slide level2">
 <h2>Dostarlimab: the 2025 update</h2>
@@ -2835,12 +2817,13 @@
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; 95% had grade 1 to 2 adverse events or none</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Non-rectal cohort: complete clinical response 65%</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Time to a negative biopsy was a median of 1.5 months; time to complete response on imaging 6.1 months</p>
+
 <!-- FIGURE SLOT: Figure 2 from Cercek et al., NEJM 2025 (swimmer plot by tumor type). Save as images/cercek2025-fig2.png, then uncomment:
 
 
 <image: cercek2025-fig2.png>{fig-align="center" height="320"}
 -->
-<aside class="notes">
+<img data-src="images/NEJMoa2404512_f2.jpg" class="r-stretch"><aside class="notes">
 <p>Secondary sources differ on whether there were recurrences in the rectal cohort at the latest follow-up (two events retreated with immunotherapy in one summary, none in another). Check the primary paper before quoting a number.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
@@ -3141,7 +3124,27 @@
 </section>
 <section id="nccn-algorithm-dmmr-locally-advanced-disease" class="slide level2">
 <h2>NCCN algorithm: dMMR locally advanced disease</h2>
-<p>flowchart TD &nbsp; A[“dMMR/MSI-H or POLE/POLD1 ultra-hypermutated<br>T3, N any; T1-2, N1-2; T4, N any”] –&gt; B[“Checkpoint inhibitor for up to 6 months<br>(neoadjuvant/definitive immunotherapy is the preferred approach)”] &nbsp; B –&gt; C[“Re-evaluate every 2 to 3 months”] &nbsp; C –&gt; D[“Complete clinical response:<br>surveillance”] &nbsp; C –&gt; E[“Consistent response:<br>continue checkpoint inhibitor”] &nbsp; E –&gt; C &nbsp; C –&gt; F[“Persistent disease at 6 months:<br>long-course chemoradiation or short-course radiation”] &nbsp; F –&gt; G[“Transabdominal resection,<br>or consider surveillance if complete clinical response”] &nbsp; A –&gt; H[“Alternative: total neoadjuvant therapy”]</p>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TD
+&nbsp; A["dMMR/MSI-H or POLE/POLD1 ultra-hypermutated&lt;br/&gt;T3, N any; T1-2, N1-2; T4, N any"] --&gt; B["Checkpoint inhibitor for up to 6 months&lt;br/&gt;(neoadjuvant/definitive immunotherapy is the preferred approach)"]
+&nbsp; B --&gt; C["Re-evaluate every 2 to 3 months"]
+&nbsp; C --&gt; D["Complete clinical response:&lt;br/&gt;surveillance"]
+&nbsp; C --&gt; E["Consistent response:&lt;br/&gt;continue checkpoint inhibitor"]
+&nbsp; E --&gt; C
+&nbsp; C --&gt; F["Persistent disease at 6 months:&lt;br/&gt;long-course chemoradiation or short-course radiation"]
+&nbsp; F --&gt; G["Transabdominal resection,&lt;br/&gt;or consider surveillance if complete clinical response"]
+&nbsp; A --&gt; H["Alternative: total neoadjuvant therapy"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 <p>Paraphrased from the NCCN Rectal Cancer Guidelines, version 2.2026 (category 2A). ASCO guidelines recommend immunotherapy for MSI-high or dMMR locally advanced rectal cancer.</p>
 </section>
 <section id="what-the-surgeon-needs-to-know" class="slide level2">
@@ -3261,7 +3264,31 @@
 </section>
 <section id="a-decision-framework" class="slide level2">
 <h2>A decision framework</h2>
-<p>flowchart TD &nbsp; S[“New rectal adenocarcinoma, no metastases”] –&gt; M{“MMR / MSI status”} &nbsp; M –&gt;|“dMMR or MSI-high”| IO[“PD-1 blockade up to 6 months<br>reassess every 2 to 3 months”] &nbsp; IO –&gt; IO1[“Complete response: surveillance”] &nbsp; IO –&gt; IO2[“Persistent disease: radiation-based therapy, then TME”] &nbsp; M –&gt;|“pMMR / MSS”| R{“MRI risk and tumor height”} &nbsp; R –&gt;|“cT1-2 N0, or low-risk upper T3 N0”| SX[“Surgery first”] &nbsp; R –&gt;|“Mid or upper T3 N0-1, clear MRF”| P[“FOLFOX with selective chemoradiation,<br>or TNT, or chemoradiation”] &nbsp; R –&gt;|“Low tumor, T4, EMVI, deposits,<br>threatened MRF”| T[“Total neoadjuvant therapy”] &nbsp; P –&gt; RS[“Restage: exam, endoscopy, MRI”] &nbsp; T –&gt; RS &nbsp; RS –&gt; W[“Complete clinical response:<br>discuss watch and wait”] &nbsp; RS –&gt; X[“Residual tumor: TME in the mesorectal plane”]</p>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TD
+&nbsp; S["New rectal adenocarcinoma, no metastases"] --&gt; M{"MMR / MSI status"}
+&nbsp; M --&gt;|"dMMR or MSI-high"| IO["PD-1 blockade up to 6 months&lt;br/&gt;reassess every 2 to 3 months"]
+&nbsp; IO --&gt; IO1["Complete response: surveillance"]
+&nbsp; IO --&gt; IO2["Persistent disease: radiation-based therapy, then TME"]
+&nbsp; M --&gt;|"pMMR / MSS"| R{"MRI risk and tumor height"}
+&nbsp; R --&gt;|"cT1-2 N0, or low-risk upper T3 N0"| SX["Surgery first"]
+&nbsp; R --&gt;|"Mid or upper T3 N0-1, clear MRF"| P["FOLFOX with selective chemoradiation,&lt;br/&gt;or TNT, or chemoradiation"]
+&nbsp; R --&gt;|"Low tumor, T4, EMVI, deposits,&lt;br/&gt;threatened MRF"| T["Total neoadjuvant therapy"]
+&nbsp; P --&gt; RS["Restage: exam, endoscopy, MRI"]
+&nbsp; T --&gt; RS
+&nbsp; RS --&gt; W["Complete clinical response:&lt;br/&gt;discuss watch and wait"]
+&nbsp; RS --&gt; X["Residual tumor: TME in the mesorectal plane"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 <p>Teaching synthesis of the NCCN (version 2.2026) and ASCO (2024) guidance; not a reproduction of either algorithm. Individual decisions belong in a multidisciplinary conference.</p>
 </section>
 <section id="take-home-points" class="slide level2">
@@ -3435,326 +3462,6 @@
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Tarpgaard, L. S., et al.&nbsp;“Effect of One or Two Cycles of Dual Immunotherapy With Nivolumab and Ipilimumab in Patients With Mismatch Repair-Deficient Rectal Cancer (RESET-R): Interim Results From a Multicentre, Single-Arm, Phase 2 Trial.” <em>Lancet Gastroenterology and Hepatology</em>, 2026.</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; Xia, F., et al.&nbsp;“Randomized Phase II Trial of Immunotherapy-Based Total Neoadjuvant Therapy for Proficient Mismatch Repair or Microsatellite Stable Locally Advanced Rectal Cancer (TORCH).” <em>Journal of Clinical Oncology</em>, 2024.</p>
 <p>·&nbsp;&nbsp;&nbsp;&nbsp; You, Y. N., et al.&nbsp;“The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Rectal Cancer.” <em>Diseases of the Colon and Rectum</em>, 2020.</p>
-</section>
-<section id="gi-stromal-tumors" class="slide level2">
-<h2>GI Stromal Tumors</h2>
-<p><a href="#/pathophysiology">Pathophysiology</a></p>
-<table class="caption-top">
-<thead>
-<tr class="header">
-<th>Category</th>
-<th style="text-align: center;">Stage</th>
-<th style="text-align: left;">Treatment</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>[Dyplasia]</td>
-<td style="text-align: center;">Tis</td>
-<td style="text-align: left;">Radiofrequency Ablation</td>
-</tr>
-<tr class="even">
-<td>[Superficial Tumors]</td>
-<td style="text-align: center;">T1a</td>
-<td style="text-align: left;">Endoscopic Therapy</td>
-</tr>
-<tr class="odd">
-<td>[Localized Tumors]</td>
-<td style="text-align: center;">T1b T2</td>
-<td style="text-align: left;">Surgery</td>
-</tr>
-<tr class="even">
-<td><a href="#/locally-advanced">Locally-advanced</a></td>
-<td style="text-align: center;">T3 or N<sup>+</sup></td>
-<td style="text-align: left;">ChemoRT → Surgery</td>
-</tr>
-<tr class="odd">
-<td><a href="#/metastatic">Metastatic</a></td>
-<td style="text-align: center;">M1</td>
-<td style="text-align: left;">Chemotherapy +/- Radiation</td>
-</tr>
-</tbody>
-</table>
-
-<aside><div>
-<p><span class="citation" data-cites="schaefer1">(<a href="#/references-1" role="doc-biblioref" onclick="">Schaefer et al. 2022</a>)</span></p>
-</div></aside></section>
-<section id="pathophysiology" class="slide level2">
-<h2>Pathophysiology</h2>
-<div class="columns">
-<div class="column" style="width:50%;">
-<p>Origin with bowel wall stomach- small intestine - colon - esophagus</p>
-</div><div class="column" style="width:50%;">
-<p>Tyrosine kinase gain of function mutations - KIT2 - PDGRFA3 Genetic inactivation - NF14 - succinate dehydrogenase (SDH)</p>
-</div></div>
-
-<aside><div>
-<p><span class="citation" data-cites="shaheen2277">(<a href="#/references-1" role="doc-biblioref" onclick="">Shaheen et al. 2009</a>)</span></p>
-</div></aside></section>
-<section id="rapido-trial" class="slide level2">
-<h2>Rapido Trial</h2>
-<div class="columns">
-<div class="column" style="width:30%;">
-<p>Short-course RT <span class="math inline">\(rightarrow\)</span> Chemo <span class="math inline">\(rightarrow\)</span> Surgery vs ChemoRT <span class="math inline">\(rightarrow\)</span> TME +/- Chemo</p>
-</div><div class="column" style="width:70%;">
-<p><img data-src="images/shaheen.png"></p>
-</div></div>
-
-<aside><div>
-<p>Lancet Oncol December 7, 2020</p>
-</div></aside></section>
-<section id="total-neoadjuvant-therapy" class="slide level2">
-<h2>Total Neoadjuvant Therapy</h2>
-<p>Induction Chemotherapy</p>
-<p>Consolidation Chemotherapy</p>
-</section>
-<section id="kit-and-pdgfr-mutations" class="slide level2">
-<h2>KIT and PDGFR Mutations</h2>
-
-<img data-src="images/kit_pdgrfa.png" class="quarto-figure quarto-figure-center r-stretch"></section>
-<section id="eortc-22921" class="slide level2">
-<h2>EORTC 22921</h2>
-<ul>
-<li>Bossset Lancet Oncol p 184 2014</li>
-</ul>
-</section>
-<section id="prodige-23-1" class="slide level2">
-<h2>Prodige 23</h2>
-<ul>
-<li>PHase 3 RCT n=461</li>
-<li>mFOLFIRINOX -&gt; CRT -&gt; Surgery -&gt; Adjuvant Chemo</li>
-</ul>
-<p>Patients with dysphagia almost always are T3 tumors (and don’t need EUS)</p>
-</section>
-<section id="symptomatic-tumors-dysphagia" class="slide level2">
-<h2>Symptomatic Tumors (Dysphagia)</h2>
-<p>Patients with dysphagia to solids or weight loss or tumor length &gt;3cm are unlikely to have T1-2 tumors and can be initially evaluated with [PET Scan]</p>
-<ul>
-<li>Disease confined to the esophagus and regional nodes <span class="math inline">\(\rightarrow\)</span> <a href="#/locally-advanced">Locally-advanced</a></li>
-<li>Metastatic disease <span class="math inline">\(\rightarrow\)</span> <a href="#/metastatic">Metastatic</a></li>
-<li>N3 <span class="math inline">\(\rightarrow\)</span> induction chemotherapy followed by chemoradiation and surgical evaluation.</li>
-</ul>
-</section>
-<section id="acosog-zz9001" class="slide level2">
-<h2>ACOSOG ZZ9001</h2>
-<p>GIST Tumors &gt;3cm randomized: - 1 year of imatinib 40mg - Observation</p>
-<p>Recurrence-free survival 98% vs 83% No significant difference at 6 years</p>
-<p><em>Imatinib may simply delay recurrences</em></p>
-
-<aside><div>
-<p>Ref</p>
-</div></aside></section>
-<section id="ssg-svii" class="slide level2">
-<h2>SSG SVII</h2>
-<p>High-risk GIST randomized: - 1 year of imatinib 400mg - 3 year of imatinib 400mg</p>
-<p>5-year Recurrence-free survival 48% vs 66% 5-year Overall Survival 82% vs 92%</p>
-
-<aside><div>
-<p>Ref</p>
-</div></aside></section>
-<section id="mutational-testing" class="slide level2">
-<h2>Mutational Testing</h2>
-<p>Genetic mutations can predict respoinse to imatinib <sup>1</sup></p>
-<aside><ol class="aside-footnotes"><li id="fn1"><p>Meheran JCO 2017</p></li></ol></aside></section>
-<section id="locally-advanced" class="slide level2">
-<h2>Locally-advanced</h2>
-<p>For patients with locally-advanced esophageal cancer, improved survival with adjunctive therapy. There are two options:</p>
-<ul>
-<li>ChemoRT <span class="math inline">\(\rightarrow\)</span> Surgery ([CROSS Trial])</li>
-<li>Chemo <span class="math inline">\(\rightarrow\)</span> Surgery <span class="math inline">\(\rightarrow\)</span> Chemo (<a href="#/esopec-trial">EsoPEC Trial</a>)</li>
-</ul>
-</section>
-<section id="positive-margins" class="slide level2">
-<h2>Positive Margins</h2>
-<ul>
-<li>368 esophageal cancer patients randomized:
-<ul>
-<li>Surgery alone</li>
-<li>Chemo+RT <span class="math inline">\(\rightarrow\)</span> Surgery</li>
-</ul></li>
-<li>75% adenocarcinoma</li>
-<li>T3: 80%. T2: 17%</li>
-<li>median age=60</li>
-<li>longer survival with Chemo+RT <span class="math inline">\(\rightarrow\)</span> Surgery</li>
-</ul>
-
-<aside><div>
-<p>Gronchi JAMA Surg 2020</p>
-</div></aside></section>
-<section id="imatinib-1yr-vs-3-yr" class="slide level2">
-<h2>Imatinib 1yr vs 3 yr</h2>
-<ul>
-<li>368 esophageal cancer patients randomized:
-<ul>
-<li>Surgery alone</li>
-<li>Chemo+RT <span class="math inline">\(\rightarrow\)</span> Surgery</li>
-</ul></li>
-<li>75% adenocarcinoma</li>
-<li>T3: 80%. T2: 17%</li>
-<li>median age=60</li>
-<li>longer survival with Chemo+RT <span class="math inline">\(\rightarrow\)</span> Surgery</li>
-</ul>
-
-<aside><div>
-<p>Joensuu JAMA Oncology 2020</p>
-</div></aside></section>
-<section id="wild-type-gist" class="slide level2">
-<h2>Wild-Type GIST</h2>
-<ul>
-<li>SDH-Deficient
-<ul>
-<li>SDHx mutation</li>
-<li>SDH wild-type</li>
-<li>Associated with Carney-Stratakis syndrome</li>
-</ul></li>
-<li>No SDH Deficiency
-<ul>
-<li>NF1-GIST</li>
-<li>Sporadic Wild-Type GIST</li>
-</ul></li>
-</ul>
-
-<aside><div>
-<p>Weldon JCS 2017</p>
-</div></aside></section>
-<section id="nf1-associated-gist" class="slide level2">
-<h2>NF1-associated GIST</h2>
-<ul>
-<li>Multicentric (33%)</li>
-<li>Median age 46</li>
-<li>Small bowel &gt;&gt; Duodenum &gt;&gt; Stomach</li>
-</ul>
-
-<aside><div>
-<p>Weldon JCS 2017</p>
-</div></aside></section>
-<section id="recurrence-risk" class="slide level2">
-<h2>Recurrence Risk</h2>
-<div class="quarto-figure quarto-figure-left">
-<figure>
-<p><img data-src="images/shapiro_1090_fig2a.png"></p>
-<figcaption>Surgery vs ChemoRT <span class="math inline">\(\rightarrow\)</span> Surgery</figcaption>
-</figure>
-</div>
-
-<aside><div>
-<p>Joensuu Lancet March 2012</p>
-</div></aside></section>
-<section id="cross---survival-by-histology" class="slide level2">
-<h2>CROSS - Survival by Histology</h2>
-<div class="quarto-figure quarto-figure-left">
-<figure>
-<p><img data-src="images/shapiro_1090_fig2b.png"></p>
-<figcaption>Surgery vs ChemoRT <span class="math inline">\(\rightarrow\)</span> Surgery</figcaption>
-</figure>
-</div>
-
-<aside><div>
-<p>Miettinen Lasota Seminars in Diagnostic Pathology 2006:23:70-83</p>
-</div></aside></section>
-<section id="cross---pathologic-response" class="slide level2">
-<h2>CROSS - Pathologic Response</h2>
-<p>pCR seen in 23% of patients with adenocarcinoma</p>
-<p>pCR seen in 40% of patients with squamous cell carcinoma</p>
-
-<aside><div>
-<p><span class="citation" data-cites="shapiro1090">(<a href="#/references-1" role="doc-biblioref" onclick="">Shapiro et al. 2015</a>)</span></p>
-</div></aside></section>
-<section id="cross---sites-of-failure" class="slide level2">
-<h2>CROSS - Sites of Failure</h2>
-<div class="columns">
-<div class="column" style="width:30%;">
-<p>Sites of failure over time</p>
-<p>ChemoRT + Surgery <em>vs</em> Surgery</p>
-<p>ChemoRT appears to reduce risk of local or local+distant failure, but not isolated distant failure</p>
-</div><div class="column" style="width:70%;">
-<p><img data-src="images/eyck.png"></p>
-</div></div>
-
-<aside><div>
-<p><span class="citation" data-cites="shapiro1090">(<a href="#/references-1" role="doc-biblioref" onclick="">Shapiro et al. 2015</a>)</span></p>
-</div></aside></section>
-<section id="checkmate-577-trial" class="slide level2">
-<h2>Checkmate 577 Trial</h2>
-<p>Immunotherapy with nivolumab as adjuvant therapy after CROSS regimen for patients with residual disease</p>
-
-<aside><div>
-<p><span class="citation" data-cites="kelly1191">(<a href="#/references-1" role="doc-biblioref" onclick="">Kelly et al. 2021</a>)</span></p>
-</div></aside></section>
-<section id="nivolumab" class="slide level2">
-<h2>Nivolumab</h2>
-<div class="columns">
-<div class="column" style="width:60%;">
-<p>PD-L1 agonist ligand</p>
-<p>Interferes with tumor cell down-regulation of T cells</p>
-<p>Active against stage IV esophageal cancer</p>
-</div><div class="column" style="width:40%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="images/nivo.png"></p>
-<figcaption>Nivolumab mechanism of action</figcaption>
-</figure>
-</div>
-</div></div>
-</section>
-<section id="chekmate-577-trial" class="slide level2">
-<h2>Chekmate 577 Trial</h2>
-<p>EsoCA patients who received ChemoRT<span class="math inline">\(\rightarrow\)</span> Surgery with residual disease (not pCR)</p>
-<p>Randomized to one year of immunotherapy (nivolumab) vs Observation</p>
-<p>Adjuvant nivolumab group had better survival</p>
-
-<aside><div>
-<p><span class="citation" data-cites="kelly1191">(<a href="#/references-1" role="doc-biblioref" onclick="">Kelly et al. 2021</a>)</span></p>
-</div></aside></section>
-<section id="checkmate-577-trial-1" class="slide level2">
-<h2>Checkmate 577 Trial</h2>
-<div class="quarto-figure quarto-figure-left">
-<figure>
-<p><img data-src="images/kelly_1191_fig3.png"></p>
-<figcaption>Adjuvant Nivolumab vs Observation</figcaption>
-</figure>
-</div>
-
-<aside><div>
-<p><span class="citation" data-cites="kelly1191">(<a href="#/references-1" role="doc-biblioref" onclick="">Kelly et al. 2021</a>)</span></p>
-</div></aside></section>
-<section id="neoadjuvant-chemo-for-esoca" class="slide level2">
-<h2>Neoadjuvant Chemo for EsoCA</h2>
-<ul>
-<li>MAGIC trial (gastric): ECF<sup>1</sup><span class="math inline">\(\rightarrow\)</span>Surgery<span class="math inline">\(\rightarrow\)</span>ECF <em>vs</em> Surgery<br>
-</li>
-<li>OEO2 Trial: (esophageal) Chemo<span class="math inline">\(\rightarrow\)</span>Surgery<span class="math inline">\(\rightarrow\)</span> Chemo <em>vs</em> Surgery<br>
-</li>
-<li>FLOT (gastric): FLOT<sup>2</sup><span class="math inline">\(\rightarrow\)</span>Surgery<span class="math inline">\(\rightarrow\)</span> FLOT <em>vs</em> ECF<span class="math inline">\(\rightarrow\)</span>Surgery<span class="math inline">\(\rightarrow\)</span>ECF</li>
-<li>EsoPEC: (esophageal):FLOT<span class="math inline">\(\rightarrow\)</span>Surgery<span class="math inline">\(\rightarrow\)</span>FLOT <em>vs</em> ChemoRT<span class="math inline">\(\rightarrow\)</span>Surgery (CROSS)</li>
-</ul>
-<aside><ol class="aside-footnotes"><li id="fn2"><p>Epirubicin, Cisplatin, 5FU</p></li><li id="fn3"><p>5FU, Leuvocorin, Oxaliplatin, Decetaxol</p></li></ol></aside></section>
-<section id="oeo2-clinical-trial" class="slide level2">
-<h2>OEO2 Clinical Trial</h2>
-<ul>
-<li><p>802 Esophageal adenocarcinoma and squamous cell</p></li>
-<li><p>Randomized to Chemo <span class="math inline">\(\rightarrow\)</span> Surgery <span class="math inline">\(\rightarrow\)</span> Chemo <em>vs</em> Surgery alone</p></li>
-<li><p>Chemotherapy with ECF (Epirubicin, Cisplatin, 5FU)</p></li>
-<li><p>5-year survival 23% for chemo+surgery vs 17% for surgery (HR 0.84 p=0.03)</p></li>
-</ul>
-
-<aside><div>
-<p><span class="citation" data-cites="allum5062">(<a href="#/references-1" role="doc-biblioref" onclick="">Allum et al. 2009</a>)</span></p>
-</div></aside></section>
-<section id="esopec-trial" class="slide level2">
-<h2>EsoPEC Trial</h2>
-<ul>
-<li><p>Esophageal cancer</p></li>
-<li><p>Randomized to CROSS vs FLOT</p></li>
-<li><p>Better survival with FLOT</p></li>
-</ul>
-</section>
-<section id="metastatic" class="slide level2">
-<h2>Metastatic</h2>
-<p>FOLFOX is first-line systemic therapy for metastatic GI cancers</p>
-<ul>
-<li>Dose-limiting toxicity is frequently peripheral neuropathy</li>
-</ul>
 </section></section>
 <section id="orientation-manual" class="title-slide slide level1 center">
 <h1>Orientation Manual</h1>
@@ -3770,30 +3477,11 @@
     
 </section>
 
-<section id="references-1" class="title-slide slide level1 smaller scrollable">
+<section id="references-1" class="title-slide slide level1 center">
 <h1>References</h1>
 
 
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-allum5062" class="csl-entry" role="listitem">
-Allum, William H., Sally P. Stenning, John Bancewicz, Peter I. Clark, and Ruth E. Langley. 2009. <span>“Long-Term Results of a Randomized Trial of Surgery with or Without Preoperative Chemotherapy in Esophageal Cancer.”</span> <em>Journal of Clinical Oncology: Official Journal of the American Society of Clinical Oncology</em> 27 (30): 5062–67. <a href="https://doi.org/10.1200/JCO.2009.22.2083">https://doi.org/10.1200/JCO.2009.22.2083</a>.
-</div>
-<div id="ref-kelly1191" class="csl-entry" role="listitem">
-Kelly, Ronan J., Jaffer A. Ajani, Jaroslaw Kuzdzal, et al. 2021. <span>“Adjuvant <span>Nivolumab</span> in <span>Resected</span> <span>Esophageal</span> or <span>Gastroesophageal</span> <span>Junction</span> <span>Cancer</span>.”</span> <em>The New England Journal of Medicine</em> 384 (13): 1191–203. <a href="https://doi.org/10.1056/NEJMoa2032125">https://doi.org/10.1056/NEJMoa2032125</a>.
-</div>
-<div id="ref-schaefer1" class="csl-entry" role="listitem">
-Schaefer, Inga-Marie, Ronald P. DeMatteo, and César Serrano. 2022. <span>“The <span>GIST</span> of <span>Advances</span> in <span>Treatment</span> of <span>Advanced</span> <span>Gastrointestinal</span> <span>Stromal</span> <span>Tumor</span>.”</span> <em>American Society of Clinical Oncology Educational Book. American Society of Clinical Oncology. Annual Meeting</em> 42 (April): 1–15. <a href="https://doi.org/10.1200/EDBK_351231">https://doi.org/10.1200/EDBK_351231</a>.
-</div>
-<div id="ref-shaheen2277" class="csl-entry" role="listitem">
-Shaheen, Nicholas J., Prateek Sharma, Bergein F. Overholt, et al. 2009. <span>“Radiofrequency Ablation in <span>Barrett</span>’s Esophagus with Dysplasia.”</span> <em>The New England Journal of Medicine</em> 360 (22): 2277–88. <a href="https://doi.org/10.1056/NEJMoa0808145">https://doi.org/10.1056/NEJMoa0808145</a>.
-</div>
-<div id="ref-shapiro1090" class="csl-entry" role="listitem">
-Shapiro, Joel, J. Jan B. van Lanschot, Maarten C. C. M. Hulshof, et al. 2015. <span>“Neoadjuvant Chemoradiotherapy Plus Surgery Versus Surgery Alone for Oesophageal or Junctional Cancer (<span>CROSS</span>): Long-Term Results of a Randomised Controlled Trial.”</span> <em>The Lancet. Oncology</em> 16 (9): 1090–98. <a href="https://doi.org/10.1016/S1470-2045(15)00040-6">https://doi.org/10.1016/S1470-2045(15)00040-6</a>.
-</div>
-</div>
 </section>
-
-
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <p><img src="atriumlogo.jpg" class="slide-logo"></p>
