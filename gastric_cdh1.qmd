@@ -50,19 +50,374 @@ A large NIH cohort study of 270 CDH1 carriers undergoing surveillance with syste
 
 ## Lifetime Risk of Cancer
 
-+-------------------------------------------------+------------------------------+----------------------+------------------+
-| | Cancer endpoint                               | | Cumulative  risk to age 80 | | Mean age  at onset | References       |
-+=================================================+==============================+======================+==================+
-| | **Advanced gastric ca (≥ stage II), males**   | 10.3%                        | 47-49y               | | 4\]\[35\]\[2\] |
-+-------------------------------------------------+------------------------------+----------------------+------------------+
-| | **Advanced gastric ca (≥ stage II), females** | |  **\~6.5–7%**              | 47-49                |                  |
-+-------------------------------------------------+------------------------------+----------------------+------------------+
-| | Gastric ca including occult pT1a, males       | 37-42%                       |                      | 4 35 2           |
-+-------------------------------------------------+------------------------------+----------------------+------------------+
-| | Gastric ca including occult pT1a, females     | 25-33%                       |                      |                  |
-+-------------------------------------------------+------------------------------+----------------------+------------------+
-| | **Lobular breast cancer (females)**           | | **37–55%**                 | | 51–54y             | 1 2 3 8          |
-+-------------------------------------------------+------------------------------+----------------------+------------------+
++-------------------------------------------------+------------------------------+----------------------+
+| | Cancer endpoint                               | | Cumulative  risk to age 80 | | Mean age  at onset |
++=================================================+==============================+======================+
+| | **Advanced gastric ca (≥ stage II), males**   | 10.3%                        | 47-49y               |
++-------------------------------------------------+------------------------------+----------------------+
+| | **Advanced gastric ca (≥ stage II), females** | **\~6.5–7%**                 | 47-49                |
++-------------------------------------------------+------------------------------+----------------------+
+| | Gastric ca including occult pT1a, males       | 37-42%                       |                      |
++-------------------------------------------------+------------------------------+----------------------+
+| | Gastric ca including occult pT1a, females     | 25-33%                       |                      |
++-------------------------------------------------+------------------------------+----------------------+
+| | **Lobular breast cancer (females)**           | **37–55%**                   | 51–54y               |
++-------------------------------------------------+------------------------------+----------------------+
+
+## Family history is the strongest modifier of gastric risk
+
+| Affected first-degree relatives with DGC | Gastric-cancer risk to age 80 | Ref |
+|------------------------|------------------------|------------------------|
+| Irrespective of FHx | \~7–10% | \[4\]\[35\] |
+| None | \~10% | \[35\] |
+| 1 | \~18% | \[35\] |
+| 2 | \~28% | \[35\] |
+| 3 | \~38% (95% CI 25–64%) | \[35\]\[37\] |
+
+```         
+   3 FDRs │██████████████████████████████████████  ~38%
+   2 FDRs │████████████████████████████            ~28%
+   1 FDR  │██████████████████                      ~18%
+   0 FDR  │██████████                              ~10%
+          └────────┴────────┴────────┴────────┴────────
+          0%      10%      20%      30%      40%
+```
+
+------------------------------------------------------------------------
+
+## Breast risk is independent; no genotype–phenotype rule
+
+- **Lobular breast cancer risk (\~37%) is stable regardless of gastric family history** \[3\]\[5\]\[6\]
+- Between ages **40–69**, a woman's decade-specific breast risk **exceeds** her gastric risk \[3\]\[5\]\[6\]
+- **No reliable genotype–phenotype correlation**; all confirmed P/LP variants are truncating \[41\]\[42\]\[39\]
+- **Missense = generally VUS → NOT an indication for surgery** \[41\]\[42\]\[39\]
+
+> **\[INSERT PUBLISHED FIGURE\]** — *"Age-Specific Cumulative Risks and 10-Year Risks of Cancer"*, Ryan et al., **JAMA 2024** (Figure 2) \[29\].
+
+![](images/cdh1/joi240077f2.jpg)
+
+::: {aside}
+Ryan *JAMA* 2024
+:::
+
+## Age-specific Risks of Gastric Cancer
+
+## Age-specific Risks of Lobular Breast Cancer
+
+
+
+
+## Part 3 — Who Should Be Tested
+
+------------------------------------------------------------------------
+
+## Testing criteria (IGCLC 2020)
+
+Test if **any one** of \[53\]\[54\]\[55\]:
+
+- ≥2 gastric cancers in family (any age), ≥1 confirmed DGC
+- ≥1 DGC (any age) **and** ≥1 lobular breast ca \<70 y in different relatives
+- ≥2 lobular breast cancers \<50 y
+- DGC \<50 y
+- DGC at any age in **Māori** individuals
+- DGC at any age + personal/family **cleft lip/palate**
+- DGC **and** lobular breast ca in one person, both \<70 y
+- Bilateral lobular breast ca \<70 y
+- In situ signet-ring cells / pagetoid spread \<50 y
+
+**Test CTNNA1 if CDH1-negative.** All DGC/LBC diagnoses must be histologically confirmed \[55\]\[53\].
+
+::: notes
+Note the shift: most modern carriers now surface on multigene breast panels, not classic HDGC pedigrees. IGCLC criteria sensitivity was only \~24% in an unselected P/LP cohort; broader NCCN/Yale criteria \~82%.
+:::
+
+------------------------------------------------------------------------
+
+## Part 4 — Endoscopic Surveillance
+
+------------------------------------------------------------------------
+
+## Modified Cambridge protocol — setting & cadence
+
+- Perform at a **center experienced with HDGC**; flag *CDH1* status on the requisition \[60\]\[61\]
+- **Every 6–12 months** (every 6 mo if prior positive biopsy, or meets surgical criteria but declines) \[60\]\[61\]
+- **Start age 40** (or 5–10 y before youngest family cancer; minimum age 18) \[61\]
+- **Explicit goal: detect \>pT1a disease — NOT to hunt ubiquitous pT1a foci** \[60\]
+
+------------------------------------------------------------------------
+
+## Technique — each element matters
+
+1.  ≥**30-min high-definition white-light** inspection of the whole stomach \[60\]\[61\]
+2.  **Clear all mucus/debris** (simethicone / N-acetylcysteine) \[63\]
+3.  **Full insufflation** + assess **distensibility** (detect linitis plastica) \[60\]
+4.  **Narrow-band imaging** across all regions \[60\]\[63\]
+5.  **Targeted** biopsies of any **pale area**, erosion, ulcer, nodule, rigid fold — pale areas: NPV 0.975, PPV \~0.12 for SRCC \[71\]
+6.  **24 random mapping biopsies** (modified Cambridge distribution) \[60\]
+
+------------------------------------------------------------------------
+
+## Random-biopsy map (24 biopsies)
+
+```         
+                    ╔═══════════════╗
+                    ║   CARDIA  ×4  ║   ← proximal / GE junction
+                    ╠═══════════════╣
+             FUNDUS ×4               (proximal: high SRCC yield)
+                    ╠═══════════════╣
+                    ║ BODY/CORPUS×6 ║
+                    ╠═══════════════╣
+                    ║ TRANSITION ×4 ║   ← body–antrum transition
+                    ╠═══════════════╣
+                    ║   ANTRUM  ×4  ║
+                    ╠═══════════════╣
+                    ║ PREPYLORIC ×2 ║   → toward pylorus
+                    ╚═══════════════╝
+   Original Cambridge = 30 • IGCLC 2020 = 28–30 • Bethesda (research) = 88
+```
+
+Plus **targeted** biopsies of every visible abnormality \[60\].
+
+------------------------------------------------------------------------
+
+## Surveillance — limits and outcomes
+
+- **False-negative rate \~80%**: random biopsy detects occult SRCC in only \~15–63% vs. 88–97% at gastrectomy \[80\]\[40\]\[67\]
+- Research **Bethesda 88-biopsy** protocol raises per-exam detection to \~36% — **not** for routine care \[67\]
+- EUS/autofluorescence/confocal add little; chromoendoscopy may help (OR \~20 vs. white light) \[78\]\[67\]\[74\]
+- Across largest cohorts (NIH 270/5 y; Cambridge 145/16 y; French, MGH): **no gastric-cancer deaths**, progression beyond pT1a rare — **but follow-up short, crossover to surgery common** \[49\]\[89\]\[91\]\[92\]\[40\]
+
+::: notes
+Bottom line for residents: surveillance is a legitimate strategy but is not a guarantee — it misses \~80% of the foci found at surgery. Its value is catching advanced disease and supporting shared decision-making, not "clearing" the stomach.
+:::
+
+------------------------------------------------------------------------
+
+# Part 5 — Prophylactic Total Gastrectomy
+
+------------------------------------------------------------------------
+
+## Indications (NCCN v1.2026 / IGCLC 2020)
+
+**Recommended** when any present \[48\]:
+
+- Established **≥pT1b** SRCC
+- Persistent unexplained symptoms of advanced disease (weight loss, early satiety, anemia, pain)
+- Endoscopic signs of advanced disease — poor distensibility/linitis, ulceration, thickened rigid folds, disturbed vasculature
+
+**Without these features → shared decision-making between PTG and surveillance** (a notable shift) \[48\]. Isolated **pT1a SRCC is NOT by itself a formal indication** (near-universal) but informs choice \[60\]\[91\]. PTG uptake fell from **83% (2001–2010) → \~68% (2021–2025)** \[50\].
+
+------------------------------------------------------------------------
+
+## Timing
+
+- Generally **ages 20–30**, individualized by personal/family history and preference; Markov modeling supports this window \[48\]\[144\]\[148\]
+- **Not routine after \~70 y** (rising perioperative risk, diminishing benefit) \[144\]\[146\]
+- **Not before physical maturity** in adolescents — overtreatment is a real concern \[146\]\[147\]
+- **No emergency** — a positive pT1a biopsy does not warrant a rushed operation \[145\]
+
+------------------------------------------------------------------------
+
+## Technique — the surgical imperatives
+
+``` mermaid
+flowchart LR
+    A["Preop: baseline EGD to exclude advanced ca;<br/>nutrition + psychosocial assessment"] --> B["TOTAL gastrectomy<br/>remove ALL gastric mucosa"]
+    B --> C["Intraoperative FROZEN SECTION<br/>proximal = esophageal squamous mucosa<br/>distal = duodenal mucosa"]
+    C --> D["D1 perigastric lymphadenectomy only"]
+    D --> E["Roux-en-Y esophagojejunostomy<br/>40–50 cm Roux limb"]
+    E --> F["Lifelong multidisciplinary follow-up"]
+```
+
+- **Complete resection is cardinal** — retained cardia/distal mucosa is a documented failure mode → **mandatory frozen-section margins** \[30\]\[144\]\[150\]
+- **D1 nodes suffice** — nodal mets essentially absent in T1a/in situ \[144\]\[151\]\[152\]
+- **Center/surgeon experience \> laparoscopic vs. robotic approach** \[144\]\[154\]
+
+------------------------------------------------------------------------
+
+## Pathology yield & outcomes
+
+- Occult **pT1a SRCC in 88–97%**; advanced (\>pT1a) in only **\~1–3%** \[152\]\[156\]\[40\]\[50\]
+
+| Domain | Typical result | Ref |
+|------------------------|------------------------|------------------------|
+| Perioperative mortality | \<1% at expert centers | \[144\]\[157\] |
+| Major morbidity (CD ≥3) | \~6–19%; leak \~4–7% | \[81\]\[156\] |
+| Anastomotic stricture | \~5% ≤30 d; \~15% at 1–3 mo | \[144\]\[168\] |
+| Weight loss | peaks \~15–20% at 3–6 mo, then stabilizes | \[144\]\[167\]\[168\] |
+| Chronic GI sequelae at 2 y | \~94% have ≥1 (dumping, bile reflux, diarrhea) | \[159\] |
+| Quality of life | dips at 1 mo, \~baseline by 6–12 mo | \[159\]\[177\]\[179\] |
+| Decisional regret | usually low; up to \~43% if no SRCC found / complications | \[167\]\[178\]\[180\] |
+| Recurrence / gastric-ca death (early stage) | none reported | \[155\]\[156\]\[157\] |
+
+------------------------------------------------------------------------
+
+## Lifelong nutrition surveillance (mandatory)
+
+- **Vitamin B12** — loss of intrinsic factor → **supplement universally** \[168\]\[171\]
+- **Iron**, **calcium/vitamin D** (bone-density testing \~3 y post-op) \[171\]\[173\]
+- Fat-soluble vitamins; **zinc / copper / selenium** \[172\]
+- Use **chewable/liquid drug formulations**; **non-oral contraception** \[173\]\[172\]
+
+> **\[INSERT PUBLISHED FIGURE\]** — Stillman et al. 2022 (Figure 2): age vs. foci (no correlation), weight trajectory (\~19% nadir at 3 mo), QoL recovery \[166\].
+
+::: notes
+This is the "100% lifelong physiologic cost" counterweight to the \~99% risk reduction. Residents must be able to counsel patients on it honestly.
+:::
+
+------------------------------------------------------------------------
+
+# Part 6 — WHO Should Have Surgery?
+
+## (the core teaching point)
+
+------------------------------------------------------------------------
+
+## The trade-off
+
+- Surgery removes **\~99% of gastric-cancer risk** but imposes **100% lifelong physiologic cost** \[40\]\[81\]
+- Surveillance preserves the stomach but has an **\~80% per-exam false-negative rate** \[183\]\[184\]
+- Decision integrates: **variant class • family history • age/fitness • center expertise • patient values**
+
+------------------------------------------------------------------------
+
+## Risk-adapted decision algorithm
+
+``` mermaid
+flowchart TD
+    A["Confirmed CDH1 germline variant"] --> B{"Variant class?"}
+    B -->|"VUS / benign"| S1["NOT a surgical candidate<br/>individualized surveillance"]
+    B -->|"Pathogenic / likely pathogenic<br/>(truncating)"| C{"Advanced-disease features?<br/>>=pT1b, symptoms,<br/>endoscopic red flags"}
+    C -->|"Yes"| SURG["RECOMMEND total gastrectomy<br/>(oncologic intent)"]
+    C -->|"No"| D{"Risk-modifier profile"}
+    D -->|"Favor SURGERY:<br/>strong FHx DGC (>=2-3 FDRs),<br/>age 20-40 & fit, Maori,<br/>high-volume center,<br/>values max risk reduction"| SURG2["Offer prophylactic total gastrectomy"]
+    D -->|"Favor SURVEILLANCE:<br/>no/uncertain FHx,<br/>age >70 or comorbidity,<br/>breast-predominant kindred,<br/>no expert center,<br/>values organ preservation"| SURV["Modified Cambridge EGD q6-12 mo"]
+```
+
+------------------------------------------------------------------------
+
+## Selection factors side by side
+
+| Factor | Favors gastrectomy | Favors surveillance | Ref |
+|------------------|------------------|------------------|------------------|
+| Variant | Truncating P/LP | VUS/missense w/o FHx (not surgical) | \[45\]\[41\]\[42\] |
+| Family history of DGC | ≥2–3 affected FDRs (risk \~38%) | Absent/uncertain (\~10%) | \[35\]\[37\]\[48\] |
+| Age & fitness | \~20–40 y, fit | \>70 y or comorbid | \[144\]\[146\] |
+| Endoscopy/clinical | ≥pT1b, symptoms, linitis/ulcer | Normal, distensible | \[48\]\[151\] |
+| Center | High-volume HDGC team | No local expertise → refer | \[144\]\[183\] |
+| Ethnicity | Māori | — | \[183\]\[184\] |
+| Phenotype | Gastric-predominant kindred | Breast-predominant | \[183\]\[184\] |
+| Values | Max cancer risk reduction | Organ preservation / QoL | \[48\] |
+
+> **\[INSERT PUBLISHED FIGURES\]** — Corso et al. 2024: indication/contraindication matrix (Figure 1) and decision flowchart (Figure 2) \[183\]\[184\].
+
+------------------------------------------------------------------------
+
+## Bottom line for selection
+
+- **Prototypical surgical candidate:** young, fit carrier of a **truncating** variant from a **DGC-dense family**, at an **expert center** → **PTG** \[48\]\[183\]\[184\]
+- **Reasonable for surveillance:** older carrier, **VUS**, **no gastric family history**, or **breast-predominant** kindred → **expert surveillance**, surgery reserved for advanced-disease features \[48\]\[183\]\[184\]
+
+------------------------------------------------------------------------
+
+# Part 7 — Don't Forget the Breast
+
+------------------------------------------------------------------------
+
+## Female carriers need a parallel breast program
+
+ILC risk \~37–55%, presents young, poorly seen on mammography (sensitivity \~34%; MRI \~88%) \[1\]\[2\]\[17\]\[9\].
+
+| Element | NCCN | IGCLC 2020 | Ref |
+|------------------|------------------|------------------|------------------|
+| Breast MRI (± contrast) | Annual from **age 30** | Annual from **age 30** | \[1\]\[12\] |
+| Mammography | Annual from 30 (with MRI) | Supplemental \~35–40 | \[1\]\[12\] |
+| Clinical breast exam | Every 6–12 mo from 25 | Annual from 30 | \[10\]\[12\] |
+| Risk-reducing mastectomy | **Discuss/offer** | Consider bilateral RRM ± recon | \[1\]\[10\]\[12\]\[13\] |
+| Chemoprevention | May consider (SERM/AI; ILC is ER+) | May reduce risk \~50% | \[10\]\[12\] |
+| If MRI unavailable | CEM or MBI, then US | US + annual mammography | \[11\]\[12\] |
+
+- \~⅓ of female carriers elect RRM; nipple-sparing considered safe; completeness drives risk reduction \[24\]\[25\]\[23\]
+- Screening largely **extrapolated from BRCA data** — no RCT of MRI vs. RRM in *CDH1* \[10\]\[15\]
+
+> **\[INSERT PUBLISHED FIGURE\]** — NCCN Breast/Ovarian/Pancreatic/Prostate guideline management page GENE-A-7 \[1\].
+
+------------------------------------------------------------------------
+
+# Take-Home Messages
+
+------------------------------------------------------------------------
+
+## Summary (1 of 2)
+
+1.  *CDH1* → E-cadherin; **two-hit** biallelic loss (germline + methylation/LOH) initiates DGC and ILC \[2\]\[117\]\[119\]
+2.  **Nearly every carrier has occult pT1a signet-ring foci (88–97%) — most never progress**; advanced cancer at PTG only 2–3% \[40\]\[160\]
+3.  **Contemporary advanced-cancer risk \~10% (M) / \~7% (F)** to age 80 — far below historical figures — scaling with **family history** (up to \~38% with 3 FDRs) \[4\]\[35\]\[37\]
+4.  Surveillance = **modified Cambridge protocol**; goal is to catch **\>pT1a** disease, not hunt pT1a foci \[60\]
+
+------------------------------------------------------------------------
+
+## Summary (2 of 2)
+
+5.  PTG imperatives: **complete resection with frozen-section margins, D1 nodes only, Roux-en-Y 40–50 cm limb**; \<1% mortality, 100% lifelong nutritional/GI cost \[144\]\[150\]\[157\]
+6.  **Select by risk profile:** truncating variant + strong DGC FHx + young/fit + expert center → **PTG**; VUS, no FHx, elderly/comorbid, or breast-predominant → **surveillance** \[48\]\[183\]\[184\]
+7.  **Manage the breast in parallel** — MRI from age 30, discuss risk-reducing mastectomy \[1\]\[12\]
+8.  Care belongs in a **multidisciplinary, high-volume HDGC program** \[144\]\[168\]
+
+------------------------------------------------------------------------
+
+## Sources
+
+Prepared from **NCCN v1.2026** (Gastric and Breast high-risk assessment), **IGCLC 2020** consensus, and primary literature — including **Ryan et al. (JAMA 2024)** penetrance, **Gamble et al. (JAMA Surg 2021)** biology, **Stillman et al. (2022)** gastrectomy outcomes, and **Corso et al. (2024)** surgical selection. Bracketed numbers correspond to the reference list in the accompanying answer.
+
+## References
+
+1.  CDH1 c.220C\>T. OncoKB. 2026. Memorial Sloan KetteringGenomics
+
+2.  E‐Cadherin and Gastric Cancer: Cause, Consequence, and Applications. BioMed Research International. 2014. Liu X, Chu KM.Review
+
+3.  Structure and Biochemistry of Cadherins and Catenins. Cold Spring Harbor Perspectives in Biology. 2009. Shapiro L, Weis WI.Review
+
+4.  Current Advances in Understanding the Molecular Profile of Hereditary Diffuse Gastric Cancer and Its Clinical Implications. Journal of Experimental & Clinical Cancer Research : CR. 2023. Lim HJ, Zhuang L, Fitzgerald RC.Review
+
+5.  Familial Gastric Cancer: Genetic Susceptibility, Pathology, and Implications for Management. The Lancet. Oncology. 2015. Oliveira C, Pinheiro H, Figueiredo J, Seruca R, Carneiro F.Review
+
+6.  Quantification of Epigenetic and Genetic 2nd Hits in CDH1 During Hereditary Diffuse Gastric Cancer Syndrome Progression. Gastroenterology. 2009. Oliveira C, Sousa S, Pinheiro H, et al.
+
+7.  Cell Division-Dependent Dissemination Following E-Cadherin Loss Underlies Initiation of Diffuse-Type Gastric Cancer. The Journal of Pathology. 2024. Monster JL, Kemp LJ, Busslinger GA, et al.
+
+8.  Hereditary Diffuse Gastric Cancer. Gastroenterology. 2023. Decourtye-Espiard L, Guilford P.Review
+
+9.  Hereditary Diffuse Gastric Cancer Syndrome and the Role of CDH1: A Review. JAMA Surgery. 2021. Gamble LA, Heller T, Davis JL.Review
+
+10. Cytosolic P120-Catenin Regulates Growth of Metastatic Lobular Carcinoma Through Rock1-Mediated Anoikis Resistance. The Journal of Clinical Investigation. 2011. Schackmann RC, van Amersfoort M, Haarhuis JH, et al.
+
+11. E-Cadherin-Mediated Cell-Cell Adhesion and Invasive Lobular Breast Cancer. Advances in Experimental Medicine and Biology. 2025. Bullock E, Brunton VG.Review
+
+12. Genetic/Familial High-Risk Assessment: Colorectal, Endometrial, Esophageal, and Gastric. National Comprehensive Cancer Network. Updated 2026-06-16.Guideline
+
+13. Germline CDH1 Variants and Lifetime Cancer Risk. The Journal of the American Medical Association. 2024. Ryan CE, Fasaye GA, Gallanis AF, et al.Observational
+
+14. Bilateral Prophylactic and Contralateral Risk‐Reducing Mastectomy in Women With Germline CDH1 Pathogenic or Likely‐Pathogenic Variants. Journal of Surgical Oncology. 2026. Corso G, Vecchia C, Magnoni F, et al.Review
+
+15. Enhanced Endoscopic Detection of Occult Gastric Cancer in Carriers of Pathogenic CDH1 Variants. Journal of Gastroenterology. 2021. Curtin BF, Gamble LA, Schueler SA, et al.
+
+16. Outcomes After Prophylactic Gastrectomy for Hereditary Diffuse Gastric Cancer. The British Journal of Surgery. 2018. van der Kaaij RT, van Kessel JP, van Dieren JM, et al.
+
+17. Total Gastrectomy for Hereditary Diffuse Gastric Cancer at a Single Center: Postsurgical Outcomes in 41 Patients. Annals of Surgery. 2017. Strong VE, Gholami S, Shah MA, et al.
+
+18. Costs of Cancer Prevention: Physical and Psychosocial Sequelae of Risk-Reducing Total Gastrectomy. Journal of Clinical Oncology : Official Journal of the American Society of Clinical Oncology. 2024. Gallanis AF, Gamble LA, Samaranayake SG, et al.
+
+19. Short and long‐term outcomes of prophylactic total gastrectomy in 54 consecutive individuals with germline pathogenic mutations in the CDH1 gene. Journal of Surgical Oncology. 2022. Stillman MD, Kusche N, Toledano S, et al.
+
+20. Pleiotropic cancer manifestations of germline CDH1 mutations: Risks and management. Journal of Surgical Oncology. 2022. Corso G.Review
+
+21. Points to consider regarding prophylactic total gastrectomy in germline CDH1 variant carriers. Journal of Surgical Oncology. 2024. Corso G, Davis JL, Strong VE.Review
+
+22. Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate. National Comprehensive Cancer Network. Updated 2026-08-31.Guideline
+
+
+
 
 ## Endoscopic Screening - Cambridge
 

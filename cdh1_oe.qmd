@@ -134,7 +134,12 @@ flowchart TD
 
 > **[INSERT PUBLISHED FIGURE]** — *"A Model for Stepwise Progression of CDH1-Associated Gastric Carcinogenesis"*, Gamble et al., **JAMA Surg 2021** (Figure 1) [129]. Ideal opening biology slide.
 
----
+![](images/cdh1/srv200011f1.jpg)
+
+
+::: {.aside}
+Gamble *JAMA Surg* 2021
+:::
 
 ## Histopathology — what you will see in nearly every specimen
 
@@ -167,7 +172,9 @@ Historical kindred estimates (67–83%) were inflated by ascertainment bias; mod
 The single most important slide for reframing residents trained on the old 70–80% number. Advanced (lethal) gastric cancer risk is ~10%/7%, not 80%.
 :::
 
----
+## Ryan et al
+
+[@ryan722]
 
 ## Family history is the strongest modifier of gastric risk
 
@@ -199,9 +206,13 @@ The single most important slide for reframing residents trained on the old 70–
 
 > **[INSERT PUBLISHED FIGURE]** — *"Age-Specific Cumulative Risks and 10-Year Risks of Cancer"*, Ryan et al., **JAMA 2024** (Figure 2) [29].
 
----
+![](images/cdh1/joi240077f2.jpg)
 
-# Part 3 — Who Should Be Tested
+:::{aside}
+Ryan *JAMA* 2024
+:::
+
+## Part 3 — Who Should Be Tested
 
 ---
 
@@ -464,3 +475,99 @@ ILC risk ~37–55%, presents young, poorly seen on mammography (sensitivity ~34%
 ## Sources
 
 Prepared from **NCCN v1.2026** (Gastric and Breast high-risk assessment), **IGCLC 2020** consensus, and primary literature — including **Ryan et al. (JAMA 2024)** penetrance, **Gamble et al. (JAMA Surg 2021)** biology, **Stillman et al. (2022)** gastrectomy outcomes, and **Corso et al. (2024)** surgical selection. Bracketed numbers correspond to the reference list in the accompanying answer.
+
+## References
+
+1.
+CDH1 c.220C>T.
+OncoKB. 2026. Memorial Sloan KetteringGenomics
+2.
+E‐Cadherin and Gastric Cancer: Cause, Consequence, and Applications.
+BioMed Research International. 2014. Liu X, Chu KM.Review
+3.
+Structure and Biochemistry of Cadherins and Catenins.
+Cold Spring Harbor Perspectives in Biology. 2009. Shapiro L, Weis WI.Review
+4.
+Current Advances in Understanding the Molecular Profile of Hereditary Diffuse Gastric Cancer and Its Clinical Implications.
+Journal of Experimental & Clinical Cancer Research : CR. 2023. Lim HJ, Zhuang L, Fitzgerald RC.Review
+5.
+Familial Gastric Cancer: Genetic Susceptibility, Pathology, and Implications for Management.
+The Lancet. Oncology. 2015. Oliveira C, Pinheiro H, Figueiredo J, Seruca R, Carneiro F.Review
+
+
+
+
+
+
+6.
+Quantification of Epigenetic and Genetic 2nd Hits in CDH1 During Hereditary Diffuse Gastric Cancer Syndrome Progression.
+Gastroenterology. 2009. Oliveira C, Sousa S, Pinheiro H, et al.
+7.
+Cell Division-Dependent Dissemination Following E-Cadherin Loss Underlies Initiation of Diffuse-Type Gastric Cancer.
+The Journal of Pathology. 2024. Monster JL, Kemp LJ, Busslinger GA, et al.
+8.
+Hereditary Diffuse Gastric Cancer.
+Gastroenterology. 2023. Decourtye-Espiard L, Guilford P.Review
+9.
+Hereditary Diffuse Gastric Cancer Syndrome and the Role of CDH1: A Review.
+JAMA Surgery. 2021. Gamble LA, Heller T, Davis JL.Review
+
+
+
+
+
+
+10.
+Cytosolic P120-Catenin Regulates Growth of Metastatic Lobular Carcinoma Through Rock1-Mediated Anoikis Resistance.
+The Journal of Clinical Investigation. 2011. Schackmann RC, van Amersfoort M, Haarhuis JH, et al.
+11.
+E-Cadherin-Mediated Cell-Cell Adhesion and Invasive Lobular Breast Cancer.
+Advances in Experimental Medicine and Biology. 2025. Bullock E, Brunton VG.Review
+12.
+Genetic/Familial High-Risk Assessment: Colorectal, Endometrial, Esophageal, and Gastric.
+National Comprehensive Cancer Network. Updated 2026-06-16.Guideline
+13.
+Germline CDH1 Variants and Lifetime Cancer Risk.
+The Journal of the American Medical Association. 2024. Ryan CE, Fasaye GA, Gallanis AF, et al.Observational
+
+
+
+
+
+
+
+
+
+
+
+
+14.
+Bilateral Prophylactic and Contralateral Risk‐Reducing Mastectomy in Women With Germline CDH1 Pathogenic or Likely‐Pathogenic Variants.
+Journal of Surgical Oncology. 2026. Corso G, Vecchia C, Magnoni F, et al.Review
+15.
+Enhanced Endoscopic Detection of Occult Gastric Cancer in Carriers of Pathogenic CDH1 Variants.
+Journal of Gastroenterology. 2021. Curtin BF, Gamble LA, Schueler SA, et al.
+16.
+Outcomes After Prophylactic Gastrectomy for Hereditary Diffuse Gastric Cancer.
+The British Journal of Surgery. 2018. van der Kaaij RT, van Kessel JP, van Dieren JM, et al.
+17.
+Total Gastrectomy for Hereditary Diffuse Gastric Cancer at a Single Center: Postsurgical Outcomes in 41 Patients.
+Annals of Surgery. 2017. Strong VE, Gholami S, Shah MA, et al.
+18.
+Costs of Cancer Prevention: Physical and Psychosocial Sequelae of Risk-Reducing Total Gastrectomy.
+Journal of Clinical Oncology : Official Journal of the American Society of Clinical Oncology. 2024. Gallanis AF, Gamble LA, Samaranayake SG, et al.
+19.
+Short and long‐term outcomes of prophylactic total gastrectomy in 54 consecutive individuals with germline pathogenic mutations in the CDH1 gene.
+Journal of Surgical Oncology. 2022. Stillman MD, Kusche N, Toledano S, et al.
+20.
+Pleiotropic cancer manifestations of germline CDH1 mutations: Risks and management.
+Journal of Surgical Oncology. 2022. Corso G.Review
+21.
+Points to consider regarding prophylactic total gastrectomy in germline CDH1 variant carriers.
+Journal of Surgical Oncology. 2024. Corso G, Davis JL, Strong VE.Review
+22.
+Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate.
+National Comprehensive Cancer Network. Updated 2026-08-31.Guideline
+
+
+
