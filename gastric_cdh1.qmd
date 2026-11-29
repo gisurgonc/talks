@@ -67,7 +67,7 @@ A large NIH cohort study of 270 CDH1 carriers undergoing surveillance with syste
 ## Family history is the strongest modifier of gastric risk
 
 | Affected first-degree relatives with DGC | Gastric-cancer risk to age 80 | Ref |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Irrespective of FHx | \~7–10% | \[4\]\[35\] |
 | None | \~10% | \[35\] |
 | 1 | \~18% | \[35\] |
@@ -103,9 +103,6 @@ Ryan *JAMA* 2024
 ## Age-specific Risks of Gastric Cancer
 
 ## Age-specific Risks of Lobular Breast Cancer
-
-
-
 
 ## Part 3 — Who Should Be Tested
 
@@ -240,7 +237,7 @@ flowchart LR
 - Occult **pT1a SRCC in 88–97%**; advanced (\>pT1a) in only **\~1–3%** \[152\]\[156\]\[40\]\[50\]
 
 | Domain | Typical result | Ref |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Perioperative mortality | \<1% at expert centers | \[144\]\[157\] |
 | Major morbidity (CD ≥3) | \~6–19%; leak \~4–7% | \[81\]\[156\] |
 | Anastomotic stricture | \~5% ≤30 d; \~15% at 1–3 mo | \[144\]\[168\] |
@@ -299,7 +296,7 @@ flowchart TD
 ## Selection factors side by side
 
 | Factor | Favors gastrectomy | Favors surveillance | Ref |
-|------------------|------------------|------------------|------------------|
+|----|----|----|----|
 | Variant | Truncating P/LP | VUS/missense w/o FHx (not surgical) | \[45\]\[41\]\[42\] |
 | Family history of DGC | ≥2–3 affected FDRs (risk \~38%) | Absent/uncertain (\~10%) | \[35\]\[37\]\[48\] |
 | Age & fitness | \~20–40 y, fit | \>70 y or comorbid | \[144\]\[146\] |
@@ -329,7 +326,7 @@ flowchart TD
 ILC risk \~37–55%, presents young, poorly seen on mammography (sensitivity \~34%; MRI \~88%) \[1\]\[2\]\[17\]\[9\].
 
 | Element | NCCN | IGCLC 2020 | Ref |
-|------------------|------------------|------------------|------------------|
+|----|----|----|----|
 | Breast MRI (± contrast) | Annual from **age 30** | Annual from **age 30** | \[1\]\[12\] |
 | Mammography | Annual from 30 (with MRI) | Supplemental \~35–40 | \[1\]\[12\] |
 | Clinical breast exam | Every 6–12 mo from 25 | Annual from 30 | \[10\]\[12\] |
@@ -415,9 +412,6 @@ Prepared from **NCCN v1.2026** (Gastric and Breast high-risk assessment), **IGCL
 21. Points to consider regarding prophylactic total gastrectomy in germline CDH1 variant carriers. Journal of Surgical Oncology. 2024. Corso G, Davis JL, Strong VE.Review
 
 22. Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate. National Comprehensive Cancer Network. Updated 2026-08-31.Guideline
-
-
-
 
 ## Endoscopic Screening - Cambridge
 
