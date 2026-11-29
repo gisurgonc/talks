@@ -33,6 +33,72 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      { color: #003b4f; background-color: #f1f3f5; }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span { color: #003b4f; } /* Normal */
+    code span.al { color: #ad0000; } /* Alert */
+    code span.an { color: #5e5e5e; } /* Annotation */
+    code span.at { color: #657422; } /* Attribute */
+    code span.bn { color: #ad0000; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #20794d; } /* Char */
+    code span.cn { color: #8f5902; } /* Constant */
+    code span.co { color: #5e5e5e; } /* Comment */
+    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
+    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
+    code span.dt { color: #ad0000; } /* DataType */
+    code span.dv { color: #ad0000; } /* DecVal */
+    code span.er { color: #ad0000; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #ad0000; } /* Float */
+    code span.fu { color: #4758ab; } /* Function */
+    code span.im { color: #00769e; } /* Import */
+    code span.in { color: #5e5e5e; } /* Information */
+    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
+    code span.op { color: #5e5e5e; } /* Operator */
+    code span.ot { color: #003b4f; } /* Other */
+    code span.pp { color: #ad0000; } /* Preprocessor */
+    code span.sc { color: #5e5e5e; } /* SpecialChar */
+    code span.ss { color: #20794d; } /* SpecialString */
+    code span.st { color: #20794d; } /* String */
+    code span.va { color: #111111; } /* Variable */
+    code span.vs { color: #20794d; } /* VerbatimString */
+    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     /* CSS for citations */
     div.csl-bib-body { }
     div.csl-entry {
@@ -190,19 +256,17 @@
 </div></aside></section>
 <section id="lifetime-risk-of-cancer" class="slide level2">
 <h2>Lifetime Risk of Cancer</h2>
-<table class="caption-top" style="width:98%;">
+<table class="caption-top" style="width:99%;">
 <colgroup>
-<col style="width: 40%">
-<col style="width: 24%">
-<col style="width: 18%">
-<col style="width: 15%">
+<col style="width: 47%">
+<col style="width: 29%">
+<col style="width: 21%">
 </colgroup>
 <thead>
 <tr class="header">
 <th><div class="line-block">Cancer endpoint</div></th>
 <th><div class="line-block">Cumulative&nbsp; risk to age 80</div></th>
 <th><div class="line-block">Mean age&nbsp; at onset</div></th>
-<th>References</th>
 </tr>
 </thead>
 <tbody>
@@ -210,34 +274,563 @@
 <td><div class="line-block"><strong>Advanced gastric ca (≥ stage II), males</strong></div></td>
 <td>10.3%</td>
 <td>47-49y</td>
-<td><div class="line-block">4][35][2]</div></td>
 </tr>
 <tr class="even">
 <td><div class="line-block"><strong>Advanced gastric ca (≥ stage II), females</strong></div></td>
-<td><div class="line-block">&nbsp;<strong>~6.5–7%</strong></div></td>
+<td><strong>~6.5–7%</strong></td>
 <td>47-49</td>
-<td></td>
 </tr>
 <tr class="odd">
 <td><div class="line-block">Gastric ca including occult pT1a, males</div></td>
 <td>37-42%</td>
 <td></td>
-<td>4 35 2</td>
 </tr>
 <tr class="even">
 <td><div class="line-block">Gastric ca including occult pT1a, females</div></td>
 <td>25-33%</td>
 <td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td><div class="line-block"><strong>Lobular breast cancer (females)</strong></div></td>
-<td><div class="line-block"><strong>37–55%</strong></div></td>
-<td><div class="line-block">51–54y</div></td>
-<td>1 2 3 8</td>
+<td><strong>37–55%</strong></td>
+<td>51–54y</td>
 </tr>
 </tbody>
 </table>
+</section>
+<section id="family-history-is-the-strongest-modifier-of-gastric-risk" class="slide level2">
+<h2>Family history is the strongest modifier of gastric risk</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Affected first-degree relatives with DGC</th>
+<th>Gastric-cancer risk to age 80</th>
+<th>Ref</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Irrespective of FHx</td>
+<td>~7–10%</td>
+<td>[4][35]</td>
+</tr>
+<tr class="even">
+<td>None</td>
+<td>~10%</td>
+<td>[35]</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td>~18%</td>
+<td>[35]</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>~28%</td>
+<td>[35]</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>~38% (95% CI 25–64%)</td>
+<td>[35][37]</td>
+</tr>
+</tbody>
+</table>
+<pre><code>   3 FDRs │██████████████████████████████████████  ~38%
+   2 FDRs │████████████████████████████            ~28%
+   1 FDR  │██████████████████                      ~18%
+   0 FDR  │██████████                              ~10%
+          └────────┴────────┴────────┴────────┴────────
+          0%      10%      20%      30%      40%</code></pre>
+</section>
+<section id="breast-risk-is-independent-no-genotypephenotype-rule" class="slide level2">
+<h2>Breast risk is independent; no genotype–phenotype rule</h2>
+<ul>
+<li><strong>Lobular breast cancer risk (~37%) is stable regardless of gastric family history</strong> [3][5][6]</li>
+<li>Between ages <strong>40–69</strong>, a woman’s decade-specific breast risk <strong>exceeds</strong> her gastric risk [3][5][6]</li>
+<li><strong>No reliable genotype–phenotype correlation</strong>; all confirmed P/LP variants are truncating [41][42][39]</li>
+<li><strong>Missense = generally VUS → NOT an indication for surgery</strong> [41][42][39]</li>
+</ul>
+<blockquote>
+<p><strong>[INSERT PUBLISHED FIGURE]</strong> — <em>“Age-Specific Cumulative Risks and 10-Year Risks of Cancer”</em>, Ryan et al., <strong>JAMA 2024</strong> (Figure 2) [29].</p>
+</blockquote>
+
+<img data-src="images/cdh1/joi240077f2.jpg" class="r-stretch"><div class="{aside}">
+<p>Ryan <em>JAMA</em> 2024</p>
+</div>
+</section>
+<section id="age-specific-risks-of-gastric-cancer" class="slide level2">
+<h2>Age-specific Risks of Gastric Cancer</h2>
+</section>
+<section id="age-specific-risks-of-lobular-breast-cancer" class="slide level2">
+<h2>Age-specific Risks of Lobular Breast Cancer</h2>
+</section>
+<section id="part-3-who-should-be-tested" class="slide level2">
+<h2>Part 3 — Who Should Be Tested</h2>
+</section>
+<section id="testing-criteria-igclc-2020" class="slide level2">
+<h2>Testing criteria (IGCLC 2020)</h2>
+<p>Test if <strong>any one</strong> of [53][54][55]:</p>
+<ul>
+<li>≥2 gastric cancers in family (any age), ≥1 confirmed DGC</li>
+<li>≥1 DGC (any age) <strong>and</strong> ≥1 lobular breast ca &lt;70 y in different relatives</li>
+<li>≥2 lobular breast cancers &lt;50 y</li>
+<li>DGC &lt;50 y</li>
+<li>DGC at any age in <strong>Māori</strong> individuals</li>
+<li>DGC at any age + personal/family <strong>cleft lip/palate</strong></li>
+<li>DGC <strong>and</strong> lobular breast ca in one person, both &lt;70 y</li>
+<li>Bilateral lobular breast ca &lt;70 y</li>
+<li>In situ signet-ring cells / pagetoid spread &lt;50 y</li>
+</ul>
+<p><strong>Test CTNNA1 if CDH1-negative.</strong> All DGC/LBC diagnoses must be histologically confirmed [55][53].</p>
+<aside class="notes">
+<p>Note the shift: most modern carriers now surface on multigene breast panels, not classic HDGC pedigrees. IGCLC criteria sensitivity was only ~24% in an unselected P/LP cohort; broader NCCN/Yale criteria ~82%.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="part-4-endoscopic-surveillance" class="slide level2">
+<h2>Part 4 — Endoscopic Surveillance</h2>
+</section>
+<section id="modified-cambridge-protocol-setting-cadence" class="slide level2">
+<h2>Modified Cambridge protocol — setting &amp; cadence</h2>
+<ul>
+<li>Perform at a <strong>center experienced with HDGC</strong>; flag <em>CDH1</em> status on the requisition [60][61]</li>
+<li><strong>Every 6–12 months</strong> (every 6 mo if prior positive biopsy, or meets surgical criteria but declines) [60][61]</li>
+<li><strong>Start age 40</strong> (or 5–10 y before youngest family cancer; minimum age 18) [61]</li>
+<li><strong>Explicit goal: detect &gt;pT1a disease — NOT to hunt ubiquitous pT1a foci</strong> [60]</li>
+</ul>
+</section>
+<section id="technique-each-element-matters" class="slide level2">
+<h2>Technique — each element matters</h2>
+<ol type="1">
+<li>≥<strong>30-min high-definition white-light</strong> inspection of the whole stomach [60][61]</li>
+<li><strong>Clear all mucus/debris</strong> (simethicone / N-acetylcysteine) [63]</li>
+<li><strong>Full insufflation</strong> + assess <strong>distensibility</strong> (detect linitis plastica) [60]</li>
+<li><strong>Narrow-band imaging</strong> across all regions [60][63]</li>
+<li><strong>Targeted</strong> biopsies of any <strong>pale area</strong>, erosion, ulcer, nodule, rigid fold — pale areas: NPV 0.975, PPV ~0.12 for SRCC [71]</li>
+<li><strong>24 random mapping biopsies</strong> (modified Cambridge distribution) [60]</li>
+</ol>
+</section>
+<section id="random-biopsy-map-24-biopsies" class="slide level2">
+<h2>Random-biopsy map (24 biopsies)</h2>
+<pre><code>                    ╔═══════════════╗
+                    ║   CARDIA  ×4  ║   ← proximal / GE junction
+                    ╠═══════════════╣
+             FUNDUS ×4               (proximal: high SRCC yield)
+                    ╠═══════════════╣
+                    ║ BODY/CORPUS×6 ║
+                    ╠═══════════════╣
+                    ║ TRANSITION ×4 ║   ← body–antrum transition
+                    ╠═══════════════╣
+                    ║   ANTRUM  ×4  ║
+                    ╠═══════════════╣
+                    ║ PREPYLORIC ×2 ║   → toward pylorus
+                    ╚═══════════════╝
+   Original Cambridge = 30 • IGCLC 2020 = 28–30 • Bethesda (research) = 88</code></pre>
+<p>Plus <strong>targeted</strong> biopsies of every visible abnormality [60].</p>
+</section>
+<section id="surveillance-limits-and-outcomes" class="slide level2">
+<h2>Surveillance — limits and outcomes</h2>
+<ul>
+<li><strong>False-negative rate ~80%</strong>: random biopsy detects occult SRCC in only ~15–63% vs.&nbsp;88–97% at gastrectomy [80][40][67]</li>
+<li>Research <strong>Bethesda 88-biopsy</strong> protocol raises per-exam detection to ~36% — <strong>not</strong> for routine care [67]</li>
+<li>EUS/autofluorescence/confocal add little; chromoendoscopy may help (OR ~20 vs.&nbsp;white light) [78][67][74]</li>
+<li>Across largest cohorts (NIH 270/5 y; Cambridge 145/16 y; French, MGH): <strong>no gastric-cancer deaths</strong>, progression beyond pT1a rare — <strong>but follow-up short, crossover to surgery common</strong> [49][89][91][92][40]</li>
+</ul>
+<aside class="notes">
+<p>Bottom line for residents: surveillance is a legitimate strategy but is not a guarantee — it misses ~80% of the foci found at surgery. Its value is catching advanced disease and supporting shared decision-making, not “clearing” the stomach.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section class="slide level2">
+
+</section>
+<section>
+<section id="part-5-prophylactic-total-gastrectomy" class="title-slide slide level1 center">
+<h1>Part 5 — Prophylactic Total Gastrectomy</h1>
+
+</section>
+<section id="indications-nccn-v1.2026-igclc-2020" class="slide level2">
+<h2>Indications (NCCN v1.2026 / IGCLC 2020)</h2>
+<p><strong>Recommended</strong> when any present [48]:</p>
+<ul>
+<li>Established <strong>≥pT1b</strong> SRCC</li>
+<li>Persistent unexplained symptoms of advanced disease (weight loss, early satiety, anemia, pain)</li>
+<li>Endoscopic signs of advanced disease — poor distensibility/linitis, ulceration, thickened rigid folds, disturbed vasculature</li>
+</ul>
+<p><strong>Without these features → shared decision-making between PTG and surveillance</strong> (a notable shift) [48]. Isolated <strong>pT1a SRCC is NOT by itself a formal indication</strong> (near-universal) but informs choice [60][91]. PTG uptake fell from <strong>83% (2001–2010) → ~68% (2021–2025)</strong> [50].</p>
+</section>
+<section id="timing" class="slide level2">
+<h2>Timing</h2>
+<ul>
+<li>Generally <strong>ages 20–30</strong>, individualized by personal/family history and preference; Markov modeling supports this window [48][144][148]</li>
+<li><strong>Not routine after ~70 y</strong> (rising perioperative risk, diminishing benefit) [144][146]</li>
+<li><strong>Not before physical maturity</strong> in adolescents — overtreatment is a real concern [146][147]</li>
+<li><strong>No emergency</strong> — a positive pT1a biopsy does not warrant a rushed operation [145]</li>
+</ul>
+</section>
+<section id="technique-the-surgical-imperatives" class="slide level2">
+<h2>Technique — the surgical imperatives</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource mermaid number-lines code-with-copy"><code class="sourceCode"><span id="cb3-1"><a aria-label="1"></a>flowchart LR</span>
+<span id="cb3-2"><a aria-label="2"></a>    A["Preop: baseline EGD to exclude advanced ca;&lt;br/&gt;nutrition + psychosocial assessment"] --&gt; B["TOTAL gastrectomy&lt;br/&gt;remove ALL gastric mucosa"]</span>
+<span id="cb3-3"><a aria-label="3"></a>    B --&gt; C["Intraoperative FROZEN SECTION&lt;br/&gt;proximal = esophageal squamous mucosa&lt;br/&gt;distal = duodenal mucosa"]</span>
+<span id="cb3-4"><a aria-label="4"></a>    C --&gt; D["D1 perigastric lymphadenectomy only"]</span>
+<span id="cb3-5"><a aria-label="5"></a>    D --&gt; E["Roux-en-Y esophagojejunostomy&lt;br/&gt;40–50 cm Roux limb"]</span>
+<span id="cb3-6"><a aria-label="6"></a>    E --&gt; F["Lifelong multidisciplinary follow-up"]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li><strong>Complete resection is cardinal</strong> — retained cardia/distal mucosa is a documented failure mode → <strong>mandatory frozen-section margins</strong> [30][144][150]</li>
+<li><strong>D1 nodes suffice</strong> — nodal mets essentially absent in T1a/in situ [144][151][152]</li>
+<li><strong>Center/surgeon experience &gt; laparoscopic vs.&nbsp;robotic approach</strong> [144][154]</li>
+</ul>
+</section>
+<section id="pathology-yield-outcomes" class="slide level2">
+<h2>Pathology yield &amp; outcomes</h2>
+<ul>
+<li>Occult <strong>pT1a SRCC in 88–97%</strong>; advanced (&gt;pT1a) in only <strong>~1–3%</strong> [152][156][40][50]</li>
+</ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Domain</th>
+<th>Typical result</th>
+<th>Ref</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Perioperative mortality</td>
+<td>&lt;1% at expert centers</td>
+<td>[144][157]</td>
+</tr>
+<tr class="even">
+<td>Major morbidity (CD ≥3)</td>
+<td>~6–19%; leak ~4–7%</td>
+<td>[81][156]</td>
+</tr>
+<tr class="odd">
+<td>Anastomotic stricture</td>
+<td>~5% ≤30 d; ~15% at 1–3 mo</td>
+<td>[144][168]</td>
+</tr>
+<tr class="even">
+<td>Weight loss</td>
+<td>peaks ~15–20% at 3–6 mo, then stabilizes</td>
+<td>[144][167][168]</td>
+</tr>
+<tr class="odd">
+<td>Chronic GI sequelae at 2 y</td>
+<td>~94% have ≥1 (dumping, bile reflux, diarrhea)</td>
+<td>[159]</td>
+</tr>
+<tr class="even">
+<td>Quality of life</td>
+<td>dips at 1 mo, ~baseline by 6–12 mo</td>
+<td>[159][177][179]</td>
+</tr>
+<tr class="odd">
+<td>Decisional regret</td>
+<td>usually low; up to ~43% if no SRCC found / complications</td>
+<td>[167][178][180]</td>
+</tr>
+<tr class="even">
+<td>Recurrence / gastric-ca death (early stage)</td>
+<td>none reported</td>
+<td>[155][156][157]</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lifelong-nutrition-surveillance-mandatory" class="slide level2">
+<h2>Lifelong nutrition surveillance (mandatory)</h2>
+<ul>
+<li><strong>Vitamin B12</strong> — loss of intrinsic factor → <strong>supplement universally</strong> [168][171]</li>
+<li><strong>Iron</strong>, <strong>calcium/vitamin D</strong> (bone-density testing ~3 y post-op) [171][173]</li>
+<li>Fat-soluble vitamins; <strong>zinc / copper / selenium</strong> [172]</li>
+<li>Use <strong>chewable/liquid drug formulations</strong>; <strong>non-oral contraception</strong> [173][172]</li>
+</ul>
+<blockquote>
+<p><strong>[INSERT PUBLISHED FIGURE]</strong> — Stillman et al.&nbsp;2022 (Figure 2): age vs.&nbsp;foci (no correlation), weight trajectory (~19% nadir at 3 mo), QoL recovery [166].</p>
+</blockquote>
+<aside class="notes">
+<p>This is the “100% lifelong physiologic cost” counterweight to the ~99% risk reduction. Residents must be able to counsel patients on it honestly.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section class="slide level2">
+
+</section></section>
+<section>
+<section id="part-6-who-should-have-surgery" class="title-slide slide level1 center">
+<h1>Part 6 — WHO Should Have Surgery?</h1>
+
+</section>
+<section id="the-core-teaching-point" class="slide level2">
+<h2>(the core teaching point)</h2>
+</section>
+<section id="the-trade-off" class="slide level2">
+<h2>The trade-off</h2>
+<ul>
+<li>Surgery removes <strong>~99% of gastric-cancer risk</strong> but imposes <strong>100% lifelong physiologic cost</strong> [40][81]</li>
+<li>Surveillance preserves the stomach but has an <strong>~80% per-exam false-negative rate</strong> [183][184]</li>
+<li>Decision integrates: <strong>variant class • family history • age/fitness • center expertise • patient values</strong></li>
+</ul>
+</section>
+<section id="risk-adapted-decision-algorithm" class="slide level2">
+<h2>Risk-adapted decision algorithm</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource mermaid number-lines code-with-copy"><code class="sourceCode"><span id="cb4-1"><a aria-label="1"></a>flowchart TD</span>
+<span id="cb4-2"><a aria-label="2"></a>    A["Confirmed CDH1 germline variant"] --&gt; B{"Variant class?"}</span>
+<span id="cb4-3"><a aria-label="3"></a>    B --&gt;|"VUS / benign"| S1["NOT a surgical candidate&lt;br/&gt;individualized surveillance"]</span>
+<span id="cb4-4"><a aria-label="4"></a>    B --&gt;|"Pathogenic / likely pathogenic&lt;br/&gt;(truncating)"| C{"Advanced-disease features?&lt;br/&gt;&gt;=pT1b, symptoms,&lt;br/&gt;endoscopic red flags"}</span>
+<span id="cb4-5"><a aria-label="5"></a>    C --&gt;|"Yes"| SURG["RECOMMEND total gastrectomy&lt;br/&gt;(oncologic intent)"]</span>
+<span id="cb4-6"><a aria-label="6"></a>    C --&gt;|"No"| D{"Risk-modifier profile"}</span>
+<span id="cb4-7"><a aria-label="7"></a>    D --&gt;|"Favor SURGERY:&lt;br/&gt;strong FHx DGC (&gt;=2-3 FDRs),&lt;br/&gt;age 20-40 &amp; fit, Maori,&lt;br/&gt;high-volume center,&lt;br/&gt;values max risk reduction"| SURG2["Offer prophylactic total gastrectomy"]</span>
+<span id="cb4-8"><a aria-label="8"></a>    D --&gt;|"Favor SURVEILLANCE:&lt;br/&gt;no/uncertain FHx,&lt;br/&gt;age &gt;70 or comorbidity,&lt;br/&gt;breast-predominant kindred,&lt;br/&gt;no expert center,&lt;br/&gt;values organ preservation"| SURV["Modified Cambridge EGD q6-12 mo"]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="selection-factors-side-by-side" class="slide level2">
+<h2>Selection factors side by side</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>Favors gastrectomy</th>
+<th>Favors surveillance</th>
+<th>Ref</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Variant</td>
+<td>Truncating P/LP</td>
+<td>VUS/missense w/o FHx (not surgical)</td>
+<td>[45][41][42]</td>
+</tr>
+<tr class="even">
+<td>Family history of DGC</td>
+<td>≥2–3 affected FDRs (risk ~38%)</td>
+<td>Absent/uncertain (~10%)</td>
+<td>[35][37][48]</td>
+</tr>
+<tr class="odd">
+<td>Age &amp; fitness</td>
+<td>~20–40 y, fit</td>
+<td>&gt;70 y or comorbid</td>
+<td>[144][146]</td>
+</tr>
+<tr class="even">
+<td>Endoscopy/clinical</td>
+<td>≥pT1b, symptoms, linitis/ulcer</td>
+<td>Normal, distensible</td>
+<td>[48][151]</td>
+</tr>
+<tr class="odd">
+<td>Center</td>
+<td>High-volume HDGC team</td>
+<td>No local expertise → refer</td>
+<td>[144][183]</td>
+</tr>
+<tr class="even">
+<td>Ethnicity</td>
+<td>Māori</td>
+<td>—</td>
+<td>[183][184]</td>
+</tr>
+<tr class="odd">
+<td>Phenotype</td>
+<td>Gastric-predominant kindred</td>
+<td>Breast-predominant</td>
+<td>[183][184]</td>
+</tr>
+<tr class="even">
+<td>Values</td>
+<td>Max cancer risk reduction</td>
+<td>Organ preservation / QoL</td>
+<td>[48]</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>[INSERT PUBLISHED FIGURES]</strong> — Corso et al.&nbsp;2024: indication/contraindication matrix (Figure 1) and decision flowchart (Figure 2) [183][184].</p>
+</blockquote>
+</section>
+<section id="bottom-line-for-selection" class="slide level2">
+<h2>Bottom line for selection</h2>
+<ul>
+<li><strong>Prototypical surgical candidate:</strong> young, fit carrier of a <strong>truncating</strong> variant from a <strong>DGC-dense family</strong>, at an <strong>expert center</strong> → <strong>PTG</strong> [48][183][184]</li>
+<li><strong>Reasonable for surveillance:</strong> older carrier, <strong>VUS</strong>, <strong>no gastric family history</strong>, or <strong>breast-predominant</strong> kindred → <strong>expert surveillance</strong>, surgery reserved for advanced-disease features [48][183][184]</li>
+</ul>
+</section>
+<section class="slide level2">
+
+</section></section>
+<section>
+<section id="part-7-dont-forget-the-breast" class="title-slide slide level1 center">
+<h1>Part 7 — Don’t Forget the Breast</h1>
+
+</section>
+<section id="female-carriers-need-a-parallel-breast-program" class="slide level2">
+<h2>Female carriers need a parallel breast program</h2>
+<p>ILC risk ~37–55%, presents young, poorly seen on mammography (sensitivity ~34%; MRI ~88%) [1][2][17][9].</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Element</th>
+<th>NCCN</th>
+<th>IGCLC 2020</th>
+<th>Ref</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Breast MRI (± contrast)</td>
+<td>Annual from <strong>age 30</strong></td>
+<td>Annual from <strong>age 30</strong></td>
+<td>[1][12]</td>
+</tr>
+<tr class="even">
+<td>Mammography</td>
+<td>Annual from 30 (with MRI)</td>
+<td>Supplemental ~35–40</td>
+<td>[1][12]</td>
+</tr>
+<tr class="odd">
+<td>Clinical breast exam</td>
+<td>Every 6–12 mo from 25</td>
+<td>Annual from 30</td>
+<td>[10][12]</td>
+</tr>
+<tr class="even">
+<td>Risk-reducing mastectomy</td>
+<td><strong>Discuss/offer</strong></td>
+<td>Consider bilateral RRM ± recon</td>
+<td>[1][10][12][13]</td>
+</tr>
+<tr class="odd">
+<td>Chemoprevention</td>
+<td>May consider (SERM/AI; ILC is ER+)</td>
+<td>May reduce risk ~50%</td>
+<td>[10][12]</td>
+</tr>
+<tr class="even">
+<td>If MRI unavailable</td>
+<td>CEM or MBI, then US</td>
+<td>US + annual mammography</td>
+<td>[11][12]</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>~⅓ of female carriers elect RRM; nipple-sparing considered safe; completeness drives risk reduction [24][25][23]</li>
+<li>Screening largely <strong>extrapolated from BRCA data</strong> — no RCT of MRI vs.&nbsp;RRM in <em>CDH1</em> [10][15]</li>
+</ul>
+<blockquote>
+<p><strong>[INSERT PUBLISHED FIGURE]</strong> — NCCN Breast/Ovarian/Pancreatic/Prostate guideline management page GENE-A-7 [1].</p>
+</blockquote>
+</section>
+<section class="slide level2">
+
+</section></section>
+<section>
+<section id="take-home-messages" class="title-slide slide level1 center">
+<h1>Take-Home Messages</h1>
+
+</section>
+<section id="summary-1-of-2" class="slide level2">
+<h2>Summary (1 of 2)</h2>
+<ol type="1">
+<li><em>CDH1</em> → E-cadherin; <strong>two-hit</strong> biallelic loss (germline + methylation/LOH) initiates DGC and ILC [2][117][119]</li>
+<li><strong>Nearly every carrier has occult pT1a signet-ring foci (88–97%) — most never progress</strong>; advanced cancer at PTG only 2–3% [40][160]</li>
+<li><strong>Contemporary advanced-cancer risk ~10% (M) / ~7% (F)</strong> to age 80 — far below historical figures — scaling with <strong>family history</strong> (up to ~38% with 3 FDRs) [4][35][37]</li>
+<li>Surveillance = <strong>modified Cambridge protocol</strong>; goal is to catch <strong>&gt;pT1a</strong> disease, not hunt pT1a foci [60]</li>
+</ol>
+</section>
+<section id="summary-2-of-2" class="slide level2">
+<h2>Summary (2 of 2)</h2>
+<ol start="5" type="1">
+<li>PTG imperatives: <strong>complete resection with frozen-section margins, D1 nodes only, Roux-en-Y 40–50 cm limb</strong>; &lt;1% mortality, 100% lifelong nutritional/GI cost [144][150][157]</li>
+<li><strong>Select by risk profile:</strong> truncating variant + strong DGC FHx + young/fit + expert center → <strong>PTG</strong>; VUS, no FHx, elderly/comorbid, or breast-predominant → <strong>surveillance</strong> [48][183][184]</li>
+<li><strong>Manage the breast in parallel</strong> — MRI from age 30, discuss risk-reducing mastectomy [1][12]</li>
+<li>Care belongs in a <strong>multidisciplinary, high-volume HDGC program</strong> [144][168]</li>
+</ol>
+</section>
+<section id="sources" class="slide level2">
+<h2>Sources</h2>
+<p>Prepared from <strong>NCCN v1.2026</strong> (Gastric and Breast high-risk assessment), <strong>IGCLC 2020</strong> consensus, and primary literature — including <strong>Ryan et al.&nbsp;(JAMA 2024)</strong> penetrance, <strong>Gamble et al.&nbsp;(JAMA Surg 2021)</strong> biology, <strong>Stillman et al.&nbsp;(2022)</strong> gastrectomy outcomes, and <strong>Corso et al.&nbsp;(2024)</strong> surgical selection. Bracketed numbers correspond to the reference list in the accompanying answer.</p>
+</section>
+<section id="references" class="slide level2">
+<h2>References</h2>
+<ol type="1">
+<li><p>CDH1 c.220C&gt;T. OncoKB. 2026. Memorial Sloan KetteringGenomics</p></li>
+<li><p>E‐Cadherin and Gastric Cancer: Cause, Consequence, and Applications. BioMed Research International. 2014. Liu X, Chu KM.Review</p></li>
+<li><p>Structure and Biochemistry of Cadherins and Catenins. Cold Spring Harbor Perspectives in Biology. 2009. Shapiro L, Weis WI.Review</p></li>
+<li><p>Current Advances in Understanding the Molecular Profile of Hereditary Diffuse Gastric Cancer and Its Clinical Implications. Journal of Experimental &amp; Clinical Cancer Research : CR. 2023. Lim HJ, Zhuang L, Fitzgerald RC.Review</p></li>
+<li><p>Familial Gastric Cancer: Genetic Susceptibility, Pathology, and Implications for Management. The Lancet. Oncology. 2015. Oliveira C, Pinheiro H, Figueiredo J, Seruca R, Carneiro F.Review</p></li>
+<li><p>Quantification of Epigenetic and Genetic 2nd Hits in CDH1 During Hereditary Diffuse Gastric Cancer Syndrome Progression. Gastroenterology. 2009. Oliveira C, Sousa S, Pinheiro H, et al.</p></li>
+<li><p>Cell Division-Dependent Dissemination Following E-Cadherin Loss Underlies Initiation of Diffuse-Type Gastric Cancer. The Journal of Pathology. 2024. Monster JL, Kemp LJ, Busslinger GA, et al.</p></li>
+<li><p>Hereditary Diffuse Gastric Cancer. Gastroenterology. 2023. Decourtye-Espiard L, Guilford P.Review</p></li>
+<li><p>Hereditary Diffuse Gastric Cancer Syndrome and the Role of CDH1: A Review. JAMA Surgery. 2021. Gamble LA, Heller T, Davis JL.Review</p></li>
+<li><p>Cytosolic P120-Catenin Regulates Growth of Metastatic Lobular Carcinoma Through Rock1-Mediated Anoikis Resistance. The Journal of Clinical Investigation. 2011. Schackmann RC, van Amersfoort M, Haarhuis JH, et al.</p></li>
+<li><p>E-Cadherin-Mediated Cell-Cell Adhesion and Invasive Lobular Breast Cancer. Advances in Experimental Medicine and Biology. 2025. Bullock E, Brunton VG.Review</p></li>
+<li><p>Genetic/Familial High-Risk Assessment: Colorectal, Endometrial, Esophageal, and Gastric. National Comprehensive Cancer Network. Updated 2026-06-16.Guideline</p></li>
+<li><p>Germline CDH1 Variants and Lifetime Cancer Risk. The Journal of the American Medical Association. 2024. Ryan CE, Fasaye GA, Gallanis AF, et al.Observational</p></li>
+<li><p>Bilateral Prophylactic and Contralateral Risk‐Reducing Mastectomy in Women With Germline CDH1 Pathogenic or Likely‐Pathogenic Variants. Journal of Surgical Oncology. 2026. Corso G, Vecchia C, Magnoni F, et al.Review</p></li>
+<li><p>Enhanced Endoscopic Detection of Occult Gastric Cancer in Carriers of Pathogenic CDH1 Variants. Journal of Gastroenterology. 2021. Curtin BF, Gamble LA, Schueler SA, et al.</p></li>
+<li><p>Outcomes After Prophylactic Gastrectomy for Hereditary Diffuse Gastric Cancer. The British Journal of Surgery. 2018. van der Kaaij RT, van Kessel JP, van Dieren JM, et al.</p></li>
+<li><p>Total Gastrectomy for Hereditary Diffuse Gastric Cancer at a Single Center: Postsurgical Outcomes in 41 Patients. Annals of Surgery. 2017. Strong VE, Gholami S, Shah MA, et al.</p></li>
+<li><p>Costs of Cancer Prevention: Physical and Psychosocial Sequelae of Risk-Reducing Total Gastrectomy. Journal of Clinical Oncology : Official Journal of the American Society of Clinical Oncology. 2024. Gallanis AF, Gamble LA, Samaranayake SG, et al.</p></li>
+<li><p>Short and long‐term outcomes of prophylactic total gastrectomy in 54 consecutive individuals with germline pathogenic mutations in the CDH1 gene. Journal of Surgical Oncology. 2022. Stillman MD, Kusche N, Toledano S, et al.</p></li>
+<li><p>Pleiotropic cancer manifestations of germline CDH1 mutations: Risks and management. Journal of Surgical Oncology. 2022. Corso G.Review</p></li>
+<li><p>Points to consider regarding prophylactic total gastrectomy in germline CDH1 variant carriers. Journal of Surgical Oncology. 2024. Corso G, Davis JL, Strong VE.Review</p></li>
+<li><p>Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate. National Comprehensive Cancer Network. Updated 2026-08-31.Guideline</p></li>
+</ol>
 </section>
 <section id="endoscopic-screening---cambridge" class="slide level2">
 <h2>Endoscopic Screening - Cambridge</h2>
@@ -260,7 +853,7 @@ Asif, Bilal, Amber Leila Sarvestani, Lauren A Gamble, et al. 2023. <span>“Canc
 Lee, Colin Y. C., Adriaan Olivier, Judith Honing, et al. 2023. <span>“Endoscopic Surveillance with Systematic Random Biopsy for the Early Diagnosis of Hereditary Diffuse Gastric Cancer: A Prospective 16-Year Longitudinal Cohort Study.”</span> <em>The Lancet. Oncology</em> 24 (1): 107–16. <a href="https://doi.org/10.1016/S1470-2045(22)00700-8">https://doi.org/10.1016/S1470-2045(22)00700-8</a>.
 </div>
 </div>
-</section>
+</section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <p><img src="atriumlogo.jpg" class="slide-logo"></p>

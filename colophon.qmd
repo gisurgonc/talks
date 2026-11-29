@@ -20,10 +20,25 @@ editor: visual
 bibliography: zotero.bib
 ---
 
-
 ## Slides
 
 Optimal dimensions of graphics: 1920 x 925 (better than 950 or 975 or 1080)
+
+OpenEvidence
+
+Prompt:
+
+Slidedown on — topic. Prepare document in Quarto format. Include all references
+
+Search for "googleapi" in
+
+To Convert MS Word document to Markdown:
+
+<https://word2md.com/>
+
+CoPilot: Try feeding bibliography into CoPilot and see if it will generate a list of PubMed IDs (PMID) that can be used for bulk Zotero search
+
+Also search on "bulk Zotero download references"
 
 ## Layout
 
@@ -33,8 +48,6 @@ Optimal dimensions of graphics: 1920 x 925 (better than 950 or 975 or 1080)
 ![Surus](images/janus_trial.png)
 
 ![Surus](images/janus_trial.png)
-
-
 
 ![Surus](images/janus_trial.png)
 

@@ -1,0 +1,572 @@
+---
+title: "Germline CDH1 Variants"
+format: 
+  revealjs:
+    slide-number: c/t
+    width: 1600
+    height: 900
+    logo: "atriumlogo.jpg"
+    footer: "[GI Surgical Oncology Talks](https://gisurgonc.github.io/talks/)"
+    css: "lci_styles.css"
+    theme: [simple, lci.scss]
+    echo: false
+  #nanotes_pdf: default
+  pdf:
+    includes:
+      in-header: "preamble.tex"
+  #pptx: 
+    #reference-doc: talks.pptx
+editor: visual
+bibliography: zotero.bib
+---
+
+## Learning objectives
+
+By the end of this session, the audience should be able to:
+
+1.  Describe the genetics of *CDH1*-associated hereditary diffuse gastric cancer (HDGC) and who should be tested.
+2.  Explain why early studies reported 56–83% lifetime gastric cancer risk and newer studies report far lower figures.
+3.  Describe how endoscopic surveillance is performed, what it can and cannot detect, and when it should be abandoned for surgery.
+4.  Describe the technical requirements, pathology, morbidity, and long-term sequelae of prophylactic total gastrectomy (PTG).
+5.  Stratify carriers by risk profile and match them to PTG or surveillance.
+
+## Three carriers, three different conversations
+
+- **Case A:** 28-year-old woman, pathogenic *CDH1* variant. Mother and maternal aunt died of diffuse gastric cancer in their 40s; a sibling was diagnosed at 35.
+- **Case B:** 52-year-old woman with lobular breast cancer. Panel testing shows a pathogenic *CDH1* variant. No gastric cancer in three generations.
+- **Case C:** 45-year-old man. Pathogenic *CDH1* variant found on a multigene panel sent for an unrelated indication. No family history of gastric or breast cancer.
+
+::: notes
+These are teaching vignettes. Fifteen years ago all three would have been advised to have a total gastrectomy. Hold the cases in mind; we return to them at the end.
+:::
+
+# Genetics
+
+## *CDH1* and E-cadherin
+
+- *CDH1* (16q22.1, 16 exons) encodes E-cadherin, a calcium-dependent transmembrane adhesion protein at epithelial adherens junctions.
+- Extracellular cadherin repeats bind neighboring cells; the cytoplasmic tail links to actin through the catenins.
+- Functions: cell–cell adhesion, polarity, tissue architecture, mitotic spindle orientation.
+- Loss of E-cadherin lets cells escape the epithelial plane into the lamina propria as poorly cohesive signet ring cells.
+
+::: notes
+Sources: Decourtye-Espiard and Guilford, Gastroenterology 2023; Gamble, Heller, and Davis, JAMA Surgery 2021. The gene was identified in 1998 in Māori kindreds with multigenerational diffuse gastric cancer (Guilford et al., Nature 1998).
+:::
+
+## Inheritance and the second hit
+
+- Autosomal dominant, incomplete penetrance. Carrier prevalence about 1 in 5,000 to 1 in 8,000 in unselected populations (NCCN v1.2026).
+- Classic tumor suppressor: the wild-type allele must be inactivated somatically.
+- Promoter hypermethylation is the most common second hit in primary lesions (Grady et al. 2000).
+- Loss of heterozygosity predominates in metastases (Oliveira et al. 2009).
+- Early intramucosal foci are genetically quiet; progression beyond pT1a needs additional somatic events.
+
+## E-cadherin variants and Carcinogenesis
+
+![](images/cdh1/srv200011f1.jpg)
+
+::: aside
+Gamble *JAMA Surg* 2021
+:::
+
+## Variant spectrum and classification
+
++-------------------------------------------+------------------------+
+| **Variant type (103 unique variants)**    | **Share**              |
++===========================================+========================+
+| Frameshift                                | 36.9%                  |
++-------------------------------------------+------------------------+
+| Splice site                               | 23.3%                  |
++-------------------------------------------+------------------------+
+| Nonsense                                  | 22.3%                  |
++-------------------------------------------+------------------------+
+| Deletion of one or more exons             | 9.7%                   |
++-------------------------------------------+------------------------+
+| Missense affecting splicing               | 5.8%                   |
++-------------------------------------------+------------------------+
+
+- Pathogenic/likely pathogenic (P/LP) variants are truncating; a missense variant is P/LP only when it is shown to disrupt splicing (ClinGen *CDH1* expert panel; Luo et al. 2023).
+- Testing must include deletion/duplication analysis.
+- No genotype has been reliably linked to higher or lower gastric cancer risk (NCCN v1.2026).
+
+::: aside
+Ryan et al *JAMA* 2024
+:::
+
+::: callout-important
+A variant of uncertain significance is **not** an indication for PTG (IGCLC 2020). Read the report before you book the operating room.
+:::
+
+## Family history is the strongest modifier of gastric risk
+
++------------------------------------------+-------------------------------+----------------------+
+| Affected first-degree relatives with DGC | Gastric-cancer risk to age 80 | Ref                  |
++==========================================+===============================+======================+
+| Irrespective of FHx                      | \~7–10%                       | \[4\]\[35\]          |
++------------------------------------------+-------------------------------+----------------------+
+| None                                     | \~10%                         | \[35\]               |
++------------------------------------------+-------------------------------+----------------------+
+| 1                                        | \~18%                         | \[35\]               |
++------------------------------------------+-------------------------------+----------------------+
+| 2                                        | \~28%                         | \[35\]               |
++------------------------------------------+-------------------------------+----------------------+
+| 3                                        | \~38% (95% CI 25–64%)         | \[35\]\[37\]         |
++------------------------------------------+-------------------------------+----------------------+
+
+```         
+   3 FDRs │██████████████████████████████████████  ~38%
+   2 FDRs │████████████████████████████            ~28%
+   1 FDR  │██████████████████                      ~18%
+   0 FDR  │██████████                              ~10%
+          └────────┴────────┴────────┴────────┴────────
+          0%      10%      20%      30%      40%
+```
+
+::: aside
+[@ryan722]
+:::
+
+## Phenotype
+
++------------------------+------------------------------------------------------------------------------------------------------------------------------+
+| **Feature**            | **Key facts**                                                                                                                |
++========================+==============================================================================================================================+
+| Diffuse gastric cancer | Average age at presentation 47–49 years (NCCN v1.2026); deaths reported in the teens                                         |
++------------------------+------------------------------------------------------------------------------------------------------------------------------+
+| Lobular breast cancer  | Lifetime risk 37–55%; average age 51–54 years (NCCN)                                                                         |
++------------------------+------------------------------------------------------------------------------------------------------------------------------+
+| *CTNNA1*               | Second HDGC gene, about 2% of cases; only truncating variants confer risk; gastric risk lower than *CDH1* (Lobo et al. 2026) |
++------------------------+------------------------------------------------------------------------------------------------------------------------------+
+
+::: notes
+Terminology: HDGC = P/LP variant plus diffuse gastric cancer in the individual or family; hereditary lobular breast cancer (HLBC) = variant with lobular breast cancer only; HDGC-like = clinical criteria met, no variant found.
+:::
+
+## Pathology: the central paradox
+
+- Carriers have pT1a multifocal intramucosal signet ring cell carcinoma from a young age.
+- Signet ring cell carcinoma in 88–97% of risk-reducing gastrectomy specimens.
+- Foci measure 0.1–10 mm; one to several hundred per stomach.
+- Disease at or beyond pT1b is found in only 2–3%.
+- Number of foci does not correlate with age
+- Most pT1a foci likely never progress; natural history is poorly defined
+
+::: callout-note
+"Cancer" in a *CDH1* carrier can mean 1) Indolent pT1a focus (near-universal) or 2) Lethal diffuse cancer (uncommon)
+:::
+
+## Number of Foci of Signet Ring Cell CA Does Not Increase with Age
+
+![](images/cdh1/jso27084-fig-0002.jpg)
+
+::: aside
+[@stillman1413]
+:::
+
+## Who should be tested?
+
+**IGCLC 2020 (Blair et al.)**: *CDH1* and *CTNNA1* testing when:
+
+- Family: two or more gastric cancers with at least one confirmed diffuse; or diffuse gastric cancer plus lobular breast cancer before 70 in different relatives; or two or more lobular breast cancers before 50.
+- Individual: diffuse gastric cancer before 50; diffuse gastric cancer at any age with Māori ethnicity or with personal/first-degree history of cleft lip/palate; diffuse gastric and lobular breast cancer both before 70; bilateral lobular breast cancer before 70; gastric in situ signet ring cells or pagetoid spread before 50.
+
+**NCCN v1.2026** is broader: diffuse gastric cancer or pT1a SRCC at any age; gastric adenocarcinoma before 50; lobular breast cancer with personal or family history of diffuse gastric cancer; two or more first/second-degree relatives with gastric cancer (one at 50 or younger, or one confirmed diffuse); three or more relatives with gastric cancer at any age.
+
+::: notes
+In 708 probands from commercial laboratories, IGCLC criteria identified 23.6% of carriers versus 82.2% for NCCN/Yale criteria (Lerner et al. 2025). This matters for the next section: most carriers found today do not come from classic HDGC families. IGCLC offers predictive testing of relatives from the age of consent (16–18 years).
+:::
+
+# Penetrance: why the numbers fell
+
+## Estimates over time
+
++---------------+-------------------------------------------------------------------------------------+---------------+-----------+
+| **Study**     | **Who was studied**                                                                 | **Gastric CA\ | **Breast\ |
+|               |                                                                                     | by age 80\    | cancer,\  |
+|               |                                                                                     | M / F**       | women**   |
++===============+=====================================================================================+===============+===========+
+| Pharoah 2001  | 11 families with 3^+^ diffuse gastric cancers                                       | 67% / 83%     | 39%       |
++---------------+-------------------------------------------------------------------------------------+---------------+-----------+
+| Kaurah 2007   | 4 Newfoundland founder-mutation families                                            | 40% / 63%     | 52%       |
++---------------+-------------------------------------------------------------------------------------+---------------+-----------+
+| Hansford 2015 | Families meeting IGCLC 2010 criteria                                                | 70% / 56%     | 42%       |
++---------------+-------------------------------------------------------------------------------------+---------------+-----------+
+| Roberts 2019  | Commercial laboratory: 41 families                                                  | 42% / 33%     | 55%       |
++---------------+-------------------------------------------------------------------------------------+---------------+-----------+
+| Xicola 2019   | Carriers irrespective of clinical criteria                                          | 37% / 25%     | 43%       |
++---------------+-------------------------------------------------------------------------------------+---------------+-----------+
+| Ryan 2024     | 213 North American families, 883 carriers; **advanced** (stage II or higher) cancer | 10.3% / 6.5%  | 36.8%     |
++---------------+-------------------------------------------------------------------------------------+---------------+-----------+
+
+::: notes
+Current NCCN summary: 37–42% men and 25–33% women for any gastric cancer; about 10% men and 7% women for advanced cancer.
+:::
+
+## Why the early estimates were high
+
+1.  **Ascertainment.** Families could only enter the early studies by having multiple diffuse gastric cancers, often three or more. The sample was the extreme tail of the risk distribution.
+2.  **Few kindreds.** The original estimate rests on 11 families; founder populations (Māori, Newfoundland) were over-represented.
+3.  **Incomplete statistical correction.** Conditioning on the index case does not remove the bias when families are selected for many affected members. Whatever else clusters in those families (polygenic background, shared environment) is attributed to *CDH1*.
+
+## Why the newer estimates are lower
+
+1.  **Multigene panel testing** finds carriers who would never have met HDGC criteria: lobular-breast-cancer-only families and incidental carriers.
+2.  **Direct demonstration of the bias** (Roberts 2019), same cohort stratified by family burden:
+
+- Three or more gastric cancers in the family: 64% men / 47% women.
+- Two or fewer: 27% men / 24% women.
+
+1.  **Better modeling** (Ryan 2024): retrospective likelihood conditioned on family phenotype, plus a polygenic term that absorbs non-*CDH1* familial clustering.
+2.  **A different endpoint.** Ryan counted only clinically meaningful cancer (stage II or higher). Adding occult pT1a cancers found at PTG roughly doubles the estimate (19.1% men / 12.6% women).
+3.  **Laboratory-based studies lack histology and stage**, so they sit between the two extremes.
+
+::: notes
+Suggested figure: Roberts et al., JAMA Oncology 2019, Figure 2 (cumulative incidence by family gastric cancer burden). It is the clearest single picture of ascertainment bias. A role for falling Helicobacter pylori prevalence or birth-cohort effects is plausible but not directly demonstrated in CDH1 carriers.
+:::
+
+## Breast risk is independent; no genotype–phenotype rule
+
+- **Lobular breast cancer risk (\~37%) is stable regardless of gastric family history** \[3\]\[5\]\[6\]
+- Between ages **40–69**, a woman's decade-specific breast risk **exceeds** her gastric risk \[3\]\[5\]\[6\]
+- **No reliable genotype–phenotype correlation**; all confirmed P/LP variants are truncating \[41\]\[42\]\[39\]
+- **Missense = generally VUS → NOT an indication for surgery** \[41\]\[42\]\[39\]
+
+> **\[INSERT PUBLISHED FIGURE\]** — *"Age-Specific Cumulative Risks and 10-Year Risks of Cancer"*, Ryan et al., **JAMA 2024** (Figure 2) \[29\].
+
+![](images/cdh1/joi240077f2.jpg)
+
+::: {aside}
+Ryan *JAMA* 2024
+:::
+
+## Breast cancer as the internal control
+
+- Breast cancer risk has stayed at 37–55% across every study, old and new.
+- Early families were selected for gastric cancer, not breast cancer, so breast estimates were never inflated.
+- Between ages 40 and 69, a female carrier is more likely to develop breast cancer than gastric cancer (Ryan 2024).
+
+## Family history is the risk modifier
+
+Advanced gastric cancer risk to age 80 (Ryan 2024):
+
+| **Affected first-degree relatives** | **Approximate risk** |
+|-------------------------------------|----------------------|
+| None                                | about 10%            |
+| One                                 | about 18%            |
+| Two                                 | about 28%            |
+| Three                               | 38% (95% CI 25–64%)  |
+
+::: callout-warning
+Caveats: the intermediate values are read from the published figure; confidence intervals are wide; data were largely self-reported; the authors call for independent validation. Low risk is not no risk: at Memorial Sloan Kettering, 3 of 16 carriers presenting with advanced gastric cancer had no family history of gastric or lobular breast cancer (Vos et al. 2020).
+:::
+
+# Endoscopic surveillance
+
+## What surveillance is for
+
+- **Old goal:** find signet ring cells, then operate.
+- **Current goal (NCCN v1.2026):** surveillance is *not* intended to find pT1a lesions, which nearly all carriers have. It is intended to identify the carrier who may harbor disease beyond pT1a.
+- Random biopsies of normal mucosa are optional under NCCN, used when confirming pT1a SRCC would change the patient's decision.
+- Surveillance belongs in centers with *CDH1* expertise, with expert pathology review.
+
+## How it is done
+
++------------------------+------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+| **Protocol**           | **Random biopsies**                                                          | **Notes**                                                                 |
++========================+==============================================================================+===========================================================================+
+| Cambridge (IGCLC 2020) | 28–30 across cardia, fundus, body, transitional zone, antrum, prepylorus     | At least 30 minutes, high-definition white light; targeted biopsies first |
++------------------------+------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+| Modified Cambridge     | 24 (prepylorus 2, antrum 4, transitional zone 4, body 6, fundus 4, cardia 4) | Protocol referenced by NCCN                                               |
++------------------------+------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+| Bethesda (NIH)         | 88 (4 from each of 22 stations)                                              | Higher yield; NCCN restricts to research settings                         |
++------------------------+------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+
+Elements of a high-quality examination (NCCN): high-definition white light inspection of the entire stomach, clearance of all mucus and debris, assessment of distensibility, targeted cold-forceps biopsy of any abnormality.
+
+::: notes
+Per endoscopy, the Bethesda protocol detected SRCC in 36% versus 15% with Cambridge, and the false-negative rate against gastrectomy pathology was 38% versus 80% (Curtin et al. 2021). Test for Helicobacter pylori at baseline and eradicate if present.
+:::
+
+## What endoscopy misses
+
++--------------------------------------------+-----------------------------+--------------------------------------------+
+| **Cohort**                                 | **SRCC found at endoscopy** | **SRCC in gastrectomy specimen**           |
++============================================+=============================+============================================+
+| Cambridge (Lee 2023; 92 carriers)          | 53%                         | 26 of 28 (93%)                             |
++--------------------------------------------+-----------------------------+--------------------------------------------+
+| NIH (Asif 2023; 270 patients)              | 37% at first endoscopy      | 39 of 42 endoscopy-negative patients (93%) |
++--------------------------------------------+-----------------------------+--------------------------------------------+
+| Memorial Sloan Kettering (Laszkowska 2023) | 20%                         | 50 of 58 (86%)                             |
++--------------------------------------------+-----------------------------+--------------------------------------------+
+| Netherlands (van Dieren 2020)              | 50%                         | 26 of 30                                   |
++--------------------------------------------+-----------------------------+--------------------------------------------+
+| Systematic review (Khiabany 2024)          | 32%                         | 81% of endoscopy-negative patients         |
++--------------------------------------------+-----------------------------+--------------------------------------------+
+
+- Per-biopsy yield in Cambridge: targeted 8.7%, random 0.7%. Omitting random biopsies would have missed 42% of diagnoses.
+- Superficial biopsies cannot distinguish pT1a from pT1b.
+
+## What to look for
+
+- **Pale areas** are the lesion most associated with early SRCC. Suspicious features (Cambridge criteria): round, well demarcated, visible from different angles, irregular microvascular or microsurface pattern. Sensitivity 67%, specificity 90%.
+- Most biopsied pale areas are benign; prior biopsy scars mimic them.
+- **Alarm features of deeper disease:** ulceration, thickened or rigid folds, nodularity or mass, poor distensibility, disturbed vascular or coarse pit pattern.
+- In a 12-center consortium (Gilad et al. 2026), 11 of 196 gastrectomies showed advanced cancer and 10 of those 11 had endoscopic abnormalities; a normal examination had a negative predictive value of 0.94–1.0.
+
+## Outcomes under surveillance
+
++----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
+| **Cohort**                                               | **Follow-up**          | **Cancers beyond pT1a**                                                                            |
++==========================================================+========================+====================================================================================================+
+| NIH (Asif 2023): 120 on surveillance                     | Median 31 months       | 2 (both pT3N0, both heralded by a new ulcer); no stage III/IV, no deaths                           |
++----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
+| Cambridge (Lee 2023): 36 continuing after SRCC diagnosis | Median 22 months       | 61% without progression; 1 advanced cancer in a patient who had declined surgery 3.5 years earlier |
++----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
+| Massachusetts General (Li 2026): 40 on surveillance      | Up to median 5.1 years | 2, both resected; no deaths                                                                        |
++----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
+| France (Benusiglio 2025): 20 carriers                    | Mean 62 months         | None, including 6 with known pT1a foci                                                             |
++----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
+
+::: callout-warning
+Follow-up is short, cohorts are selected, and crossover to surgery is frequent. The Cambridge group reported a pT4aN1 cancer with minimal mucosal involvement in a patient who had declined gastrectomy (Wu et al. 2026). Surveillance trades surgical morbidity for a small, incompletely quantified risk of a missed advanced cancer.
+:::
+
+## When surveillance ends
+
+**Gastrectomy is recommended (NCCN v1.2026) for any of:**
+
+- Established pT1b or deeper SRCC.
+- Persistent, otherwise unexplained weight loss, early satiety, anemia, or abdominal pain (expert opinion).
+- Endoscopic findings suggesting deeper disease (poor distensibility, ulceration, thickened rigid folds, disturbed vascular and coarse pit pattern, mucosal irregularity), **even if biopsies show only pT1a SRCC or no SRCC**.
+
+**Intervals**
+
+- NCCN: repeat in 6–12 months; in 6 months if criteria for gastrectomy are met but the patient declines.
+- IGCLC 2020: annual; every 6 months once SRCC is found and surgery is deferred.
+- Revisit the surgery-versus-surveillance decision after every examination.
+
+# Prophylactic total gastrectomy
+
+## Guideline positions
+
++-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
+|                                               | **IGCLC 2020**                                                                                                           | **NCCN v1.2026**                                                                                                  |
++===============================================+==========================================================================================================================+===================================================================================================================+
+| Default                                       | PTG recommended for P/LP carriers from families with confirmed diffuse gastric cancer, regardless of endoscopic findings | Shared decision-making between gastrectomy and surveillance unless a recommended-gastrectomy criterion is present |
++-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
+| Timing                                        | Generally age 20–30; not advised over 70                                                                                 | Individualized by a multidisciplinary team, including for patients under 18                                       |
++-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
+| Lobular-breast-only families                  | Surveillance; PTG considered                                                                                             | Not stratified separately                                                                                         |
++-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
+| Variant of uncertain significance / HDGC-like | Surveillance; PTG not advised                                                                                            | Tailored surveillance                                                                                             |
++-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
+
+::: notes
+An IGCLC consensus meeting was held in 2024 and an updated guideline is anticipated; no published update was identified when this lecture was prepared. Check before presenting.
+:::
+
+## Operative principles
+
+1.  **Remove all gastric mucosa.** Proximal transection through esophagus, distal through duodenum.
+2.  **Intraoperative frozen section of both margins**: squamous mucosa proximally, duodenal mucosa distally.
+
+- Memorial Sloan Kettering: all 57 patients with proximal frozen section had squamous mucosa; of 44 with gross inspection only, 3 (6.8%) had gastric mucosa or SRCC at the final margin (Vos 2020).
+- Netherlands: proximal re-resection was needed in 9 of 26 patients (van der Kaaij 2018).
+
+3.  **Lymphadenectomy:** D1 (perigastric) is sufficient for a truly prophylactic operation; nodal metastasis has not been reported in asymptomatic carriers. Some centers perform D2 when preoperative biopsies show SRCC.
+4.  **Reconstruction:** Roux-en-Y esophagojejunostomy with a Roux limb of at least 40–50 cm to prevent bile reflux.
+5.  **Approach:** open, laparoscopic, or robotic. Team experience matters more than approach.
+6.  **Pathology:** request a total-embedding protocol and flag *CDH1* status on the requisition.
+
+::: notes
+Minimally invasive cases at Memorial Sloan Kettering retrieved more nodes (median 28 versus 15) with a one-day shorter stay. Routine feeding jejunostomy is not supported: in one laparoscopic series it was associated with more complications and no difference in weight loss (Bryant et al. 2023), and in a 54-patient series none was placed and one patient later needed one (Stillman et al. 2022). There are no comparative data for jejunal pouch reconstruction in CDH1 carriers. Remnant gastric mucosa is a real failure mode: NCCN cites five patients in a systematic review who needed reoperation for incomplete removal of gastric tissue.
+:::
+
+## Perioperative outcomes
+
++------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
+| **Series**                                     | **n**    | **Major morbidity**      | **Leak**           | **Mortality**    | **SRCC in specimen**                    |
++================================================+==========+==========================+====================+==================+=========================================+
+| Strong 2017 (Memorial Sloan Kettering)         | 41       | 27% needing intervention | —                  | 1 patient (2.5%) | 85%                                     |
++------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
+| Vos 2020 (Memorial Sloan Kettering)            | 101      | 16% at 30 days           | 3 needing drainage | 1 patient        | 89% with family history; 4 of 6 without |
++------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
+| Bres 2022 (French network)                     | 77       | 20.8% severe             | —                  | —                | 54.5%                                   |
++------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
+| Gallanis 2025 (NIH, enhanced recovery pathway) | 150      | 11.3%                    | 7.3%               | 0                | 88%                                     |
++------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
+| Lim 2024 (systematic review)                   | 353      | 19.2%                    | 4.5%               | 0.3%             | 88.6%                                   |
++------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
+
+- In the French network, age 40 or older and low-volume centers predicted severe morbidity.
+- A second systematic review (Khiabany 2024; 430 patients) found anastomotic stricture and leak to be the most frequently reported complications.
+
+## Life without a stomach
+
+- **Weight:** nadir at about 6 months; roughly 20% loss at one year.
+- **Chronic symptoms:** at 2 years, 94% of NIH patients had at least one chronic complication (bile reflux, dysphagia, micronutrient deficiency). Dumping, diarrhea, discomfort with eating, and fatigue are common.
+- **Nutrition and bone:** lifelong vitamin B12; monitor iron, calcium, vitamin D; bone density falls in the first year, more so without calcium supplementation (Gamble et al. 2023).
+- **Other:** anastomotic stricture, internal hernia, altered absorption of oral medications, nephrolithiasis, cholelithiasis.
+- **Psychosocial:** occupation change in 23.5%; divorce and alcohol dependence reported (Gallanis et al. 2024).
+- **Quality of life:** global scores fall at one month and return to baseline by 6–12 months, yet symptoms persist.
+- **Regret:** some degree of regret in 43% in one NIH study, associated with complications and with no carcinoma on final pathology (Gamble et al. 2023).
+
+::: notes
+Mortality after PTG is 1% or less, and gastric cancer risk after a complete gastrectomy with no more than limited-stage SRCC is essentially eliminated. The cost is paid in chronic morbidity rather than operative deaths. Women planning pregnancy are generally advised to wait 6–12 months after gastrectomy (GeneReviews 2024). Suggested video for technique: Fong and Mullen, Prophylactic Total Gastrectomy for CDH1 Gene Mutation, Journal of Medical Insight 2022.
+:::
+
+# Selecting patients by risk profile
+
+## A working framework
+
++------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
+| **Risk profile**                                                                               | **Estimated advanced gastric cancer risk** | **Approach**                                                            |
++================================================================================================+============================================+=========================================================================+
+| pT1b or deeper, alarm symptoms, or worrisome endoscopic findings                               | Presumed established cancer                | **Gastrectomy recommended** regardless of family history (NCCN)         |
++------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
+| P/LP variant, two or more affected first-degree relatives, or early-onset deaths in the family | About 28–38% or higher                     | **PTG favored** ; IGCLC recommends, typically age 20–30                 |
++------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
+| P/LP variant, one affected first- or second-degree relative                                    | About 18%                                  | Equipoise; either strategy after structured shared decision-making      |
++------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
+| P/LP variant, no gastric cancer in family (lobular-breast-only or incidental)                  | About 7–10%                                | **Surveillance reasonable as initial strategy** ; PTG remains an option |
++------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
+| Variant of uncertain significance; HDGC-like family                                            | Undefined                                  | Surveillance; **PTG not advised**                                       |
++------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
+| Age over 70 or major comorbidity                                                               | Competing risks dominate                   | Surveillance; PTG generally not advised                                 |
++------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
+
+::: callout-note
+This table is a teaching synthesis of IGCLC 2020, NCCN v1.2026, Ryan et al. 2024, and Corso, Davis, and Strong 2024. It is not a validated algorithm. NCCN itself does not stratify by family history; it defines when gastrectomy is recommended and leaves the remainder to shared decision-making.
+:::
+
+## Other factors that shift the balance
+
+**Toward gastrectomy**
+
+- Strong family history, especially young deaths
+- Young, fit patient
+- Māori ancestry
+- Access to a high-volume center
+- Patient places highest value on eliminating cancer risk; lived family experience of gastric cancer
+- Unable or unwilling to adhere to at least annual expert endoscopy
+
+**Toward surveillance**
+
+- No or uncertain family history
+- Lobular-breast-cancer-only presentation
+- Age over 70, comorbidity
+- Only low-volume surgical care available
+- Patient places highest value on avoiding surgical morbidity and lifestyle change
+- Pending life events (pregnancy, education, career)
+
+## Timing in the lower-risk carrier
+
+Decade-specific risk of advanced gastric cancer for an unaffected carrier (Ryan 2024):
+
+| **Age** | **Men** | **Women** |
+|---------|---------|-----------|
+| 30–39   | 0.6%    | 0.6%      |
+| 40–49   | 0.8%    | 0.7%      |
+| 50–59   | 3.1%    | 1.9%      |
+| 60–69   | 4.4%    | 2.4%      |
+
+- On average, absolute risk in the 20s and 30s is low, which supports deferral with surveillance in carriers without a family history.
+- This average does not apply to families with early-onset disease, where IGCLC's 20–30 window remains appropriate.
+- Operating later is not free: age 40 or older predicted severe morbidity in the French network.
+
+## Counseling essentials
+
+- Multidisciplinary: genetics, expert endoscopist, surgeon, dietitian, psychology.
+- State plainly:
+- Almost all carriers already have pT1a foci; a positive biopsy is expected and does not by itself mandate surgery.
+- A negative endoscopy does not mean a cancer-free stomach.
+- Surveillance requires at least annual endoscopy indefinitely.
+- PTG reduces the risk of advanced gastric cancer and gastric cancer death to under 1%, with about 19% major complications, under 1% mortality, and lasting gastrointestinal effects.
+- The decision is not an emergency. Patient ownership of the decision is associated with better recovery.
+
+## Back to the cases
+
+- **Case A (28 years, three affected relatives, early deaths):** highest-risk profile. PTG is the favored option and is recommended by IGCLC; surveillance is acceptable only as a deliberate, time-limited deferral at an expert center.
+- **Case B (52 years, lobular breast cancer, no gastric cancer in family):** lower gastric risk. Baseline expert endoscopy; surveillance is reasonable; PTG remains available. Her breast management needs equal attention.
+- **Case C (45 years, incidental, no family history):** confirm the variant is truly P/LP. Risk about 10%. Surveillance is a reasonable initial strategy; convert to gastrectomy for any NCCN criterion.
+
+# Breast and other considerations
+
+## Do not forget the breast
+
+- Lifetime risk 37–55% (NCCN).
+- Annual mammogram and breast MRI with and without contrast from age 30.
+- Discuss risk-reducing mastectomy.
+- Lobular cancers are often mammographically occult; MRI is essential.
+
+## Special situations
+
+- ***CTNNA1*** **truncating variants:** managed like *CDH1* with limited evidence (NCCN); IGCLC advises surveillance with gastrectomy considered according to family history and biopsy findings.
+- **Adolescents and young adults:** signet ring cell lesions have been reported in asymptomatic carriers as young as 10 years. In the NIH cohort, 104 young carriers chose surveillance with no advanced cancer over a median of 2 years (Gallanis et al. 2025). Decisions under 18 belong to a multidisciplinary team.
+- ***Helicobacter pylori*****:** test and eradicate.
+
+# Summary
+
+## Take-home points
+
+1.  *CDH1* is a tumor suppressor; HDGC is autosomal dominant with incomplete, family-dependent penetrance.
+2.  Early penetrance figures (56–83%) came from a handful of multiplex families; unselected carriers have about 25–42% risk of any gastric cancer and about 7–10% risk of advanced cancer.
+3.  Family history is the best available risk stratifier: about 10% with no affected first-degree relatives, up to 38% with three.
+4.  Nearly all carriers have pT1a signet ring cell foci; only 2–3% have deeper disease at PTG.
+5.  Endoscopy misses most microscopic foci; its job is to find the stomach that looks abnormal.
+6.  Symptoms, pT1b or deeper disease, or worrisome endoscopic findings mandate gastrectomy.
+7.  PTG is safe in expert hands (mortality 1% or less) but life-altering; confirm both margins by frozen section; D1 is sufficient.
+8.  Match the intervention to the risk profile, and revisit the decision at every surveillance visit.
+
+## Discussion questions
+
+1.  A carrier's random biopsies show a single focus of pT1a SRCC in normal-appearing mucosa. Does this change your recommendation? Why or why not?
+2.  Why has the breast cancer penetrance estimate remained stable while the gastric estimate fell?
+3.  Your frozen section of the proximal margin shows cardiac-type glandular mucosa. What do you do?
+
+# References
+
+1.  Asif B, Sarvestani AL, Gamble LA, et al. Cancer surveillance as an alternative to prophylactic total gastrectomy in hereditary diffuse gastric cancer: a prospective cohort study. *Lancet Oncol*. 2023;24:383-391. PMID not retrieved.
+2.  Barbosa-Matos R, Córdova L, Schrader K, et al. Diffuse gastric and lobular breast cancer syndrome. *GeneReviews*. Updated 2024. PMID not retrieved.
+3.  Benusiglio PR, Leenhardt R, Duros C, et al. Expert endoscopic surveillance in *CDH1* pathogenic variant carriers seems safe, even after positive (pT1a) biopsies. *J Med Genet*. 2025. PMID: 41266136.
+4.  Blair VR, McLeod M, Carneiro F, et al. Hereditary diffuse gastric cancer: updated clinical practice guidelines. *Lancet Oncol*. 2020;21(8):e386-e397. PMID: 32758476.
+5.  Bres C, Voron T, Benhaim L, et al. Management of pathogenic *CDH1* variant carriers within the FREGAT network: a multicentric retrospective study. *Ann Surg*. 2022. PMID: 35856494.
+6.  Bryant MK, Sillcox R, Grady WM, Oelschlager BK. Laparoscopic prophylactic total gastrectomy with limited lymphadenectomy for *CDH1* gene carriers. *Surg Endosc*. 2023. PMID not retrieved.
+7.  Corso G, Davis JL, Strong VE. Points to consider regarding prophylactic total gastrectomy in germline *CDH1* variant carriers. *J Surg Oncol*. 2024. PMID not retrieved.
+8.  Curtin BF, Gamble LA, Schueler SA, et al. Enhanced endoscopic detection of occult gastric cancer in carriers of pathogenic *CDH1* variants. *J Gastroenterol*. 2021. PMID: 33206267.
+9.  Decourtye-Espiard L, Guilford P. Hereditary diffuse gastric cancer. *Gastroenterology*. 2023. PMID not retrieved.
+10. Fong ZV, Mullen JT. Prophylactic total gastrectomy for *CDH1* gene mutation. *J Med Insight (JOMI)*. 2022. Surgical video; PMID not retrieved.
+11. Gallanis AF, Gamble LA, Samaranayake SG, et al. Costs of cancer prevention: physical and psychosocial sequelae of risk-reducing total gastrectomy. *J Clin Oncol*. 2024;42(4):421-430. PMID: 37903316.
+12. Gallanis AF, Bowden C, Lopez R, et al. Lessons learned from 150 total gastrectomies for prevention of cancer. *J Gastrointest Surg*. 2025;29(1):101889. PMID: 39547590.
+13. Gallanis AF, Bowden C, Lopez R, et al. Adolescents and young adults with germline *CDH1* variants and the risk of overtreatment. *J Natl Cancer Inst*. 2025. PMID not retrieved.
+14. Gamble LA, Heller T, Davis JL. Hereditary diffuse gastric cancer syndrome and the role of *CDH1*: a review. *JAMA Surg*. 2021. PMID not retrieved.
+15. Gamble LA, Grant RRC, Samaranayake SG, et al. Decision-making and regret in patients with germline *CDH1* variants undergoing prophylactic total gastrectomy. *J Med Genet*. 2023. PMID: 35817563.
+16. Gamble LA, Lopez R, Rajasimhan S, et al. Micronutrient supplementation and bone health after prophylactic total gastrectomy in patients with *CDH1* variants. *J Clin Endocrinol Metab*. 2023. PMID: 36950857.
+17. Garcia-Pelaez J, Barbosa-Matos R, Lobo S, et al. Genotype-first approach to identify associations between *CDH1* germline variants and cancer phenotypes: a multicentre study by the European Reference Network on Genetic Tumour Risk Syndromes. *Lancet Oncol*. 2023;24(1):91-106. PMID: 36436516.
+18. Gilad O, Drogan CM, Keel E, et al. Factors associated with gastric signet ring cell carcinoma in *CDH1* pathogenic variant carriers: report from the GASTRIC consortium. *Clin Gastroenterol Hepatol*. 2026. PMID: 42604658.
+19. Grady WM, Willis J, Guilford PJ, et al. Methylation of the *CDH1* promoter as the second genetic hit in hereditary diffuse gastric cancer. *Nat Genet*. 2000. PMID: 10973239.
+20. Green BL, Fasaye GA, Samaranayake SG, et al. Frequent cleft lip and palate in families with pathogenic germline *CDH1* variants. *Front Genet*. 2022. PMID: 36246616.
+21. Guilford P, Hopkins J, Harraway J, et al. E-cadherin germline mutations in familial gastric cancer. *Nature*. 1998. PMID: 9537325.
+22. Hansford S, et al. Hereditary diffuse gastric cancer syndrome: *CDH1* mutations and beyond. *JAMA Oncol*. 2015. PMID: 26182300†. (Title and PMID to be confirmed in PubMed.)
+23. Kaurah P, MacMillan A, Boyd N, et al. Founder and recurrent *CDH1* mutations in families with hereditary diffuse gastric cancer. *JAMA*. 2007. PMID: 17545690†.
+24. Khiabany A, Dermanis AA, Liew MS, et al. A systematic review of surgical and pathological outcomes in patients with a *CDH1* mutation undergoing total gastrectomy. *J Surg Oncol*. 2024. PMID not retrieved.
+25. Laszkowska M, Tang L, Vos E, et al. Factors associated with detection of hereditary diffuse gastric cancer on endoscopy in individuals with germline *CDH1* mutations. *Gastrointest Endosc*. 2023. PMID: 37094689.
+26. Lee CYC, Olivier A, Honing J, et al. Endoscopic surveillance with systematic random biopsy for the early diagnosis of hereditary diffuse gastric cancer: a prospective 16-year longitudinal cohort study. *Lancet Oncol*. 2023;24:107-116. PMID: 36509094†.
+27. Lerner BA, Giner-Calabuig M, Carraway C, et al. Validation of the NCCN/Yale criteria for the identification of *CDH1* pathogenic variant carriers. *J Med Genet*. 2025;62(2):57-61. PMID: 39674581.
+28. Li M, Lynch D, Dewan T, et al. Long-term endoscopic surveillance in hereditary diffuse gastric cancer syndrome. *Cancer Prev Res (Phila)*. 2026. PMID: 42784746.
+29. Lim HJ, di Pietro M, O'Neill JR. A systematic review on clinical and health-related quality of life outcomes following total gastrectomy in patients with hereditary diffuse gastric cancer. *Cancers (Basel)*. 2024. PMID: 38339225.
+30. Lobo S, Dias A, Pedro AM, et al. Hereditary diffuse gastric cancer spectrum associated with germline *CTNNA1* loss of function revealed by clinical and molecular data from 351 carrier families and over 37 000 non-carrier controls. *Gut*. 2026. PMID: 40998418.
+31. Luo X, Maciaszek JL, Thompson BA, et al. Optimising clinical care through *CDH1*-specific germline variant curation: improvement of clinical assertions and updated curation guidelines. *J Med Genet*. 2023. PMID: 36600593.
+32. National Comprehensive Cancer Network. Genetic/Familial High-Risk Assessment: Colorectal, Endometrial, Esophageal, and Gastric. Version 1.2026. Not indexed in PubMed.
+33. National Comprehensive Cancer Network. Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate. Version 1.2027. Not indexed in PubMed.
+34. Oliveira C, Sousa S, Pinheiro H, et al. Quantification of epigenetic and genetic 2nd hits in *CDH1* during hereditary diffuse gastric cancer syndrome progression. *Gastroenterology*. 2009. PMID not retrieved.
+35. Pharoah PD, Guilford P, Caldas C; International Gastric Cancer Linkage Consortium. Incidence of gastric cancer and breast cancer in *CDH1* (E-cadherin) mutation carriers from hereditary diffuse gastric cancer families. *Gastroenterology*. 2001. PMID: 11729114†.
+36. Roberts ME, Ranola JMO, Marshall ML, et al. Comparison of *CDH1* penetrance estimates in clinically ascertained families vs families ascertained for multiple gastric cancers. *JAMA Oncol*. 2019. PMID: 31246251†.
+37. Ryan CE, Fasaye GA, Gallanis AF, et al. Germline *CDH1* variants and lifetime cancer risk. *JAMA*. 2024. PMID: 38873722.
+38. Stillman MD, Kusche N, Toledano S, et al. Short and long-term outcomes of prophylactic total gastrectomy in 54 consecutive individuals with germline pathogenic mutations in the *CDH1* gene. *J Surg Oncol*. 2022. PMID not retrieved.
+39. Strong VE, Gholami S, Shah MA, et al. Total gastrectomy for hereditary diffuse gastric cancer at a single center: postsurgical outcomes in 41 patients. *Ann Surg*. 2017. PMID: 27759617.
+40. van der Kaaij RT, van Kessel JP, van Dieren JM, et al. Outcomes after prophylactic gastrectomy for hereditary diffuse gastric cancer. *Br J Surg*. 2018. PMID: 29341148.
+41. van Dieren JM, Kodach LL, den Hartog P, et al. Gastroscopic surveillance with targeted biopsies compared with random biopsies in *CDH1* mutation carriers. *Endoscopy*. 2020. PMID: 32408363.
+42. Vos EL, Salo-Mullen EE, Tang LH, et al. Indications for total gastrectomy in *CDH1* mutation carriers and outcomes of risk-reducing minimally invasive and open gastrectomies. *JAMA Surg*. 2020. PMID not retrieved.
+43. Wu L, Jun Lim H, Karthik N, et al. Predictors of early cancer burden in *CDH1* pathogenic variant carriers: a UK single-centre cohort study. *EClinicalMedicine*. 2026. PMID not retrieved.
+44. Xicola RM, et al. Clinical features and cancer risk in families with pathogenic *CDH1* variants irrespective of clinical criteria. *J Med Genet*. 2019. PMID: 31296550†. (Title and PMID to be confirmed in PubMed.)
