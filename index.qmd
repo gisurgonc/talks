@@ -127,3 +127,7 @@ Role of surgery in esophageal cancer treatment. Includes non-surgical management
 # Statistics
 
 [statistics](statistics.html)
+
+# GI Cancer National Service Line
+
+[Colon Cancer Screening Opportunities](nsl_colon_screening_slides.htm) [PPTx](nsl_colon_screening_slides.pptx)
