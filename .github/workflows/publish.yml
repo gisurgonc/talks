@@ -28,6 +28,7 @@ jobs:
             any::rmarkdown
             any::knitr
             any::pwr
+            any::ggplot2
 
       - name: Render and Publish
         uses: quarto-dev/quarto-actions/publish@v2
