@@ -26,17 +26,22 @@ jobs:
 ## Added 12/5 for Mermaid #########
       # Get Mermaid diagram for the action repository this workflow runs in
       # Use `nwo` option to change the action repository
-      - name: Get Mermaid diagram
-        id: mermaid
-        uses: imjohnbo/action-to-mermaid@v1.1.0
+    #  - name: Get Mermaid diagram
+    #    id: mermaid
+    #    uses: imjohnbo/action-to-mermaid@v1.1.0
 
       # Do something with Mermaid diagram, e.g. update README, output to separate file, etc.
-      - name: Echo Mermaid diagram
-        env:
-          MERMAID: ${{ steps.mermaid.outputs.mermaid }}
-        run: |-
-          echo "$MERMAID"
+      #- name: Echo Mermaid diagram
+      #  env:
+      #    MERMAID: ${{ steps.mermaid.outputs.mermaid }}
+      #  run: |-
+      #    echo "$MERMAID"
 ####################
+
+      - name: Setup mermaid-cli
+        uses: AnimMouse/setup-mermaid-cli@v1
+
+      - run: mmdc -i input.mermaid -o output.png
 
 
       - name: Set up Quarto
