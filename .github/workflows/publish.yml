@@ -40,8 +40,8 @@ jobs:
 
       - name: Setup mermaid-cli
         uses: AnimMouse/setup-mermaid-cli@v1
-
-      - run: mmdc -i input.mermaid -o output.png
+      - name: convert .mmd to SVG
+        run: mmdc -i diagram.mmd -o diagram.svg
 
 
       - name: Set up Quarto
