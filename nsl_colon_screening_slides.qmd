@@ -42,11 +42,9 @@ format:
       in-header: "preamble.tex"
   pptx: 
     reference-doc: talks.pptx
-  #nanotes-pdf:
-    #coursename: "GI National Service Line"
 ---
 
-```{r}
+```{r, setup}
 #| label: setup
 #| include: false
 library(ggplot2)
