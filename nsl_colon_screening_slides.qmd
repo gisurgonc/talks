@@ -1,52 +1,55 @@
 ---
 title: "Colon Cancer Sreeening Opportunities"
-#format: 
-#  revealjs:
-#    slide-number: c/t
-#    width: 1600
-#    height: 900
-#    logo: "atriumlogo.jpg"
-#    footer: "[GI Surgical Oncology Talks](https://gisurgonc.github.io/talks/)"
-#    css: "lci_styles.css"
-#    theme: [simple, lci.scss]
-#    echo: false
+format: 
+  revealjs:
+    slide-number: c/t
+    smaller: true
+    width: 1600
+    height: 900
+    scrollable: true
+    fig-width: 9
+    fig-height: 4.2
+    fig-align: center
+    logo: "atriumlogo.jpg"
+    footer: "[GI Surgical Oncology Talks](https://gisurgonc.github.io/talks/)"
+    css: "lci_styles.css"
+    theme: [simple, lci.scss]
+    echo: false
 
 
 editor: visual
 bibliography: colon-screening.bib
 # csl: american-medical-association.csl   # optional: download the CSL file and uncomment for numbered AMA citations
 link-citations: true
-engine: knitr
+#engine: knitr
 slide-level: 2
 execute:
   echo: false
   warning: false
   message: false
-format:
-  revealjs:
-    theme: simple
-    slide-number: true
-    smaller: true
-    scrollable: true
-    fig-width: 9
-    fig-height: 4.2
-    fig-align: center
-  beamer:
-    aspectratio: 169
-    fontsize: 10pt
-    fig-width: 8
-    fig-height: 3.3
-    fig-align: center
-  pdf:
-    includes:
-      in-header: "preamble.tex"
-  pptx: 
-    reference-doc: talks.pptx
+#format:
+#  revealjs:
+#    theme: simple
+#    slide-number: true
+#    smaller: true
+#    scrollable: true
+#    fig-width: 9
+#    fig-height: 4.2
+#    fig-align: center
+#  beamer:
+#    aspectratio: 169
+#    fontsize: 10pt
+#    fig-width: 8
+#    fig-height: 3.3
+#    fig-align: center
+#  pdf:
+#    includes:
+#      in-header: "preamble.tex"
+#  pptx: 
+#    reference-doc: talks.pptx
 ---
 
 ```{r, setup}
-#| label: setup
-#| include: false
 library(ggplot2)
 ```
 
