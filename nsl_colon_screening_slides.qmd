@@ -79,7 +79,7 @@ library(ggplot2)
 
 ## Uptake at 45-49 rose only after 2021
 
-```{r, uptick_at_40, eval=T}
+```{r, eval=T}
 #| label: age4549-trend
 d <- data.frame(
   year = factor(rep(c(2019, 2021, 2023), 3)),
