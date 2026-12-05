@@ -1,0 +1,58 @@
+---
+title: "Populations in the United States With the Greatest Opportunity to Increase Colorectal Cancer Screening"
+subtitle: "Summary of the evidence"
+author: "Jonathan C Salo MD"
+date: today
+bibliography: colon-screening.bib
+# csl: american-medical-association.csl   # optional: download the CSL file and uncomment for numbered AMA citations
+link-citations: true
+format:
+  docx:
+    toc: false
+    number-sections: false
+---
+
+## Overview
+
+Colorectal cancer (CRC) screening in the United States remains short of the national goal of 80% in every community [@siddiquee2436358]. In 2021, 59% of adults aged 45 and older were up to date [@siegel233]. Modelling of an 80% screening rate projected 277,000 cancers and 203,000 deaths averted through 2030 [@meester2281]. The shortfall is concentrated in a small number of identifiable groups: adults aged 45–49, people without insurance or a usual source of care, patients of safety-net clinics, recent immigrants, and American Indian and Alaska Native communities. Black adults now report screening at rates similar to White adults but still experience worse outcomes, which points to gaps later in the screening process.
+
+## Adults aged 45–49
+
+The American Cancer Society recommended starting screening at age 45 in 2018, and the US Preventive Services Task Force (USPSTF) followed with a grade B recommendation in 2021 [@wolf250; @davidson1965]. USPSTF modelling estimated that starting at 45 rather than 50 adds 22–27 life-years and averts about one CRC death per 1,000 adults screened [@davidson1965].
+
+Uptake has been slow. Up-to-date screening in adults aged 45–49 was 20.8% in 2019, 19.7% in 2021, and 33.7% in 2023, while other age groups stayed mostly stable [@star2025]. In 2021, fewer than 4 million of 19 million eligible adults in this age group were up to date, and screening was lowest among those who were uninsured (7.6%), had less than a high school diploma (15.4%), or were Asian (13.1%) [@star613]. Among commercially insured adults aged 45–49, only 11.5% were screened in the 20 months after the USPSTF change, and gains were larger in metropolitan and higher-income areas [@siddiquee2436358]. In 2023, 41.1% of adults aged 45–49 with a usual source of care had been screened, against 25.5% of those without one, and only 13.8% of unscreened adults reported a clinician recommendation [@hong2025].
+
+There are early signs of benefit. CRC incidence at ages 45–49 rose 12.0% per year in 2019–2022 after rising 1.1% per year in 2004–2019, and local-stage incidence went from 9.4 to 17.5 per 100,000, a pattern consistent with earlier detection through first-time screening [@schafer824]. In a randomized trial of 20,509 adults aged 45–49, mailing a fecal immunochemical test (FIT) by default produced 26.2% screening, against 14.5–17.4% with three strategies that asked patients to opt in through a patient portal [@galoosian2025]. That trial enrolled a mostly privately insured population, so its results may not transfer directly to safety-net settings.
+
+## Black and African American adults
+
+CRC incidence is 20% higher in Black men and 14% higher in Black women than in White men and women, and mortality is 40% and 25% higher, respectively [@saka111]. Five-year relative survival is 59% in Black patients and 65% in White patients [@saka111]. An estimated 19% of the mortality gap is attributed to less screening and 36% to lower stage-specific survival [@giaquinto202].
+
+Self-reported screening was 64% in both Black and White adults aged 45 and older in 2023 [@saka111]. This parity does not extend to safety-net care. Federally qualified health centers serving mostly Black patients had the lowest screening rates every year from 2014 to 2022, and their median rate in 2023 was 34.7%, against 41.4% at centers serving mostly White patients [@zhao2026]. Quality and follow-up also differ. In Medicare, Black beneficiaries more often had colonoscopy from physicians with lower polyp detection rates, and their risk of interval cancer was higher (hazard ratio 1.32) [@fedewa857]. Across US health systems, 56.1% of patients had a colonoscopy within about a year of a positive stool test, with lower rates among Black patients [@mohle2251384]. Modelling suggests that equal follow-up and colonoscopy quality would close 49% of the Black–White gap in incidence and 59% of the gap in mortality [@alagoz2024].
+
+Organized programs show that the disparity can be removed. At Kaiser Permanente Northern California, a mailed FIT program raised screening from 42% to 80% in Black members and from 40% to 83% in White members between 2000 and 2019. CRC mortality fell from 54 to 21 per 100,000 in Black members and from 33 to 20 per 100,000 in White members [@doubeni796; @may2025]. Delaware's statewide program raised screening in Black residents from 47.8% to 73.5% and lowered their CRC mortality from 31.2 to 18.0 per 100,000 [@grubbs1928; @may2025]. The USPSTF makes no race-specific recommendation but urges clinicians to ensure that Black patients receive screening, follow-up, and treatment, and the American College of Gastroenterology calls for dedicated outreach [@davidson1965; @shaukat458].
+
+## Other vulnerable populations
+
+In 2021, up-to-date screening among adults aged 45 and older was 21% in the uninsured, 29% in people who had lived in the United States for under 10 years, 48% in those with less than a high school education, and 50% in Asian adults [@siegel233]. Screening was below 50% among adults without a usual source of care [@sabatinoe94]. In federally qualified health centers, 40.2% of patients were screened in 2020, against 72.3% of the general population, and health center patients made up 14.7% of all under-screened US adults [@amboree671]. Rural residents are less likely to be screened than urban residents (pooled odds ratio 0.81) [@sepassie431].
+
+Alaska Native people have the highest CRC burden in the country: incidence of 88.5 per 100,000 against 35.7 in White people, and mortality of 35.9 against 13.1 per 100,000 [@siegel233]. Early-onset incidence in Alaska Native adults aged 20–49 rose from 18.8 to 34.8 per 100,000 [@kratzer120].
+
+## What works
+
+Across US randomized trials, stool-test outreach raised screening by 22 percentage points and patient navigation by 18 points, and multicomponent programs outperformed single-component programs [@dougherty1645]. Mailed outreach raised screening by 28 points in a second meta-analysis [@jager2489]. Among uninsured safety-net patients, mailed FIT outreach produced 40.7% screening, against 24.6% with colonoscopy outreach and 12.1% with usual care [@gupta1725]. Delivery matters. Clinic-run mailing in health centers raised screening by 3.8 points, whereas centralized mailing with navigation raised it from 9.7% to 30.0% [@coronado1174; @reulande2446693]. Among rural Medicaid enrollees, mailed FIT plus navigation gave 11.8% screened against 4.5% [@coronado2025]. Over three years, completion of the full screening process was 28.0% with FIT outreach and 38.4% with colonoscopy outreach, which reflects missed repeat tests and missed follow-up [@singal806]. Operating guidance for mailed FIT programs is available from a CDC-sponsored summit [@gupta283].
+
+A positive stool test must be followed by colonoscopy. Completion is 47.8% without an intervention and 69.1% with one, and navigation raises completion (relative risk 1.24) [@chua2026]. Colonoscopy delayed to 10–12 months after a positive FIT was associated with higher odds of any CRC (1.48) and of advanced-stage CRC (1.97), and longer delays were associated with higher CRC mortality [@corley1631; @sanmiguel1997].
+
+## Limitations
+
+Survey estimates rely on self-report and overstate screening compared with clinic records [@amboree671; @zhao2026]. The Kaiser Permanente and Delaware results come from before-and-after comparisons [@doubeni796; @grubbs1928]. Randomized evidence in adults aged 45–49 outside privately insured populations, and in American Indian and Alaska Native communities, remains limited [@galoosian2025].
+
+## Conclusion
+
+The largest opportunities are in adults aged 45–49, in uninsured and safety-net populations, and in American Indian and Alaska Native communities. For Black adults the opportunity lies in the quality of colonoscopy and in timely follow-up of positive stool tests. Centralized mailed FIT outreach with patient navigation through to colonoscopy has the strongest supporting evidence across these groups.
+
+## References
+
+::: {#refs}
+:::

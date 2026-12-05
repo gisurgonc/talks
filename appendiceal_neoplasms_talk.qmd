@@ -26,114 +26,1070 @@ Serrated Lesions and Polyps
 
 Mucinous Neoplasms
 
-  - Low-grade Appendiceal Mucinous Neoplasms (LAMN)
+- Low-grade Appendiceal Mucinous Neoplasms (LAMN)
 
-  - High-grade Appendiceal Mucinous Neoplasms (HAMN)
+- High-grade Appendiceal Mucinous Neoplasms (HAMN)
 
 Adenocarcinoma
 
-  - Mucinous (>50%)
-  
-  - Non-mucinous (<50%)
-  
+- Mucinous (\>50%)
+
+- Non-mucinous (\<50%)
+
 Goblet Cell Adenocarcinoma
 
 Neuroendocrine Neoplasms
 
-  - well-differentiated NETs
-  - poorly differentiated NECs
-  - MiNENs
-  
-  
-## 
+- well-differentiated NETs
+- poorly differentiated NECs
+- MiNENs
 
+## Serrated Lesions and Polyps
 
-
-
-A. Serrated Lesions and Polyps
 Analogous to colorectal serrated lesions; confined to the mucosa.
 
 Cured by complete excision (appendectomy).
 
-B. Mucinous Neoplasms
-Low-Grade Appendiceal Mucinous Neoplasm (LAMN):
+# Mucinous Neoplasms
 
-The most common appendiceal epithelial neoplasm (~0.3% of appendix specimens). 
-[12]
+## Low-Grade Appendiceal Mucinous Neoplasm (LAMN):
 
-Characterized by tall mucinous epithelium with a pushing border (not infiltrative glands with desmoplasia). 
-[10]
+Most common appendiceal epithelial neoplasm (\~0.3% of appendix specimens).
 
-Associated with atrophy of the appendiceal wall, loss of lymphoid tissue, and effacement of the muscularis mucosa.
+Pathology:
 
-Mucin pools can extend into the serosa and beyond.
+- Tall mucinous epithelium with a pushing border
+  - Not infiltrative glands with desmoplasia
+- Atrophy of appendiceal wall
+- Loss of lymphoid tissue
+- Effacement of muscularis mucosa
+- Mucin pools can extend into the serosa and beyond.
 
-Molecular profile: almost always MSS, BRAF V600E negative, frequently harbor KRAS and GNAS mutations. 
-[10][13]
+## Low-Grade Appendiceal Mucinous Neoplasm (LAMN):
 
-The most common cause of pseudomyxoma peritonei (PMP), accounting for up to 94% of cases. 
-[12]
+Molecular profile:
 
-HIPC
+- Microsatellite Stable (MSS)
+- BRAF V600E negative
+- KRAS and GNAS mutations (frequent)
 
+Most common cause of pseudomyxoma peritonei (PMP), accounting for up to 94% of cases.
 
 ## High-Grade Appendiceal Mucinous Neoplasm (HAMN):
 
-Retains features of LAMN but with high-grade cytologic features and complex architecture. 
-[10]
+Retains features of LAMN but with high-grade cytologic features and complex architecture.
 
-Staged as mucinous adenocarcinoma; data are limited.
+Staged as mucinous adenocarcinoma
 
-May additionally harbor TP53 and ATM mutations not seen in LAMN.
+Pathology: May harbor TP53 and ATM mutations not seen in LAMN.
 
+## Adenocarcinoma of Appendix (AA)
 
-
-## Adenocarcinoma of Appendix(AA)
-Rare outside of LAMN/PMP; can arise from mucinous neoplasms, intestinal-type adenomas, or GCAs. 
-[10]
-
-Distinguished from mucinous neoplasms by: 
+Rare outside of LAMN/PMP; can arise from mucinous neoplasms, intestinal-type adenomas, or GCAs. Distinguished from mucinous neoplasms by:
 
 - High cellularity
 - High-grade nuclear features
-# Infiltrative growth pattern with desmoplastic response. 
-[10]
+- Infiltrative growth pattern with desmoplastic response
 
-Classified as mucinous (>50% mucin) or non-mucinous (≤50% mucin). 
-[10]
+Classified as mucinous (\>50% mucin) or non-mucinous (≤50% mucin).
 
-Signet ring cell carcinoma (>50% signet ring cells) carries the worst prognosis. 
-[10]
+Signet ring cell carcinoma (\>50% signet ring cells) carries the worst prognosis.
 
-Non-mucinous subtypes may be MSI-H; mucinous subtypes are rarely MSI-H. 
-[10]
+Non-mucinous subtypes may be MSI-H; mucinous subtypes are rarely MSI-H.
 
 ## Goblet Cell Adenocarcinoma (GCA)
 
-Previously classified as a NET ("goblet cell carcinoid") but now recognized as a distinct entity with biologic behavior more similar to adenocarcinoma. 
-[10]
+Biologic behavior similar to adenocarcinoma
 
-Characterized by deep mucosal/submucosal circumferential infiltration without surface epithelial dysplasia. 
-[10]
+- Previously classified as "Goblet Cell Carcinoid"
+
+Deep mucosal/submucosal circumferential infiltration without surface epithelial dysplasia.
 
 Grading is based on percentage of low-grade (tubular/clustered) component:
 
-- Grade 1: >75% low-grade pattern
+- Grade 1: \>75% low-grade pattern
 
 - Grade 2: 50–75% low-grade pattern
 
-- Grade 3: <50% low-grade pattern 
+- Grade 3: \<50% low-grade pattern
 
-Molecular profile: lower rates of KRAS and APC mutations; MSI and TMB-H are rare. 
-[10]
+Molecular profile: lower rates of KRAS and APC mutations; MSI and TMB-H are rare.
 
-Even low-grade GCA can present with metastatic disease due to deeply invasive nature. 
-[10]
+Even low-grade GCA can present with metastatic disease due to deeply invasive nature.
 
 ## Neuroendocrine Neoplasms (NENs)
-Most common appendiceal neoplasm (~52% of incidental tumors). 
-[1][15]
+
+Most common appendiceal neoplasm (\~52% of incidental tumors).
 
 Includes well-differentiated NETs, poorly differentiated NECs, and MiNENs.
 
-~80% are <1 cm at diagnosis.  [16]
+\~80% are \<1 cm at diagnosis. \[16\]
+
+## Learning objectives
+
+By the end of this session, residents should be able to:
+
+1.  Classify appendiceal neoplasms into the four groups that drive surgery: LAMN/HAMN, adenocarcinoma, goblet cell adenocarcinoma, neuroendocrine tumor
+2.  Decide between appendectomy alone, right hemicolectomy, and referral for cytoreduction
+3.  Handle the unexpected mucocele or peritoneal mucin in the operating room
+4.  Explain the peritoneal cancer index (PCI) and completeness of cytoreduction (CC) score
+5.  Summarize what HIPEC adds, and what the evidence does and does not show
+6.  Apply the NCCN algorithms for appendiceal neoplasms and for appendiceal NETs
+
+::: notes
+Target length is 45 to 60 minutes. The central message: histology, not the organ, decides the operation. Mucinous neoplasms spread to the peritoneum and essentially never to nodes; adenocarcinoma and goblet cell adenocarcinoma do both; NETs are mostly cured by appendectomy. All NCCN recommendations cited in this talk are category 2A unless otherwise indicated (NCCN Appendiceal Neoplasms and Cancers, Version 1.2027; NCCN Neuroendocrine and Adrenal Tumors, Version 2.2026). NCCN algorithms are summarized in teaching diagrams, not reproduced; pull up the current algorithm for patient care.
+:::
+
+## Roadmap
+
+| **Section**                                          | **Minutes** |
+|------------------------------------------------------|-------------|
+| Background, classification, staging, workup          | 8           |
+| In the operating room: mucocele and unexpected mucin | 5           |
+| LAMN / HAMN confined to the appendix                 | 7           |
+| Pseudomyxoma peritonei and cytoreductive surgery     | 8           |
+| HIPEC: rationale, technique, evidence, toxicity      | 12          |
+| Adenocarcinoma and goblet cell adenocarcinoma        | 8           |
+| Neuroendocrine tumors                                | 5           |
+| Summary, controversies, cases                        | 5           |
+
+::: notes
+If time is short, compress the adenocarcinoma systemic therapy slide and the "beyond HIPEC" slide. The cases at the end work well as an interactive close.
+:::
+
+# Background
+
+## Why this matters to a general surgery resident
+
+- Neoplasms are found in about 1 to 2% of appendectomy specimens (Gaertner et al. 2025)
+- Risk rises with age: 0.6% at 18 to 39 years, 2.0% at 40 to 69, 4.8% at 70 or older in a US multicenter appendicitis registry (Laudon et al. 2025)
+- Adenocarcinoma incidence is about 3.4-fold higher in the 1980 birth cohort than in the 1945 cohort (Holowatyj et al. 2025)
+- Preoperative CT rarely flags the tumor: suggested in 1 of 29 invasive cancers in one appendicitis series (Germes et al. 2026)
+- About 40 to 50% of adenocarcinomas present with distant, usually peritoneal, disease (Godfrey et al., Part 1, 2025)
+
+**You will usually learn the diagnosis from the pathology report, after the operation.**
+
+::: notes
+Most residents meet these tumors as a pathology surprise a week after a routine appendectomy. The questions on that day are: does this patient need more surgery, more staging, or a referral? The rest of the talk is organized to answer those three questions by histology.
+:::
+
+## The appendicitis connection
+
+| **Study** | **Population** | **Neoplasm rate** |
+|-----------------|-----------------------------|--------------------------|
+| Peri-APPAC RCT (Mällinen et al. 2019) | Periappendicular abscess, interval appendectomy vs MRI follow-up; stopped early | 20% overall; 29% in patients over 40; all neoplasms in patients over 40 |
+| Finnish cohort (Salminen et al. 2025) | 6,165 with appendicitis | Abscess 14.3% vs uncomplicated 1.5% vs complicated without abscess 2.4% |
+| Meta-analysis (Wu et al. 2026) | 12 studies, 1,340 interval appendectomies | 12.2% pooled; under 40: 2.1%; 40 or older: 15.2% |
+
+- WSES Jerusalem 2025: interval appendectomy at 6 to 12 weeks for adults 35 or older with periappendicular abscess (Podda et al. 2026)
+- ASCRS 2025: omission of routine interval appendectomy is conditionally supported; age over 40, complicated appendicitis, and an inflammatory mass are risk factors (Gaertner et al. 2025)
+
+::: notes
+NCCN also notes that appendiceal tumors are more common among patients with complicated appendicitis. The practical point: the older patient with an abscess or phlegmon managed nonoperatively is the one in whom a missed neoplasm is most likely. The two guidelines frame interval appendectomy differently, so know your institutional practice, and at minimum make sure these patients get follow-up imaging and colonoscopy.
+:::
+
+## Classification: four groups, four behaviors
+
+```{mermaid}         
+flowchart LR
+  A["Appendiceal neoplasm"] --> B["Epithelial"]
+  A --> C["Neuroendocrine"]
+  B --> D["Mucinous neoplasm<br/>LAMN / HAMN<br/>pushing, non-infiltrative"]
+  B --> E["Adenocarcinoma<br/>mucinous, non-mucinous,<br/>signet ring cell"]
+  B --> F["Goblet cell<br/>adenocarcinoma"]
+  C --> G["NET G1-G3, NEC, MiNEN"]
+  D --> H["Spreads to peritoneum;<br/>nodes essentially never"]
+  E --> I["Spreads to nodes<br/>and peritoneum"]
+  F --> I
+  G --> J["Nodal risk rises with size;<br/>distant spread rare"]
+```
+
+::: notes
+NCCN lists the WHO categories as serrated lesions and polyps, mucinous neoplasm, adenocarcinoma, goblet cell adenocarcinoma, and neuroendocrine neoplasms. NCCN definitions worth knowing: more than 50% mucin makes an adenocarcinoma mucinous; more than 50% signet ring cells makes it a signet ring cell carcinoma, which carries a high rate of metastasis and a worse prognosis. LAMN shows a pushing border; adenocarcinoma shows infiltrative glands with desmoplasia.
+:::
+
+## Terminology you will see in old and new reports
+
+| **Older term** | **Current term** |
+|--------------------------------------|----------------------------------|
+| Mucinous cystadenoma, mucinous tumor of uncertain malignant potential | LAMN (low-grade appendiceal mucinous neoplasm) |
+| (no prior equivalent) | HAMN: non-infiltrative, high-grade cytology |
+| Disseminated peritoneal adenomucinosis (DPAM) | Low-grade mucinous carcinoma peritonei |
+| Peritoneal mucinous carcinomatosis (PMCA) | High-grade mucinous carcinoma peritonei |
+| PMCA with signet ring cells | High-grade mucinous carcinoma peritonei with signet ring cells |
+| Goblet cell carcinoid | Goblet cell adenocarcinoma |
+
+- "Mucinous adenocarcinoma" is reserved for tumors with infiltrative invasion (Carr et al. 2016)
+- Any high-grade focus makes the lesion high grade, which limits frozen section and small biopsies (Carr et al. 2017)
+- "Pseudomyxoma peritonei" is a clinical syndrome, not a histologic diagnosis
+
+::: notes
+The PSOGI modified Delphi consensus (Carr et al. 2016) standardized this language, and NCCN lists the older terms as no longer recommended. When a referring report says "cystadenoma" or "DPAM", translate it before you make a plan. Acellular mucin is reported separately from the three cellular grades.
+:::
+
+## Staging essentials (AJCC, as reproduced in NCCN)
+
+| **Category** | **Definition** |
+|--------------|----------------------------------------------------------|
+| Tis(LAMN) | LAMN confined to the muscularis propria; T1 and T2 do not apply to LAMN |
+| T3 | Through muscularis propria into subserosa or mesoappendix |
+| T4a | Visceral peritoneum involved, including acellular mucin or mucinous epithelium on the serosa |
+| T4b | Invades or adheres to adjacent organs |
+| pM1a | Intraperitoneal acellular mucin only |
+| pM1b | Intraperitoneal deposits containing tumor cells |
+| pM1c | Metastasis outside the peritoneum |
+
+- No recurrences in 64 LAMN confined to the muscularis propria; 64% (57 of 89) had peritoneal disease when epithelium extended beyond it (Umetsu et al. 2017)
+- HAMN is staged as mucinous adenocarcinoma (NCCN Appendiceal v1.2027)
+
+::: notes
+Two things to read first on the pathology report: depth (Tis, T3, T4a) and whether extra-appendiceal mucin is acellular or cellular. Grade then separates stage IVA from IVB in peritoneal disease. NCCN adds that when a specimen shows acellular mucin only, more tissue should be examined to look for cells. NCCN also states that scalloping of the liver surface is still intraperitoneal disease, not extraperitoneal.
+:::
+
+## Presentation and imaging
+
+:::: columns
+::: {.column width="55%"}
+**Mucocele on CT**
+
+- Cystic, tubular dilation with low-attenuation content
+- Mural calcification in fewer than 50%
+- Diameter over 2 cm raises the probability of neoplasm
+- Mural nodularity, irregular wall thickening, or enhancing soft tissue suggests HAMN or adenocarcinoma (Pavan Amaral et al. 2026)
+
+**Pseudomyxoma peritonei on CT**
+
+- Loculated low-attenuation mucinous ascites
+
+- Scalloping of liver and spleen
+
+- Omental caking, curvilinear calcification (Srinivas Rao et al. 2025)
+
+  \:::\
+  \::: {.column width="45%"}\
+  \::: {.callout-tip title="Image slot"}\
+  CT: appendiceal mucocele, and PMP with hepatic scalloping. Use de-identified institutional images, or request permission for Konduru et al., Abdominal Radiology 2026, Figure 9.
+
+  \::: \<!--
+
+\<image: ct-pmp-scalloping.png\>{fig-alt="Axial CT showing mucinous ascites scalloping the liver" width="100%"} --\>
+:::
+::::
+
+::: notes
+Mucin follows peritoneal fluid flow and collects where fluid is absorbed and where gravity takes it: omentum, right subdiaphragmatic space, paracolic gutters, Morison's pouch, and pelvis. This "redistribution phenomenon" relatively spares the mobile small bowel (Mittal et al. 2017), which is what makes complete cytoreduction possible even in bulky low-grade disease.
+:::
+
+## Workup (NCCN Appendiceal v1.2027)
+
+- **Imaging:** CT abdomen/pelvis with oral and IV contrast when imaging suggests a neoplasm; CT chest/abdomen/pelvis once confirmed or already resected; MRI abdomen/pelvis with and without contrast
+- **FDG-PET/CT is not indicated**
+- **Labs:** CBC, CMP, CEA, CA 19-9, CA-125; *DPYD* testing
+- **Colonoscopy** for a confirmed neoplasm
+- **Operative note review**: perforation, ascites, signs of mucin
+- Fertility risk discussion in appropriate patients
+- **Diagnostic laparoscopy** by a surgeon experienced in this disease; if metastatic disease is suspected, record the PCI and obtain biopsies and/or appendectomy if feasible
+
+::: notes
+ASCRS 2025 gives the reason for colonoscopy: synchronous colorectal neoplasia in 13 to 42% (Gaertner et al. 2025). NCCN cautions that preoperative imaging may underestimate peritoneal disease. In moderately and poorly differentiated adenocarcinoma, diagnostic laparoscopy found radiographically occult peritoneal metastases in 42% and excluded 41% from cytoreduction (Grotz et al. 2017). NCCN does not support routine second-look laparoscopy in the absence of other risk factors.
+:::
+
+# In the operating room
+
+## Unexpected mucocele: what to do
+
+- Remove a grossly abnormal appendix found during an unrelated operation (Gaertner et al. 2025)
+- **Do not rupture it.** Do not grasp the lesion; handle by the mesoappendix
+- Take the mesoappendix with the specimen; use a specimen bag
+- Appendectomy or partial cecectomy is usually enough; extent depends on the base
+- Convert to open if it cannot be removed intact
+- Inspect and document the entire peritoneal cavity (Rossi and Maloney Patel 2023)
+
+**Do not perform a right hemicolectomy "to be safe."**
+
+- Nodal metastases: 0% in 306 LAMN and 31 HAMN treated with right hemicolectomy (Bianco et al. 2026)
+- About 20% of LAMN referrals had already had a right hemicolectomy; no surveyed peritoneal surgeon supported it (Istl et al. 2021)
+
+::: notes
+Laparoscopy itself is not the problem. In a 96-patient multicenter study, rupture occurred in 2 laparoscopic and 2 open cases (Kim et al. 2018). The problem is traumatic handling. An unnecessary hemicolectomy adds morbidity, and scar tissue can entrap extra-appendiceal tumor cells where later peritonectomy and intraperitoneal chemotherapy cannot reach them (Carr et al. 2017).
+:::
+
+## Unexpected mucin or peritoneal implants: what not to do
+
+- **Goal is diagnosis, not resection** (NCCN Appendiceal v1.2027)
+- Appendectomy and/or biopsy of the most solid-appearing implants
+- Do not debulk, do not strip peritoneum, do not perform a hemicolectomy
+- Document distribution region by region (an informal PCI), with photographs
+- Keep ports in the midline when possible so sites can be excised at cytoreduction (Godfrey et al., Part 1, 2025)
+- Refer to an experienced peritoneal surface malignancy surgeon
+
+::: {.callout-tip title="Image slot"}
+Intraoperative photograph: mucinous ascites and omental cake at laparoscopy (de-identified institutional image).
+:::
+
+```{=html}
+<!--
+
+&lt;image: lap-pmp.png&gt;{fig-alt="Laparoscopic view of mucinous ascites" width="60%"} -->
+```
+
+::: notes
+Extensive prior dissection predicted worse survival in Sugarbaker's series because incomplete debulking lets tumor implant beneath the peritoneum (Sugarbaker 2006). The 2,298-patient PSOGI registry reached the same conclusion: minimize non-definitive surgery before definitive cytoreduction (Chua et al. 2012). The best thing a general surgeon can do for this patient is a tissue diagnosis, a good operative note, and a phone call.
+:::
+
+# LAMN and HAMN confined to the appendix
+
+## Localized LAMN: appendectomy is enough
+
+- NCCN: a negative-margin appendectomy is largely considered sufficient; ileocecectomy may be considered when appendectomy or extended appendectomy is not feasible
+- Nodal metastases in 0 of 246 LAMN and 0 of 34 HAMN vs 17.8% of adenocarcinomas in 443 right colectomies (Dartigues et al. 2025)
+- 193 pTis/pT3 LAMN after specialist pathology review: **no pseudomyxoma** at a median 6.45 years (Lakmal et al. 2024)
+
+``` {mermaid}        
+flowchart TD
+  P["Pathology review after appendectomy"] --> M["LAMN or HAMN,<br/>appendix only"]
+  P --> A["Adenocarcinoma, GCA, or UC-NOS,<br/>appendix only"]
+  M --> N["Margins negative"] --> S1["Surveillance"]
+  M --> Q["Margins positive"] --> C["Consider cecal cuff resection"] --> S1
+  A --> R["Right hemicolectomy<br/>with lymphadenectomy"] --> J["Consider adjuvant therapy"] --> S2["Surveillance"]
+```
+
+::: notes
+The diagram is a teaching summary of the NCCN algorithm for localized disease (NCCN Appendiceal v1.2027). For adenocarcinoma, NCCN notes that complete right hemicolectomy may not be needed when histology on the prior appendectomy is well differentiated. For LAMN, the absence of nodal disease is why the cecum and right colon stay in.
+:::
+
+## Who develops pseudomyxoma after a "localized" LAMN?
+
+| **Feature** | **Peritoneal recurrence or progression** | **Source** |
+|----------------------------|---------------------------|------------------|
+| All localized LAMN (n = 217) | 3.2% at median 51 months | Baumgartner et al. 2021 |
+| Perforation vs none | 15.2% vs 0% | Baumgartner et al. 2021 |
+| Extra-appendiceal acellular mucin vs none | 10.2% vs 1.2% | Baumgartner et al. 2021 |
+| pM0 / pM1a / pM1b | 0 of 74 / 22.2% / 70.3% | Ballentine et al. 2021 |
+| Periappendiceal acellular mucin, resected | 0 to 5% | Gaertner et al. 2025 |
+| Cellular mucin deposits | 33 to 78% | Gaertner et al. 2025 |
+
+**Cellularity of extra-appendiceal mucin is the main risk discriminator.**
+
+::: notes
+NCCN draws the same line: extra-appendiceal acellular mucin is low risk for dissemination, whereas mucin containing neoplastic epithelium is high risk and moves the patient onto the peritoneal-disease algorithm. Cellular versus acellular cannot be established reliably on frozen section, which is another reason not to make big decisions in the operating room.
+:::
+
+## Positive margin and perforation: guidelines differ
+
+| **Scenario** | **NCCN v1.2027** | **ASCRS 2025** | **PSM Consortium 2025** | **PSOGI** |
+|-------------|-------------|--------------------|---------------|-------------|
+| Positive margin, LAMN | Consider cecal cuff resection | Microscopically positive margin in non-perforated LAMN does not predict recurrence; no further treatment | Re-resect only for viable epithelium at the margin; most conservative option | Cecectomy or ileocecectomy |
+| Perforation, no peritoneal disease | Risk factor; closer surveillance | Surveillance | Cytoreduction only for cellular disease or disease beyond the periappendiceal region | May consider cytoreduction and HIPEC |
+
+- 16 LAMN with an involved proximal margin: no residual tumor in 6 cecal resections and no recurrence at a mean 4.7 years (Arnason et al. 2015)
+
+::: notes
+Sources: NCCN Appendiceal v1.2027; Gaertner et al. 2025; Godfrey et al., Part 1, 2025, which also summarizes the PSOGI positions. The evidence is retrospective and small, so reasonable experts disagree. For residents, the safe statement is: a positive margin or perforation in LAMN is a reason for specialist review, not an automatic indication for hemicolectomy.
+:::
+
+## HAMN: the unsettled middle
+
+- Rare; non-infiltrative architecture with high-grade cytology
+- **NCCN:** management is controversial, with some advocating right colectomy; staged as mucinous adenocarcinoma
+- **PSOGI:** supports considering right hemicolectomy
+- **ASCRS 2025 and PSM Consortium 2025:** appendectomy to negative margins once expert pathology has excluded invasive adenocarcinoma
+- Data: 0 of 34 node-positive HAMN; non-perforated HAMN behaved like LAMN (Dartigues et al. 2025)
+
+::: notes
+The first step for any HAMN is expert pathology review to exclude infiltrative adenocarcinoma, because that changes the operation. Present these patients at a multidisciplinary conference. Sources: NCCN Appendiceal v1.2027; Gaertner et al. 2025; Godfrey et al., Part 1, 2025.
+:::
+
+## Surveillance after resection (NCCN Appendiceal v1.2027)
+
+|   | **Resected localized LAMN/HAMN** | **Resected metastatic, no high-grade deposits** |
+|---------------|------------------------------|----------------------------|
+| History and exam | Every 6 to 12 months for 2 years, then annually up to 10 years | Every 6 months for 2 years, then annually up to 10 years |
+| CEA, CA 19-9, CA-125 | Every 6 to 12 months for 2 years, then annually up to 10 years | Same |
+| Imaging | Abdomen/pelvis CT or MRI every 6 to 12 months for 2 years, then every 12 to 24 months up to 10 years | Chest/abdomen/pelvis CT or MRI every 6 months for 2 years, then every 12 months up to 10 years |
+| FDG-PET/CT | Not indicated | Not indicated |
+
+- Surveillance may not be needed for completely resected LAMN confined to the appendix without high-risk features
+- Colonoscopy if none was done preoperatively
+
+::: notes
+Follow-up runs to 10 years because pseudomyxoma can appear a decade or more after the index appendectomy (Carr et al. 2017). NCCN notes that not every marker needs to be measured at every visit; prior elevations guide which to follow. Rising markers, unexplained abdominal symptoms, or radiographic change trigger the recurrence workup.
+:::
+
+# Pseudomyxoma peritonei and cytoreductive surgery
+
+## Peritoneal disease from LAMN/HAMN: the decision tree
+
+``` {mermaid}  
+
+
+
+flowchart TD
+  L["LAMN / HAMN primary
+  peritoneal-only disease"] --> LG["Low-grade deposits<br/>or grade unknown"]
+  L --> HG["High-grade deposits"]
+  LG --> A1["Acellular mucin,<br/>periappendiceal only"] --> O1["Observation if appendectomy done,<br/>or localized CRS +/- IPC"]
+  LG --> A2["Acellular multi-quadrant, cellular,<br/>or cellularity unknown"] --> O2["CRS +/- IPC"]
+  LG --> A3["Complete CRS not possible"] --> O3["Observation, clinical trial,<br/>palliative CRS +/- IPC if symptomatic,<br/>select short-course systemic therapy"]
+  HG --> O4["Treat on the adenocarcinoma<br/>peritoneal pathway"]
+```
+
+Teaching summary of the NCCN algorithm (NCCN Appendiceal v1.2027). IPC = intraperitoneal chemotherapy.
+
+::: notes
+Three ideas. First, the grade of the peritoneal deposits, not the primary, drives treatment: high-grade deposits from a low-grade primary are treated as high-risk disease. Second, NCCN writes "CRS with or without IPC", which reflects the evidence base we will review. Third, LAMN and HAMN generally respond poorly to systemic chemotherapy; NCCN allows a short palliative course in symptomatic patients and advises stopping if the first cycles show no response.
+:::
+
+## Peritoneal cancer index (PCI)
+
+::::: columns
+:::: {.column width="50%"}
+| **Region**                 | **Site**                               |
+|----------------------------|----------------------------------------|
+| 0                          | Central                                |
+| 1 / 2 / 3                  | Right upper / Epigastrium / Left upper |
+| 4 / 5                      | Left flank / Left lower                |
+| 6                          | Pelvis                                 |
+| 7 / 8                      | Right lower / Right flank              |
+| 9 / 10                     | Upper / lower jejunum                  |
+| 11 / 12                    | Upper / lower ileum                    |
+| \:::                       |                                        |
+| \::: {.column width="50%"} |                                        |
+| Lesion size                | Definition                             |
+| ---                        | ---                                    |
+| LS-0                       | No tumor seen                          |
+| LS-1                       | Up to 0.5 cm                           |
+| LS-2                       | Up to 5 cm                             |
+| LS-3                       | Over 5 cm or confluent                 |
+
+**Total 0 to 39** (Glehen et al. 2004)
+
+::: {.callout-tip title="Image slot"}
+PCI diagram: redraw, or request permission for Caruso et al., Journal of Surgical Oncology 2024, Figure 9.
+:::
+::::
+:::::
+
+::: notes
+The PCI was described by Jacquet and Sugarbaker and is scored after full adhesiolysis and inspection of all surfaces. It is prognostic in most peritoneal malignancies, but it is not a hard cutoff in low-grade pseudomyxoma: very high PCI disease can still be completely cytoreduced and cured (Mittal et al. 2017). Where the disease sits, especially the small bowel, its mesentery, and the hepatoduodenal ligament, matters more than the total (Pasquali et al. 2018). NCCN asks that PCI and CC scores both be reported.
+:::
+
+## Completeness of cytoreduction and peritonectomy
+
+:::: columns
+::: {.column width="45%"}
+| **CC score** | **Residual disease**     |
+|--------------|--------------------------|
+| CC-0         | None visible             |
+| CC-1         | Nodules under 2.5 mm     |
+| CC-2         | 2.5 mm to 2.5 cm         |
+| CC-3         | Over 2.5 cm or confluent |
+
+- NCCN: optimal cytoreduction (CC-0 or CC-1), **not debulking**
+
+- In signet ring and goblet cell disease only CC-0 behaves as "complete" (Munoz-Zuluaga et al. 2020)
+
+  \:::\
+  \::: {.column width="55%"}\
+  **Peritonectomy procedures (Sugarbaker 1995)**
+
+1.  Greater omentectomy with splenectomy
+2.  Left upper quadrant peritonectomy
+3.  Right upper quadrant peritonectomy
+4.  Lesser omentectomy with cholecystectomy and stripping of the omental bursa
+5.  Pelvic peritonectomy with sleeve resection of the sigmoid colon
+6.  Antrectomy
+
+Strip only involved peritoneum; resect viscera only when needed for complete clearance.
+:::
+::::
+
+::: notes
+NCCN emphasizes individualizing the extent of surgery, with organ preservation. ASCRS 2025 recommends complete omentectomy even when the omentum looks normal, given the risk of microscopic disease (Gaertner et al. 2025). A complete cytoreduction with HIPEC for extensive pseudomyxoma takes around 10 hours (Mittal et al. 2017). The CC-1 threshold of 2.5 mm is not arbitrary: it matches the depth to which intraperitoneal chemotherapy penetrates.
+:::
+
+## Outcomes of cytoreduction with HIPEC in pseudomyxoma
+
+| **Series** | **n** | **Survival** | **Morbidity and mortality** |
+|----------------|----------------|------------------------|----------------|
+| PSOGI registry (Chua et al. 2012) | 2,298 at 16 centers | Median OS 16.3 years; 10-year OS 63%; 15-year OS 59%; median PFS 8.2 years | Mortality 2%; major complications 24% |
+| Basingstoke (Chandrakumaran et al. 2023) | 1,102 complete cytoreductions with HIPEC | Median OS 16.5 years; 5-year OS 80.2% | Clavien-Dindo III to IV 8.9%; 30-day mortality 0.82% |
+
+**Independent predictors of worse survival (Chua et al. 2012):** older age, major complications, CC-2/3 cytoreduction, prior chemotherapy, high-grade histology
+
+::: notes
+These are the numbers behind the statement that cytoreduction with HIPEC is the standard of care for pseudomyxoma. They are observational. There is no randomized trial of cytoreduction with HIPEC against debulking, and the Cochrane review rated the evidence low quality (Pasquali et al. 2018). The comparison is historical: serial debulking produced far lower long-term survival.
+:::
+
+## Grade and cellularity drive long-term outcome
+
+| **Peritoneal histology (PSOGI)** | **10-year OS after cytoreduction and HIPEC** |
+|----------------------------------|--------------------------------------|
+| Acellular mucin | 89.6% |
+| Low-grade mucinous carcinoma peritonei | 63.2% |
+| High-grade mucinous carcinoma peritonei | 40.1% |
+| High-grade with signet ring cells | 0% |
+
+Single-center validation, n = 265 (Baratti et al. 2018)
+
+- After cytoreduction and HIPEC, patients with acellular mucin (M1a) had essentially no recurrences, whereas about two-thirds with cellular disease (M1b) recurred (Erstad et al. 2023)
+
+::: {.callout-tip title="Image slot"}
+Kaplan-Meier curves by M1a vs M1b: Erstad et al., Langenbeck's Archives of Surgery 2023, Figure 1 (permission required).
+:::
+
+::: notes
+This is why the pathology of the peritoneal deposits is central to counseling. A patient with acellular mucin can be told the outlook is excellent. A patient with signet ring cells needs a very different conversation, and usually systemic therapy first.
+:::
+
+## When complete cytoreduction is not possible, and when disease recurs
+
+**Unresectable disease**
+
+- Complete cytoreduction: OS 82% at 5 years and 64% at 10 years
+- Maximal tumor debulking: 30% at 5 years and 22% at 10 years; median OS 32.8 months (Dayal et al. 2013)
+- NCCN: palliative CRS/IPC may be considered for unresectable disease in patients who are otherwise surgical candidates
+
+**Recurrence**
+
+- 37.6% recurred after complete cytoreduction, at a median 19 months
+- Repeat complete cytoreduction: OS 78.1% at 5 years and 67.9% at 10 years (Ahmadi et al. 2021)
+- NCCN: repeat CRS/IPC may be considered, particularly for low-grade tumors and/or limited spread; for high-grade disease, weigh the time since prior surgery
+
+::: notes
+Debulking still palliates and extends life in low-grade disease, which is unusual in surgical oncology. For end-stage, non-resectable pseudomyxoma, a small series of intestinal and multivisceral transplantation reported 5-year survival of 55% in 15 patients (Reddy et al. 2023); this is experimental and limited to a few centers.
+:::
+
+# HIPEC
+
+## Rationale: why heat, why intraperitoneal
+
+- **Peritoneal-plasma barrier:** slow drug clearance from the cavity gives high local and low systemic exposure
+- Peritoneal-to-plasma exposure ratios: mitomycin C about 10 to 23, oxaliplatin about 9 to 20 (Rietveld et al. 2025)
+- **Hyperthermia (41 to 43 °C):** directly cytotoxic; increases membrane permeability and DNA damage; enhances several agents (van Stein et al. 2021)
+- **Penetration is only a few millimeters**, so HIPEC treats microscopic residual disease after a CC-0/1 cytoreduction (van Stein et al. 2021)
+- Timing: delivered before adhesions form and before tumor cells are entrapped in healing surfaces (Sugarbaker 2006)
+
+**HIPEC does not rescue an incomplete operation.**
+
+::: notes
+The surgery removes what you can see; the perfusion treats what you cannot. That division of labor explains why completeness of cytoreduction dominates every outcome analysis, and why HIPEC after a CC-2 or CC-3 resection has far less rationale.
+:::
+
+## Technique
+
+``` {mermaid}        
+flowchart LR
+  R["Reservoir<br/>perfusate + drug"] --> P["Roller pump"] --> H["Heat exchanger"] --> I["Inflow catheters"] --> C["Peritoneal cavity<br/>41-43 C<br/>temperature probes"] --> O["Outflow catheters"] --> R
+```
+
+|   | **Open ("coliseum")** | **Closed** |
+|--------------|------------------------------|----------------------------|
+| Setup | Skin edges suspended on a retractor; perfusate stirred by hand | Skin closed watertight around catheters; abdomen agitated externally |
+| Advantage | Uniform distribution | Less heat loss; less staff exposure |
+| Outcomes | No demonstrated difference (Gaertner et al. 2025; van Stein et al. 2021) | Severe complications 14% open vs 13% closed (Hassan et al. 2023) |
+
+::: {.callout-tip title="Image slot"}
+HIPEC circuit in the operating room (institutional photograph), or van Stein et al., JAMA Oncology 2021, Figure (permission required).
+:::
+
+::: notes
+Perfusion typically runs 60 to 120 minutes in appendiceal protocols. Anesthesia considerations for residents rotating on the service: core temperature rises during perfusion, fluid shifts are large, and urine output is watched closely, particularly with cisplatin. Staff chemotherapy-safety precautions apply for the perfusion and for body fluids afterward.
+:::
+
+## Regimens used in appendiceal disease
+
+| **Regimen** | **Dose and schedule** | **Source** |
+|----------------------|-------------------------------|-------------------|
+| Mitomycin C, fixed dose | 40 mg, closed technique, 120 minutes | Levine et al. 2018 |
+| Mitomycin C, body-surface dosing | 35 mg/m² at 41 to 42 °C | Kusamura, Bhatt, et al. 2024 |
+| Mitomycin C, low dose | 10 mg/m², 60 minutes at 42 to 43 °C | Milovanov et al. 2026 |
+| Oxaliplatin | 200 mg/m², closed technique, 120 minutes | Levine et al. 2018 |
+| Cisplatin plus mitomycin C | Cisplatin 25 mg/m²/L plus mitomycin 3.3 mg/m²/L | Kusamura et al. 2021 |
+
+- **NCCN:** mitomycin C is the most commonly used agent; oxaliplatin is another option but less preferred, especially in patients who have received or will receive IV oxaliplatin
+- No consensus on the ideal drug, dose, duration, or temperature (Gaertner et al. 2025)
+
+::: notes
+Doses here come from trials and consensus documents, not from NCCN. The variation is itself a teaching point: this is a non-standardized therapy, which makes cross-study comparison difficult. Regimens containing cisplatin are given with renal protection in many centers; sodium thiosulfate lowered acute kidney injury from 30.7% to 6.5% in one observational study (Kurreck et al. 2022).
+:::
+
+## Does HIPEC add to cytoreduction? The best available evidence
+
+**PSOGI registry, propensity-weighted (Kusamura et al. 2021)**: 1,924 patients with appendiceal pseudomyxoma; 1,548 cytoreduction with HIPEC vs 376 cytoreduction alone
+
+| **Group** | **5-year OS, CRS alone vs CRS + HIPEC** | **Weighted HR** |
+|----------------|----------------------------------|----------------------|
+| Overall | 46.2% vs 57.8% | 0.65 (95% CI 0.50 to 0.83) |
+| CC-0/1 | 71.4% vs 77.4% | 0.58 |
+| CC-2/3 | 16.1% vs 28.4% | 0.66 |
+| Low grade | 64.1% vs 73.8% | 0.60 |
+| High grade | 26.8% vs 39.3% | 0.68 |
+
+- By regimen, benefit was seen with oxaliplatin plus 5-FU/leucovorin (HR 0.42) and cisplatin plus mitomycin (HR 0.57), not with mitomycin alone
+- HIPEC did not increase mortality or severe morbidity, except with mitomycin (odds ratio 1.99)
+
+::: {.callout-tip title="Image slot"}
+Forest plot: Kusamura et al., JAMA Surgery 2021, Figure 2 (permission required).
+:::
+
+::: notes
+Read this critically. It is observational. The cytoreduction-alone group was older, had more high-grade disease (47.6% vs 31.8%), and far more CC-3 resections (46.5% vs 7.6%); the reasons HIPEC was omitted are unknown; and accrual spanned 24 years. In the 2012 registry report, omitting HIPEC predicted worse progression-free survival but not overall survival (Chua et al. 2012). PSOGI considers a randomized trial of cytoreduction with versus without HIPEC unlikely ever to be done (Govaerts et al. 2021).
+:::
+
+## The only randomized trial in appendiceal HIPEC
+
+**Mitomycin C vs oxaliplatin (Levine et al. 2018; 10-year update, Levine et al. 2025)**
+
+- 121 patients with mucinous appendiceal neoplasms and peritoneal dissemination; 3 centers; 77% low grade
+- Closed perfusion for 120 minutes: mitomycin 40 mg vs oxaliplatin 200 mg/m²
+- White cell counts were lower with mitomycin on postoperative days 5 to 10; hemoglobin and platelets did not differ
+- 3-year OS 83.7% vs 86.9%; 3-year DFS 66.8% vs 64.8%
+- **10-year OS 56.2% vs 47.5% (p = 0.83); 10-year PFS 45.2% vs 50.4%**
+- Physical and functional quality of life was better with oxaliplatin at 12 and 24 weeks (Moaven et al. 2020)
+
+**It compared two drugs. It did not test HIPEC against no HIPEC.**
+
+::: notes
+The primary endpoint was hematologic toxicity, and the trial was not powered for survival. The authors suggested matching the drug to the patient: oxaliplatin for those prone to leukopenia, mitomycin for those with thrombocytopenia after prior chemotherapy. NCCN still lists mitomycin as most commonly used and oxaliplatin as less preferred when IV oxaliplatin has been or will be given.
+:::
+
+## Colorectal HIPEC trials: relevant, but not the same disease
+
+| **Trial** | **Design** | **Result** |
+|----------------|----------------------------------|-----------------------|
+| PRODIGE 7 (Quénet et al. 2021) | 265 patients, colorectal peritoneal metastases; cytoreduction with or without oxaliplatin 460 mg/m² (360 closed) for 30 minutes | Median OS 41.7 vs 41.2 months (HR 1.00); grade 3 or higher events at 60 days 26% vs 15% |
+| PROPHYLOCHIP (Goéré et al. 2020) | 150 high-risk patients; second-look surgery plus oxaliplatin HIPEC vs surveillance | 3-year DFS 44% vs 53% |
+| COLOPEC (Zwanenburg et al. 2024) | 202 patients, T4 or perforated colon cancer; adjuvant oxaliplatin HIPEC | 5-year OS 69.6% vs 70.9% |
+| HIPECT4 (Arjona-Sánchez et al. 2023) | 184 patients, cT4 colon cancer; mitomycin HIPEC | 3-year locoregional control 98% vs 88% (HR 0.21); no DFS or OS difference |
+
+**Why not simply extrapolate?** Different drug and a 30-minute exposure; most PRODIGE 7 patients had oxaliplatin-based systemic therapy; pseudomyxoma stays confined to the peritoneum, whereas colorectal cancer also spreads hematogenously (Kusamura et al. 2021)
+
+::: notes
+ASCRS 2025 explicitly notes that PRODIGE 7 enrolled colorectal, not appendiceal, patients (Gaertner et al. 2025). The honest summary for residents: the colorectal trials removed the assumption that HIPEC always helps, and they should make us humble about regimen choice, but they do not answer the appendiceal question.
+:::
+
+## Morbidity, mortality, and drug-specific toxicity
+
+**Overall**
+
+- PSOGI registry: mortality 2%; major morbidity 24% (Chua et al. 2012)
+- German registry, 2,149 patients: Clavien-Dindo 3 to 4 complications 19.3%; leak or fistula 10.5%; reoperation 14.6%; 30-day mortality 2.3% (Piso et al. 2019)
+- 30-day mortality was lower than after hepatectomy, esophagectomy, or Whipple in a national comparison (Foster et al. 2019)
+
+**Drug-specific**
+
+| **Agent** | **Signature toxicity** | **Data** |
+|---------------|-----------------------|-----------------------------------|
+| Mitomycin C | Neutropenia, around postoperative days 5 to 10 | 39% overall; women 57.6% vs men 21.3% (Lambert et al. 2009) |
+| Oxaliplatin | Hemorrhage | 15.7% vs 2.6% with other drugs (Charrier et al. 2016) |
+| Cisplatin | Acute kidney injury | 30.7% without vs 6.5% with sodium thiosulfate (Kurreck et al. 2022) |
+
+::: notes
+On the ward: check a differential around days 5 to 10 after mitomycin; have a low threshold to image for bleeding after oxaliplatin; protect the kidneys after cisplatin. These patients have multiple anastomoses, large raw surfaces, and often a splenectomy, so the usual postoperative signs can be blunted. Escalate early.
+:::
+
+## Patient selection and the learning curve
+
+**Favors cytoreduction**
+
+- Low-grade histology; disease confined to the peritoneum
+- Complete cytoreduction judged achievable
+- Good performance status
+
+**Argues against**
+
+- Extra-abdominal metastases
+- Diffuse small bowel or mesenteric involvement; hepatoduodenal ligament involvement (Pasquali et al. 2018)
+- High-grade disease with high PCI: NCCN discourages surgery for high PCI in adenocarcinoma and goblet cell adenocarcinoma
+- High-grade disease progressing on systemic therapy (Grotz et al. 2017)
+
+**Experience matters**
+
+- In a multicenter pseudomyxoma study, only 8 of 33 centers and 6 of 47 surgeons reached proficiency (Kusamura et al. 2014)
+- NCCN: evaluation and treatment by an experienced peritoneal surface malignancy surgeon
+
+::: notes
+In high-grade appendiceal disease, PCI did not predict survival once cytoreduction was complete, but only 21% of patients with a PCI of 21 or higher achieved a complete cytoreduction (Votanopoulos et al. 2018). So PCI is best thought of as a predictor of resectability. NCCN stresses that candidacy is a multidisciplinary judgment of overall health, disease biology and extent, and resectability.
+:::
+
+## What the guidelines say about HIPEC
+
+| **Body** | **Position** |
+|---------------|---------------------------------------------------------|
+| NCCN v1.2027 | CRS/IPC recommended for low-grade (and select high-grade) mucinous tumors; algorithms state "CRS ± IPC"; mitomycin C most commonly used |
+| ASCRS 2025 | Cytoreduction: strong recommendation, moderate-quality evidence. Intraperitoneal chemotherapy may reduce peritoneal recurrence; effect on overall survival not established; added cost and toxicity |
+| PSM Consortium 2025 | Consider intraperitoneal chemotherapy with optimal cytoreduction; mitomycin C most widely used; PIPAC only in trials |
+| PSOGI 2022 consensus | 84% of panel favored HIPEC after cytoreduction for pseudomyxoma |
+| Multisocietal GRADE consensus 2025 | Strong recommendation for cytoreduction with HIPEC despite very low certainty of evidence |
+
+::: notes
+Sources: NCCN Appendiceal v1.2027; Gaertner et al. 2025; Godfrey et al., Part 1, 2025; Kusamura, Delhorme, et al. 2024; Kusamura, Levine, et al. 2025. All endorse cytoreduction; they differ in how firmly they endorse the chemotherapy. The careful wording from NCCN and ASCRS reflects the absence of a randomized comparison.
+:::
+
+## Beyond HIPEC
+
+- **EPIC (early postoperative intraperitoneal chemotherapy):** in 921 patients with mucinous appendiceal carcinoma, no difference in OS or recurrence-free survival vs HIPEC (Leiting et al. 2020); now offered at few centers (Godfrey et al., Part 1, 2025)
+- **PIPAC (pressurized intraperitoneal aerosol chemotherapy):** 77 appendiceal patients, median OS 19 months from first treatment (Somashekhar et al. 2022); recommended only within clinical trials (Godfrey et al., Part 1, 2025)
+- **Intestinal or multivisceral transplantation** for non-resectable pseudomyxoma: 15 patients, 5-year survival 55% (Reddy et al. 2023)
+
+::: notes
+A randomized comparison of mitomycin HIPEC with early postoperative floxuridine (ICARuS) included appendiceal patients; appendiceal-cohort results were not identified in the literature reviewed for this talk, so check for publication before presenting. Treat everything on this slide as investigational or center-specific.
+:::
+
+# Adenocarcinoma and goblet cell adenocarcinoma
+
+## Appendiceal adenocarcinoma: nodes matter
+
+**NCCN:** most patients with adenocarcinoma should be recommended for right hemicolectomy with lymphadenectomy; it may not be needed for well-differentiated histology on the prior appendectomy
+
+| **Nodal positivity** | **Rate** | **Source** |
+|--------------------------------|----------------------|------------------|
+| Signet ring cell | 47.4% | Webb et al. 2021 |
+| Non-mucinous | 28.8% | Webb et al. 2021 |
+| Goblet cell adenocarcinoma | 21.9% | Webb et al. 2021 |
+| Mucinous | 20.4% | Webb et al. 2021 |
+| Non-mucinous, T1 / T2 / T3 / T4 | 6.8% / 11.4% / 25.6% / 43.8% | Tsagkalidis et al. 2024 |
+| Mucinous, T1 / T2 / T3 / T4 | 4.6% / 4.0% / 17.1% / 21.6% | Tsagkalidis et al. 2024 |
+| T1, well / moderate / poor differentiation | 3% / 10% / 25% | AlMasri et al. 2023 |
+| LAMN and HAMN | 0% | Bianco et al. 2026 |
+
+::: notes
+Compare the bottom row with everything above it: that contrast is the whole argument for treating LAMN with appendectomy and adenocarcinoma with a colectomy. The PSM Consortium aims for a 12-node harvest and makes an exception for well-differentiated mucinous adenocarcinoma confined to the appendix with negative margins (Godfrey et al., Part 1, 2025).
+:::
+
+## Does right hemicolectomy improve survival?
+
+- Meta-analysis of 9 registry studies, 17,802 patients: pooled adjusted HR 0.69 (95% CI 0.58 to 0.83); **no difference in well-differentiated subgroups** (Ramadan et al. 2025)
+- Benefit concentrated in non-mucinous tumors; none shown for mucinous tumors overall (HR 1.00) (Tsagkalidis et al. 2024)
+- Well-differentiated T1: appendectomy oncologically equivalent (AlMasri et al. 2023)
+- With peritoneal spread, right hemicolectomy usually does not improve survival unless needed for complete cytoreduction (Gaertner et al. 2025)
+
+**Practical rule:** non-mucinous, moderately or poorly differentiated, signet ring, T2 or deeper, or margin-positive: right hemicolectomy. Well-differentiated mucinous confined to the appendix with negative margins: discuss at tumor board.
+
+::: notes
+All of this is registry data with selection bias, so the hazard ratios should be read as supportive, not definitive. For localized adenocarcinoma, NCCN lists adjuvant therapy to consider after right hemicolectomy, with FOLFOX or CAPEOX preferred, and advises strongly considering it for nodal disease or perforation; these recommendations are extrapolated from colon cancer.
+:::
+
+## Systemic therapy: grade decides
+
+- **Low-grade mucinous disease does not respond.** Randomized crossover trial, 24 patients: tumor growth 8.4% on fluoropyrimidine chemotherapy vs 4.0% on observation (p = .26); no objective responses (Shen et al. 2023)
+- NCCN: mucinous neoplasms generally respond poorly; adenocarcinomas have a higher predicted response, though well-differentiated tumors may be less responsive and surgery matters more
+- Localized adenocarcinoma, 439 patients: adjuvant chemotherapy showed no recurrence-free or overall survival benefit; in mucinous tumors it was associated with worse recurrence-free survival (HR 2.66) (El Khoury et al. 2026)
+- Biology differs from colorectal cancer: *GNAS* 28.1% vs 2.0%; *APC* 9.1% vs 55.4%; *TP53* 26.9% vs 67.5% (Raghav et al. 2020)
+
+::: notes
+The surgical implication: do not delay cytoreduction in low-grade mucinous disease for chemotherapy that will not work. Prior chemotherapy was an adverse prognostic factor in the PSOGI registry (Chua et al. 2012). For high-grade and signet ring disease, benefit from systemic therapy rests on observational data. NCCN notes that primary mucinous adenocarcinomas are rarely MSI-high, while non-mucinous subtypes can be.
+:::
+
+## Adenocarcinoma with peritoneal-only disease
+
+```   {mermaid}      
+flowchart TD
+  S["AA / GCA / UC-NOS, peritoneal-only,<br/>or high-grade deposits from LAMN/HAMN"] --> B["Biomarker testing"]
+  B --> N["Neoadjuvant systemic therapy<br/>up to 6 months, preferred"]
+  B --> U["Select instances:<br/>consider CRS +/- IPC up front"]
+  N --> R["Stable disease or response"] --> D["Continue systemic therapy<br/>or diagnostic laparoscopy"] --> M["Multidisciplinary discussion"]
+  N --> X["Progression or<br/>inadequate response"] --> L2["Second-line systemic therapy"]
+  M --> C["CRS +/- IPC"] --> A["Consider adjuvant therapy,<br/>then surveillance"]
+  M --> NC["Not a candidate: clinical trial,<br/>systemic therapy, supportive care"]
+  U --> A
+```
+
+Teaching summary of the NCCN algorithm (NCCN Appendiceal v1.2027)
+
+::: notes
+"Select instances" for upfront cytoreduction are low disease burden, grade 1 or acellular disease, and/or well-differentiated adenocarcinoma. NCCN limits total perioperative therapy to no more than 6 months, and asks for regular multidisciplinary review because some patients respond poorly to chemotherapy yet still have disease amenable to cytoreduction. If the patient is not a surgical candidate, treatment follows metastatic colon cancer guidelines.
+:::
+
+## High-grade and signet ring disease: what cytoreduction achieves
+
+| **Series** | **Population** | **Outcome** |
+|-----------------|----------------------|---------------------------------|
+| Votanopoulos et al. 2018 | 521 high-grade, 3 centers | Complete cytoreduction in 50%: median OS 6.1 years; 5-year OS 51.7% |
+| Munoz-Zuluaga et al. 2019 | High-grade without vs with signet ring cells | 5-year OS 64% vs 25%; median 7.5 vs 2.2 years |
+| Levinsky et al. 2020 | 125 with signet ring cells of 514 | Median OS 32.0 vs 91.4 months without signet ring cells |
+
+**Neoadjuvant chemotherapy: conflicting data**
+
+- 5-year OS 5% with vs 24% without neoadjuvant chemotherapy (Mangieri et al. 2022)
+- Response or stable disease on chemotherapy: OS 44 months vs 21 months with progression (Grotz et al. 2017)
+
+::: notes
+Signet ring cells alone were not a contraindication in the US HIPEC Collaborative when the tumor was node-negative and completely cytoreduced (Levinsky et al. 2020). The neoadjuvant studies are confounded: sicker patients get chemotherapy first. A reasonable reading is that response to chemotherapy is a biological selection tool, which is how NCCN uses it.
+:::
+
+## Goblet cell adenocarcinoma: an adenocarcinoma, not a carcinoid
+
+- Formerly "goblet cell carcinoid"; biology is closer to adenocarcinoma than to NET; staged and treated on the adenocarcinoma algorithm (NCCN Appendiceal v1.2027)
+- Infiltrates the wall circumferentially, often without a mass or mucosal lesion
+
+| **WHO grade (low-grade pattern)** | **Median OS** |
+|-----------------------------------|---------------|
+| Grade 1 (over 75%)                | 204 months    |
+| Grade 2 (50 to 75%)               | 86 months     |
+| Grade 3 (under 50%)               | 29 months     |
+
+(Yozu et al. 2018)
+
+- Older Tang classification: A typical, B signet ring type, C poorly differentiated (Tang et al. 2008)
+
+::: notes
+Residents still see "carcinoid" in the name and assume indolent behavior. Correct that reflex. High-grade components are single infiltrating cells, complex cribriform glands, or sheets of cells and signet ring cells. Send these for expert pathology review, because grade determines both prognosis and how aggressive to be.
+:::
+
+## Goblet cell adenocarcinoma: surgery
+
+- **Right hemicolectomy:** recommended for all by ASCRS 2025 and the PSM Consortium; PSOGI allows omission for grade 1 tumors confined to the appendix without high-risk features (Godfrey et al., Part 1, 2025)
+- Nodal positivity by T stage: T1 1.1%, T2 2.1%, T3 9.9%, T4 29.1% (Kowalsky et al. 2021)
+- **Recurrence is peritoneal:** every first recurrence after curative resection involved the peritoneum; pT4 was the main predictor (HR 5.11) (Teel et al. 2026)
+- **Ovaries:** in peritoneal spread, ovarian involvement in 55%, and occult involvement in 17% when both ovaries look normal; bilateral salpingo-oophorectomy should be strongly considered, especially after menopause (Gaertner et al. 2025)
+- **Cytoreduction with HIPEC:** median OS 34.6 months; 5-year OS 44% after complete vs 0% after incomplete cytoreduction (Mercier et al. 2022); 5-year OS 14% in another series, with median OS 34 vs 11 months for PCI under vs over 20 (Milovanov et al. 2026)
+
+::: notes
+No study shows that oophorectomy itself improves survival; the recommendation rests on the frequency of ovarian metastases, so in premenopausal women it is a fertility-counseling conversation. Outcomes after cytoreduction for goblet cell disease are clearly worse than for pseudomyxoma, and the benefit is confined to complete cytoreduction at lower PCI.
+:::
+
+# Neuroendocrine tumors
+
+## Appendiceal NET: the common, usually harmless one
+
+- Found in about 1.5% of appendectomies; the most common tumor found incidentally at appendectomy (Nesti et al. 2023; Germes et al. 2026)
+- Young patients: mean age 36; 60% female (Nesti et al. 2023)
+- Location: tip 67%, body 24%, base 9%; size under 1 cm in 62%, 1 to 2 cm in 30%, over 2 cm in 8%; 91% grade 1 (Rault-Petit et al. 2019)
+
+| **AJCC T** | **Definition (NCCN Neuroendocrine v2.2026)**                   |
+|---------------|---------------------------------------------------------|
+| T1         | 2 cm or smaller                                                |
+| T2         | Over 2 cm, up to 4 cm                                          |
+| T3         | Over 4 cm, or subserosal invasion, or mesoappendix involvement |
+| T4         | Perforates peritoneum or invades adjacent organs               |
+
+- 5-year OS: stage I 95.4%, II 95.8%, III 96.5%, IV 60.6% (Chauhan et al. 2024)
+
+::: notes
+Note that stage III (node-positive) survival equals stage I. That observation underlies the move away from completion hemicolectomy. Carcinoid syndrome is rare; 1 of 278 patients in the Nesti cohort had it, with liver metastases. NCCN reminds us that tumors with mixed histology that include adenocarcinoma elements are managed as adenocarcinoma, not as NET.
+:::
+
+## Appendiceal NET: management by size
+
+``` {mermaid}        
+flowchart TD
+  A["Well-differentiated NET found<br/>after simple appendectomy"] --> S1["Under 1 cm"] --> O1["No surveillance indicated"]
+  A --> S2["1 to 2 cm"] --> O2["Optional surveillance<br/>every 2-5 years"]
+  A --> S3["Over 2 cm, incomplete resection,<br/>or positive nodes in the specimen"] --> I["Multiphasic CT or MRI abdomen/pelvis;<br/>SSTR-PET as appropriate"] --> O3["Consider right hemicolectomy,<br/>more than 12 nodes"]
+  A --> S4["Metastatic disease"] --> O4["Metastatic NET pathway"]
+```
+
+Teaching summary of the NCCN algorithm (NCCN Neuroendocrine v2.2026)
+
+::: notes
+NCCN adds that some member institutions consider right hemicolectomy for 1 to 2 cm tumors with poor prognostic features, and that margin positivity can be treated as a high-risk feature to discuss with the patient. ASCRS 2025 recommends right hemicolectomy for tumors over 2 cm, typically for base location or a positive margin, and individualized multidisciplinary decisions for 1 to 2 cm tumors (Gaertner et al. 2025).
+:::
+
+## The 1 to 2 cm NET: evidence for doing less
+
+**Nesti et al. 2023 (European pooled cohort)**
+
+- 278 patients with 1 to 2 cm NETs; 163 appendectomy alone, 115 right hemicolectomy; median follow-up 13 years
+- Nodes positive in 20% of hemicolectomy specimens; an estimated 12.8% of the appendectomy group had residual nodal disease
+- **No tumor-related deaths; no metachronous metastases**
+- OS appendectomy vs hemicolectomy: 10-year 92% vs 91%; adjusted HR 0.88 (95% CI 0.36 to 2.17)
+
+**Supporting data**
+
+- NCDB, 1 to 2 cm, n = 3,189: HR 1.03 (Ahmed et al. 2024)
+- Mesoappendiceal invasion alone: 3.4% node-positive (Tsilimigras et al. 2025)
+- Lymphovascular invasion is the most consistent nodal predictor after size (Daskalakis et al. 2020)
+
+::: notes
+Nodal rates in hemicolectomy specimens rise with size, 12.1%, 38.5%, and 61% for under 1, 1 to 2, and over 2 cm (Daskalakis et al. 2020), but those series are biased toward higher-risk patients, and nodal disease has not translated into worse survival. The ENETS 2023 guidance (Kaltsas et al. 2023) narrowed its indications for extended surgery in 1 to 2 cm tumors to positive margins or higher-grade tumors, as summarized by Holmager et al. 2024. All evidence is retrospective.
+:::
+
+## NET: children, workup, and follow-up
+
+- **Children:** NCDB, 1,339 patients aged 18 or younger; 5- and 10-year survival 99.9% and 99.4%; no benefit from further resection, even with positive margins (Raikot et al. 2025)
+- **Imaging:** NCCN recommends staging only for tumors over 2 cm, incomplete resection, or positive nodes
+- **Biomarkers:** chromogranin A and 5-HIAA are not checked routinely (Gaertner et al. 2025)
+- **Follow-up (NCCN):** none for tumors under 1 cm; optional every 2 to 5 years for 1 to 2 cm
+
+**For most patients, the appendectomy was the cancer operation.**
+
+::: notes
+When extended surgery is needed in children and young adults, ENETS 2023 accepts ileocecal resection, per Holmager et al. 2024. The counseling message for a 25-year-old with a 6 mm grade 1 tumor at the tip is reassurance, not a referral for colectomy.
+:::
+
+# Summary
+
+## One slide to remember
+
+| **Histology** | **Primary operation** | **Nodal risk** | **Peritoneal disease** | **Systemic therapy** |
+|-------------|--------------------|-------------|--------------|-------------|
+| LAMN | Appendectomy to negative margins | Essentially none | CRS ± intraperitoneal chemotherapy by cellularity and extent | Responds poorly |
+| HAMN | Appendectomy to negative margins after expert review; hemicolectomy debated | None found in available series | As LAMN; high-grade deposits follow the adenocarcinoma pathway | Limited data |
+| Adenocarcinoma | Right hemicolectomy for most | About 20 to 47% by subtype | Systemic therapy first (preferred), then CRS ± IPC if suitable | Considered; grade-dependent |
+| Goblet cell adenocarcinoma | Right hemicolectomy | Rises with T stage | As adenocarcinoma; consider oophorectomy | As adenocarcinoma |
+| NET | Appendectomy; consider hemicolectomy over 2 cm, incomplete resection, positive nodes | Rises with size, little survival effect | Rare | Rarely needed |
+
+::: notes
+Sources: NCCN Appendiceal v1.2027; NCCN Neuroendocrine v2.2026; Webb et al. 2021; Bianco et al. 2026; Gaertner et al. 2025. If residents keep only this table, they will make the right first decision for nearly every incidental appendiceal tumor.
+:::
+
+## Controversies and evidence gaps
+
+- No randomized trial of cytoreduction with vs without HIPEC in appendiceal disease
+- Optimal HIPEC drug, dose, duration, and temperature are not standardized
+- HAMN: appendectomy or hemicolectomy?
+- Perforated LAMN without peritoneal disease: surveillance or prophylactic cytoreduction?
+- Positive margin in LAMN: re-excise or observe?
+- Timing of chemotherapy around cytoreduction for high-grade disease
+- Right hemicolectomy for low-grade goblet cell adenocarcinoma and for NETs over 2 cm
+- Interval appendectomy after nonoperative management of complicated appendicitis
+
+::: notes
+Nearly all evidence in this field is retrospective, and there are no phase III trials in appendiceal cancer. These tumors are rare, so referral to high-volume centers and enrollment in registries and trials is how the field will improve.
+:::
+
+## Take-home points
+
+1.  **Read the histology first.** It decides the operation
+2.  **Mucocele: remove intact, appendectomy only.** No hemicolectomy for LAMN
+3.  **Unexpected mucin: biopsy, document, refer.** Do not debulk
+4.  **Cellular vs acellular extra-appendiceal mucin** is the key risk discriminator
+5.  **Complete cytoreduction is the treatment;** HIPEC is an adjunct supported by observational data
+6.  **Adenocarcinoma and goblet cell adenocarcinoma:** right hemicolectomy and oncology involvement; low-grade mucinous disease does not respond to chemotherapy
+7.  **NET under 2 cm with clear margins:** appendectomy is usually curative
+8.  **Use the NCCN algorithms and a multidisciplinary team**
+
+::: notes
+Close by returning to the scenario from the opening: the pathology call a week after a routine appendectomy. Residents should now be able to triage that call into "nothing more", "more staging and surveillance", "right hemicolectomy", or "peritoneal surface malignancy referral".
+:::
+
+## Cases for discussion
+
+**Case 1.** 52-year-old woman, laparoscopic appendectomy for perforated appendicitis. Pathology: LAMN, pT4a, acellular mucin on the serosa, margins negative.
+
+**Case 2.** 34-year-old man. Pathology: 1.4 cm grade 1 NET at the tip, mesoappendiceal invasion 2 mm, no lymphovascular invasion, margins negative.
+
+**Case 3.** 61-year-old man, laparoscopy for presumed appendicitis. Findings: mucinous ascites in the pelvis and right gutter, omental nodules, a dilated appendix.
+
+**Case 4.** 58-year-old woman. Pathology: moderately differentiated non-mucinous adenocarcinoma, pT3, margins negative.
+
+::: notes
+Case 1: no hemicolectomy. Review the operative note, complete workup (cross-sectional imaging, markers, colonoscopy), and refer for specialist review; NCCN treats perforation as a risk factor warranting closer surveillance, while PSOGI would consider cytoreduction. Case 2: appendectomy is sufficient; NCCN lists optional surveillance every 2 to 5 years; the Nesti data support no further surgery. Case 3: do not debulk; appendectomy if it can be done safely and/or biopsy the most solid implants; document distribution; refer. Case 4: staging, colonoscopy, and right hemicolectomy with lymphadenectomy; adjuvant therapy is considered and is strongly considered if nodes are positive.
+:::
+
+# References
+
+## References: guidelines and consensus {.smaller}
+
+- Carr, N. J., et al. "A Consensus for Classification and Pathologic Reporting of Pseudomyxoma Peritonei and Associated Appendiceal Neoplasia: The Results of the Peritoneal Surface Oncology Group International (PSOGI) Modified Delphi Process." *American Journal of Surgical Pathology*, 2016.
+- Chicago Consensus Working Group. "The Chicago Consensus on Peritoneal Surface Malignancies: Management of Appendiceal Neoplasms." *Cancer*, vol. 126, no. 11, 2020, pp. 2525-2533.
+- Gaertner, W. B., et al. "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Appendiceal Neoplasms." *Diseases of the Colon and Rectum*, 2025.
+- Godfrey, E. L., et al. "Consensus Guideline for the Management of Patients With Appendiceal Tumors, Part 1: Appendiceal Tumors Without Peritoneal Involvement." *Cancer*, 2025.
+- Godfrey, E. L., et al. "Consensus Guideline for the Management of Patients With Appendiceal Tumors, Part 2: Appendiceal Tumors With Peritoneal Involvement." *Cancer*, 2025.
+- Govaerts, K., et al. "Appendiceal Tumours and Pseudomyxoma Peritonei: Literature Review With PSOGI/EURACAN Clinical Practice Guidelines for Diagnosis and Treatment." *European Journal of Surgical Oncology*, vol. 47, no. 1, 2021, pp. 11-35.
+- Kaltsas, G., et al. "European Neuroendocrine Tumor Society (ENETS) 2023 Guidance Paper for Appendiceal Neuroendocrine Tumours (aNET)." *Journal of Neuroendocrinology*, vol. 35, no. 10, 2023, e13332.
+- Kusamura, S., A. Bhatt, et al. "Review of 2022 PSOGI/RENAPE Consensus on HIPEC." *Journal of Surgical Oncology*, 2024.
+- Kusamura, S., J. B. Delhorme, et al. "The 2022 PSOGI International Consensus on HIPEC Regimens for Peritoneal Malignancies: Pseudomyxoma Peritonei." *Annals of Surgical Oncology*, vol. 31, no. 9, 2024, pp. 6262-6273.
+- Kusamura, S., E. Levine, et al. "Multisocietal Consensus on the Use of Cytoreductive Surgery and HIPEC for the Treatment of Pseudomyxoma Peritonei: A GRADE Approach for Evidence Evaluation and Recommendation." *Journal of Surgical Oncology*, 2025.
+- National Comprehensive Cancer Network. *NCCN Clinical Practice Guidelines in Oncology: Appendiceal Neoplasms and Cancers*. Version 1.2027, 2026.
+- National Comprehensive Cancer Network. *NCCN Clinical Practice Guidelines in Oncology: Neuroendocrine and Adrenal Tumors*. Version 2.2026, 2026.
+- Podda, M., et al. "Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the World Society of Emergency Surgery Jerusalem Guidelines." *JAMA Surgery*, 2026.
+
+## References: background, pathology, imaging {.smaller}
+
+- Carr, N. J., et al. "The Histopathological Classification, Diagnosis and Differential Diagnosis of Mucinous Appendiceal Neoplasms, Appendiceal Adenocarcinomas and Pseudomyxoma Peritonei." *Histopathology*, 2017.
+- Caruso, D., et al. "Imaging of Peritoneal Surface Malignancies." *Journal of Surgical Oncology*, 2024.
+- Germes, M., et al. "Oncologic Risk of Missed Appendiceal Tumors in Acute Appendicitis." *JAMA Surgery*, 2026.
+- Glehen, O., et al. "Peritoneal Carcinomatosis From Digestive Tract Cancer: New Management by Cytoreductive Surgery and Intraperitoneal Chemohyperthermia." *The Lancet Oncology*, 2004.
+- Holowatyj, A. N., et al. "Birth Cohort Effects in Appendiceal Adenocarcinoma Incidence Across the United States." *Annals of Internal Medicine*, 2025.
+- Konduru, S. K. P., et al. "Path Beyond the Blind End: Unravel the Imaging Spectrum of Appendiceal Pathologies." *Abdominal Radiology*, 2026.
+- Laudon, A. D., et al. "Incidental Appendiceal Neoplasms in a Multicenter Registry of Appendicitis Management." *Surgery*, 2025.
+- Mällinen, J., et al. "Risk of Appendiceal Neoplasm in Periappendicular Abscess in Patients Treated With Interval Appendectomy vs Follow-up With Magnetic Resonance Imaging: 1-Year Outcomes of the Peri-Appendicitis Acuta Randomized Clinical Trial." *JAMA Surgery*, 2019.
+- Mittal, R., et al. "Pseudomyxoma Peritonei: Natural History and Treatment." *International Journal of Hyperthermia*, 2017.
+- Pavan Amaral, A. H., et al. "When the Appendix Hides: The Radiologist's Guide to Appendix Variants and Mimics." *Abdominal Radiology*, 2026.
+- Raghav, K., et al. "Integrated Clinico-Molecular Profiling of Appendiceal Adenocarcinoma Reveals a Unique Grade-Driven Entity Distinct From Colorectal Cancer." *British Journal of Cancer*, 2020.
+- Salminen, R., et al. "Appendiceal Tumor Prevalence in Patients With Periappendicular Abscess." *JAMA Surgery*, 2025.
+- Srinivas Rao, S., et al. "Imaging in Malignant Peritoneal Neoplasms." *Abdominal Radiology*, 2025.
+- Umetsu, S. E., et al. "Grading and Staging Mucinous Neoplasms of the Appendix: A Case Series and Review of the Literature." *Human Pathology*, 2017.
+- Wu, Z. J., et al. "Appendiceal Neoplasm Detection After Interval Appendectomy for Complicated Appendicitis in Adults: A Systematic Review and Age-Stratified Meta-Analysis." *International Journal of Colorectal Disease*, 2026.
+
+## References: LAMN, HAMN, and operative principles {.smaller}
+
+- Arnason, T., et al. "Significance of Proximal Margin Involvement in Low-Grade Appendiceal Mucinous Neoplasms." *Archives of Pathology and Laboratory Medicine*, 2015.
+- Ballentine, S. J., et al. "Updated Staging and Patient Outcomes in Low-Grade Appendiceal Mucinous Neoplasms." *Modern Pathology*, 2021.
+- Baumgartner, J. M., et al. "A Multi-Institutional Study of Peritoneal Recurrence Following Resection of Low-Grade Appendiceal Mucinous Neoplasms." *Annals of Surgical Oncology*, 2021.
+- Bianco, G., et al. "Is Right Hemicolectomy Ever Necessary for Low-Grade and High-Grade Appendiceal Mucinous Neoplasm (LAMN and HAMN)? A Systematic Review of the Literature." *European Journal of Surgical Oncology*, 2026.
+- Dartigues, P., et al. "Insights Into the Clinical Prognosis of High-Grade Appendiceal Mucinous Neoplasms." *American Journal of Surgical Pathology*, 2025.
+- Istl, A. C., et al. "Management of Low-Grade Appendiceal Mucinous Neoplasms (LAMN): An International Survey of Surgeons Performing CRS and HIPEC." *Annals of Surgical Oncology*, 2021.
+- Kim, T. K., et al. "Safety and Feasibility of Laparoscopic Surgery for Appendiceal Mucocele: A Multicenter Study." *Surgical Endoscopy*, 2018.
+- Lakmal, C., et al. "The Risk of Developing Pseudomyxoma Peritonei From a Non-Perforated Low Grade Appendiceal Mucinous Neoplasm Found at Appendicectomy." *European Journal of Surgical Oncology*, 2024.
+- Rossi, A., and N. Maloney Patel. "Appendiceal Neoplasms: A Practical Guide." *Journal of Surgical Oncology*, 2023.
+- Sugarbaker, P. H. "New Standard of Care for Appendiceal Epithelial Neoplasms and Pseudomyxoma Peritonei Syndrome?" *The Lancet Oncology*, 2006.
+
+## References: cytoreductive surgery and pseudomyxoma {.smaller}
+
+- Ahmadi, N., et al. "Managing Recurrent Pseudomyxoma Peritonei in 430 Patients After Complete Cytoreduction and HIPEC: A Dilemma for Patients and Surgeons." *Annals of Surgical Oncology*, 2021.
+- Baratti, D., et al. "Validation of the Recent PSOGI Pathological Classification of Pseudomyxoma Peritonei in a Single-Center Series of 265 Patients Treated by Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy." *Annals of Surgical Oncology*, 2018.
+- Chandrakumaran, K., et al. "Development and Validation of Nomograms to Predict Survival in Patients Undergoing Complete Cytoreduction and Hyperthermic Intraperitoneal Chemotherapy for Pseudomyxoma Peritonei of Appendiceal Origin." *JAMA Surgery*, 2023.
+- Chua, T. C., et al. "Early- and Long-Term Outcome Data of Patients With Pseudomyxoma Peritonei From Appendiceal Origin Treated by a Strategy of Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy." *Journal of Clinical Oncology*, 2012.
+- Dayal, S., et al. "Complete Cytoreduction for Pseudomyxoma Peritonei Is Optimal but Maximal Tumor Debulking May Be Beneficial in Patients in Whom Complete Tumor Removal Cannot Be Achieved." *Diseases of the Colon and Rectum*, 2013.
+- Erstad, D. J., et al. "Prognostic Significance of Acellular Mucin in Patients Undergoing Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy (CRS/HIPEC) for Appendiceal Neoplasms." *Langenbeck's Archives of Surgery*, 2023.
+- Munoz-Zuluaga, C. A., et al. "Defining 'Complete Cytoreduction' After Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy (CRS/HIPEC) for the Histopathologic Spectrum of Appendiceal Carcinomatosis." *Annals of Surgical Oncology*, 2020.
+- Pasquali, S., et al. "Cytoreductive Surgery Alone or Combined With Hyperthermic Intraperitoneal Chemotherapy (HIPEC) for Pseudomyxoma Peritonei." *Cochrane Database of Systematic Reviews*, 2018.
+- Reddy, S., et al. "First Report With Medium-Term Follow-Up of Intestinal Transplantation for Advanced and Recurrent Nonresectable Pseudomyxoma Peritonei." *Annals of Surgery*, 2023.
+- Sugarbaker, P. H. "Peritonectomy Procedures." *Annals of Surgery*, 1995.
+
+## References: HIPEC {.smaller}
+
+- Arjona-Sánchez, A., et al. "Efficacy and Safety of Intraoperative Hyperthermic Intraperitoneal Chemotherapy for Locally Advanced Colon Cancer: A Phase 3 Randomized Clinical Trial." *JAMA Surgery*, 2023.
+- Charrier, T., et al. "Cytoreductive Surgery Combined With Hyperthermic Intraperitoneal Chemotherapy With Oxaliplatin Increases the Risk of Postoperative Hemorrhagic Complications: Analysis of Predictive Factors." *Annals of Surgical Oncology*, 2016.
+- Foster, J. M., et al. "Morbidity and Mortality Rates Following Cytoreductive Surgery Combined With Hyperthermic Intraperitoneal Chemotherapy Compared With Other High-Risk Surgical Oncology Procedures." *JAMA Network Open*, 2019.
+- Goéré, D., et al. "Second-Look Surgery Plus Hyperthermic Intraperitoneal Chemotherapy Versus Surveillance in Patients at High Risk of Developing Colorectal Peritoneal Metastases (PROPHYLOCHIP-PRODIGE 15): A Randomised, Phase 3 Study." *The Lancet Oncology*, 2020.
+- Hassan, S., et al. "Open Versus Closed Technique for Administration of Heated Intraperitoneal Chemotherapy (HIPEC): Morbidity and Mortality Outcomes From a High-Volume Centre." *European Journal of Surgical Oncology*, 2023.
+- Kurreck, A., et al. "Sodium Thiosulfate Reduces Acute Kidney Injury in Patients Undergoing Cytoreductive Surgery Plus Hyperthermic Intraperitoneal Chemotherapy With Cisplatin: A Single-Center Observational Study." *Annals of Surgical Oncology*, 2022.
+- Kusamura, S., et al. "Multicentre Study of the Learning Curve and Surgical Performance of Cytoreductive Surgery With Intraperitoneal Chemotherapy for Pseudomyxoma Peritonei." *British Journal of Surgery*, 2014.
+- Kusamura, S., et al. "The Role of Hyperthermic Intraperitoneal Chemotherapy in Pseudomyxoma Peritonei After Cytoreductive Surgery." *JAMA Surgery*, 2021.
+- Lambert, L. A., et al. "Incidence, Risk Factors, and Impact of Severe Neutropenia After Hyperthermic Intraperitoneal Mitomycin C." *Annals of Surgical Oncology*, 2009.
+- Leiting, J. L., et al. "The Impact of HIPEC vs. EPIC for the Treatment of Mucinous Appendiceal Carcinoma: A Study From the US HIPEC Collaborative." *International Journal of Hyperthermia*, 2020.
+- Levine, E. A., et al. "A Multicenter Randomized Trial to Evaluate Hematologic Toxicities After Hyperthermic Intraperitoneal Chemotherapy With Oxaliplatin or Mitomycin in Patients With Appendiceal Tumors." *Journal of the American College of Surgeons*, 2018.
+- Levine, E. A., et al. "Ten-Year Outcome of a Randomized Trial: Cytoreduction and HIPEC With Mitomycin C Versus Oxaliplatin for Appendiceal Neoplasm With Peritoneal Dissemination." *Annals of Surgical Oncology*, 2025.
+- Moaven, O., et al. "Health-Related Quality of Life After Cytoreductive Surgery/HIPEC for Mucinous Appendiceal Cancer: Results of a Multicenter Randomized Trial Comparing Oxaliplatin and Mitomycin." *Annals of Surgical Oncology*, 2020.
+- Piso, P., et al. "Morbidity and Mortality Following Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy: Data From the DGAV StuDoQ Registry With 2149 Consecutive Patients." *Annals of Surgical Oncology*, 2019.
+- Quénet, F., et al. "Cytoreductive Surgery Plus Hyperthermic Intraperitoneal Chemotherapy Versus Cytoreductive Surgery Alone for Colorectal Peritoneal Metastases (PRODIGE 7): A Multicentre, Randomised, Open-Label, Phase 3 Trial." *The Lancet Oncology*, vol. 22, no. 2, 2021, pp. 256-266.
+- Rietveld, P. C. S., et al. "A Clinical Pharmacological Perspective on Intraperitoneal Chemotherapy." *Drugs*, 2025.
+- Somashekhar, S. P., et al. "Assessment of Treatment Response After Pressurized Intra-Peritoneal Aerosol Chemotherapy (PIPAC) for Appendiceal Peritoneal Metastases." *Cancers*, 2022.
+- van Stein, R. M., et al. "Hyperthermic Intraperitoneal Chemotherapy for Ovarian and Colorectal Cancer: A Review." *JAMA Oncology*, 2021.
+- Votanopoulos, K. I., et al. "PCI Is Not Predictive of Survival After Complete CRS/HIPEC in Peritoneal Dissemination From High-Grade Appendiceal Primaries." *Annals of Surgical Oncology*, 2018.
+- Zwanenburg, E. S., et al. "Adjuvant Hyperthermic Intraperitoneal Chemotherapy in Patients With Locally Advanced Colon Cancer (COLOPEC): 5-Year Results of a Randomized Multicenter Trial." *Journal of Clinical Oncology*, vol. 42, no. 2, 2024, pp. 140-145.
+
+## References: adenocarcinoma and goblet cell adenocarcinoma {.smaller}
+
+- AlMasri, S. S., et al. "Appendectomy Is Oncologically Equivalent to Right Hemicolectomy for Well-Differentiated T1 Appendiceal Adenocarcinoma." *Diseases of the Colon and Rectum*, 2023.
+- El Khoury, S., et al. "Risk of Relapse and Efficacy of Adjuvant Chemotherapy in Localized Appendiceal Adenocarcinoma." *JAMA Surgery*, 2026.
+- Grotz, T. E., et al. "Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy for Moderately and Poorly Differentiated Appendiceal Adenocarcinoma: Survival Outcomes and Patient Selection." *Annals of Surgical Oncology*, 2017.
+- Kowalsky, S. J., et al. "Omission of Right Hemicolectomy May Be Safe for Some Appendiceal Goblet Cell Adenocarcinomas: A Survival Analysis of the National Cancer Database." *Annals of Surgical Oncology*, 2021.
+- Levinsky, N. C., et al. "Should We Be Doing Cytoreductive Surgery With HIPEC for Signet Ring Cell Appendiceal Adenocarcinoma? A Study From the US HIPEC Collaborative." *Journal of Gastrointestinal Surgery*, 2020.
+- Mangieri, C. W., et al. "Utility of Neoadjuvant Chemotherapy for Peritoneal Carcinomatosis Secondary to High-Grade Appendiceal Neoplasms for Patients Undergoing Cytoreductive Surgery With Hyperthermic Intraperitoneal Chemotherapy." *Annals of Surgical Oncology*, 2022.
+- Mercier, F., et al. "An International Registry of Peritoneal Carcinomatosis From Appendiceal Goblet Cell Carcinoma Treated With Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy." *World Journal of Surgery*, 2022.
+- Milovanov, V., et al. "Outcomes of Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy in 92 Patients With Peritoneal Metastases From Appendiceal Goblet Cell Adenocarcinoma." *Annals of Surgical Oncology*, 2026.
+- Munoz-Zuluaga, C., et al. "Outcomes in Peritoneal Dissemination From Signet Ring Cell Carcinoma of the Appendix Treated With Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy." *Annals of Surgical Oncology*, 2019.
+- Ramadan, S., et al. "Surgical Extent and Long-Term Survival in Appendiceal Adenocarcinoma: A Systematic Review and Meta-Analysis." *In Vivo*, 2025.
+- Shen, J. P., et al. "Efficacy of Systemic Chemotherapy in Patients With Low-Grade Mucinous Appendiceal Adenocarcinoma: A Randomized Crossover Trial." *JAMA Network Open*, 2023.
+- Tang, L. H., et al. "Pathologic Classification and Clinical Behavior of the Spectrum of Goblet Cell Carcinoid Tumors of the Appendix." *American Journal of Surgical Pathology*, 2008.
+- Teel, A., et al. "Peritoneal Recurrence After Resection of Appendiceal Goblet Cell Adenocarcinoma." *Journal of Gastrointestinal Surgery*, 2026.
+- Tsagkalidis, V., et al. "Extent of Resection and Long-Term Outcomes for Appendiceal Adenocarcinoma: A SEER Database Analysis of Mucinous and Non-Mucinous Histologies." *Annals of Surgical Oncology*, 2024.
+- Webb, C., et al. "Lymph Node Positivity and Association With Long-Term Survival for Different Histologies of Appendiceal Cancer." *Journal of Surgical Oncology*, 2021.
+- Yozu, M., et al. "Histologic and Outcome Study Supports Reclassifying Appendiceal Goblet Cell Carcinoids as Goblet Cell Adenocarcinomas, and Grading and Staging Similarly to Colonic Adenocarcinomas." *American Journal of Surgical Pathology*, 2018.
+
+## References: neuroendocrine tumors {.smaller}
+
+- Ahmed, F. A., et al. "Surgical Management of 1- to 2-cm Neuroendocrine Tumors of the Appendix: Appendectomy or Right Hemicolectomy?" *Surgery*, 2024.
+- Chauhan, A., et al. "Critical Updates in Neuroendocrine Tumors: Version 9 American Joint Committee on Cancer Staging System for Gastroenteropancreatic Neuroendocrine Tumors." *CA: A Cancer Journal for Clinicians*, 2024.
+- Daskalakis, K., et al. "The Risk of Lymph Node Metastases and Their Impact on Survival in Patients With Appendiceal Neuroendocrine Neoplasms: A Systematic Review and Meta-Analysis of Adult and Paediatric Patients." *Endocrine*, 2020.
+- Holmager, P., et al. "Appendiceal Neuroendocrine Neoplasms: An Update for 2023." *Current Oncology Reports*, 2024.
+- Nesti, C., et al. "Hemicolectomy Versus Appendectomy for Patients With Appendiceal Neuroendocrine Tumours 1-2 cm in Size: A Retrospective, Europe-Wide, Pooled Cohort Study." *The Lancet Oncology*, vol. 24, no. 2, 2023, pp. 187-194.
+- Raikot, S. R., et al. "Appendectomy vs Right Hemicolectomy for Pediatric Neuroendocrine Tumor of the Appendix in a National Cohort: A Call to Further Decrease Colectomy." *Journal of the American College of Surgeons*, 2025.
+- Rault-Petit, B., et al. "Current Management and Predictive Factors of Lymph Node Metastasis of Appendix Neuroendocrine Tumors: A National Study From the French Group of Endocrine Tumors (GTE)." *Annals of Surgery*, 2019.
+- Tsilimigras, D. I., et al. "Appendiceal Neuroendocrine Tumors: Prognostic Role of Mesoappendiceal Invasion and Implications for Recommending Right Hemicolectomy Versus Simple Appendectomy." *Annals of Surgical Oncology*, 2025.
