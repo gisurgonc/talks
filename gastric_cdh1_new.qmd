@@ -71,19 +71,13 @@ Gamble *JAMA Surg* 2021
 
 ## Variant spectrum and classification
 
-+-------------------------------------------+------------------------+
-| **Variant type (103 unique variants)**    | **Share**              |
-+===========================================+========================+
-| Frameshift                                | 36.9%                  |
-+-------------------------------------------+------------------------+
-| Splice site                               | 23.3%                  |
-+-------------------------------------------+------------------------+
-| Nonsense                                  | 22.3%                  |
-+-------------------------------------------+------------------------+
-| Deletion of one or more exons             | 9.7%                   |
-+-------------------------------------------+------------------------+
-| Missense affecting splicing               | 5.8%                   |
-+-------------------------------------------+------------------------+
+| **Variant type (103 unique variants)** | **Share** |
+|----------------------------------------|-----------|
+| Frameshift                             | 36.9%     |
+| Splice site                            | 23.3%     |
+| Nonsense                               | 22.3%     |
+| Deletion of one or more exons          | 9.7%      |
+| Missense affecting splicing            | 5.8%      |
 
 - Pathogenic/likely pathogenic (P/LP) variants are truncating; a missense variant is P/LP only when it is shown to disrupt splicing (ClinGen *CDH1* expert panel; Luo et al. 2023).
 - Testing must include deletion/duplication analysis.
@@ -99,19 +93,13 @@ A variant of uncertain significance is **not** an indication for PTG (IGCLC 2020
 
 ## Family history is the strongest modifier of gastric risk
 
-+------------------------------------------+-------------------------------+----------------------+
-| Affected first-degree relatives with DGC | Gastric-cancer risk to age 80 | Ref                  |
-+==========================================+===============================+======================+
-| Irrespective of FHx                      | \~7–10%                       | \[4\]\[35\]          |
-+------------------------------------------+-------------------------------+----------------------+
-| None                                     | \~10%                         | \[35\]               |
-+------------------------------------------+-------------------------------+----------------------+
-| 1                                        | \~18%                         | \[35\]               |
-+------------------------------------------+-------------------------------+----------------------+
-| 2                                        | \~28%                         | \[35\]               |
-+------------------------------------------+-------------------------------+----------------------+
-| 3                                        | \~38% (95% CI 25–64%)         | \[35\]\[37\]         |
-+------------------------------------------+-------------------------------+----------------------+
+| Affected first-degree relatives with DGC | Gastric-cancer risk to age 80 | Ref |
+|----|----|----|
+| Irrespective of FHx | \~7–10% | \[4\]\[35\] |
+| None | \~10% | \[35\] |
+| 1 | \~18% | \[35\] |
+| 2 | \~28% | \[35\] |
+| 3 | \~38% (95% CI 25–64%) | \[35\]\[37\] |
 
 ```         
    3 FDRs │██████████████████████████████████████  ~38%
@@ -128,15 +116,11 @@ A variant of uncertain significance is **not** an indication for PTG (IGCLC 2020
 
 ## Phenotype
 
-+------------------------+------------------------------------------------------------------------------------------------------------------------------+
-| **Feature**            | **Key facts**                                                                                                                |
-+========================+==============================================================================================================================+
-| Diffuse gastric cancer | Average age at presentation 47–49 years (NCCN v1.2026); deaths reported in the teens                                         |
-+------------------------+------------------------------------------------------------------------------------------------------------------------------+
-| Lobular breast cancer  | Lifetime risk 37–55%; average age 51–54 years (NCCN)                                                                         |
-+------------------------+------------------------------------------------------------------------------------------------------------------------------+
-| *CTNNA1*               | Second HDGC gene, about 2% of cases; only truncating variants confer risk; gastric risk lower than *CDH1* (Lobo et al. 2026) |
-+------------------------+------------------------------------------------------------------------------------------------------------------------------+
+| **Feature** | **Key facts** |
+|----|----|
+| Diffuse gastric cancer | Average age at presentation 47–49 years (NCCN v1.2026); deaths reported in the teens |
+| Lobular breast cancer | Lifetime risk 37–55%; average age 51–54 years (NCCN) |
+| *CTNNA1* | Second HDGC gene, about 2% of cases; only truncating variants confer risk; gastric risk lower than *CDH1* (Lobo et al. 2026) |
 
 ::: notes
 Terminology: HDGC = P/LP variant plus diffuse gastric cancer in the individual or family; hereditary lobular breast cancer (HLBC) = variant with lobular breast cancer only; HDGC-like = clinical criteria met, no variant found.
@@ -271,15 +255,11 @@ Caveats: the intermediate values are read from the published figure; confidence 
 
 ## How it is done
 
-+------------------------+------------------------------------------------------------------------------+---------------------------------------------------------------------------+
-| **Protocol**           | **Random biopsies**                                                          | **Notes**                                                                 |
-+========================+==============================================================================+===========================================================================+
-| Cambridge (IGCLC 2020) | 28–30 across cardia, fundus, body, transitional zone, antrum, prepylorus     | At least 30 minutes, high-definition white light; targeted biopsies first |
-+------------------------+------------------------------------------------------------------------------+---------------------------------------------------------------------------+
-| Modified Cambridge     | 24 (prepylorus 2, antrum 4, transitional zone 4, body 6, fundus 4, cardia 4) | Protocol referenced by NCCN                                               |
-+------------------------+------------------------------------------------------------------------------+---------------------------------------------------------------------------+
-| Bethesda (NIH)         | 88 (4 from each of 22 stations)                                              | Higher yield; NCCN restricts to research settings                         |
-+------------------------+------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+| **Protocol** | **Random biopsies** | **Notes** |
+|----|----|----|
+| Cambridge (IGCLC 2020) | 28–30 across cardia, fundus, body, transitional zone, antrum, prepylorus | At least 30 minutes, high-definition white light; targeted biopsies first |
+| Modified Cambridge | 24 (prepylorus 2, antrum 4, transitional zone 4, body 6, fundus 4, cardia 4) | Protocol referenced by NCCN |
+| Bethesda (NIH) | 88 (4 from each of 22 stations) | Higher yield; NCCN restricts to research settings |
 
 Elements of a high-quality examination (NCCN): high-definition white light inspection of the entire stomach, clearance of all mucus and debris, assessment of distensibility, targeted cold-forceps biopsy of any abnormality.
 
@@ -289,19 +269,13 @@ Per endoscopy, the Bethesda protocol detected SRCC in 36% versus 15% with Cambri
 
 ## What endoscopy misses
 
-+--------------------------------------------+-----------------------------+--------------------------------------------+
-| **Cohort**                                 | **SRCC found at endoscopy** | **SRCC in gastrectomy specimen**           |
-+============================================+=============================+============================================+
-| Cambridge (Lee 2023; 92 carriers)          | 53%                         | 26 of 28 (93%)                             |
-+--------------------------------------------+-----------------------------+--------------------------------------------+
-| NIH (Asif 2023; 270 patients)              | 37% at first endoscopy      | 39 of 42 endoscopy-negative patients (93%) |
-+--------------------------------------------+-----------------------------+--------------------------------------------+
-| Memorial Sloan Kettering (Laszkowska 2023) | 20%                         | 50 of 58 (86%)                             |
-+--------------------------------------------+-----------------------------+--------------------------------------------+
-| Netherlands (van Dieren 2020)              | 50%                         | 26 of 30                                   |
-+--------------------------------------------+-----------------------------+--------------------------------------------+
-| Systematic review (Khiabany 2024)          | 32%                         | 81% of endoscopy-negative patients         |
-+--------------------------------------------+-----------------------------+--------------------------------------------+
+| **Cohort** | **SRCC found at endoscopy** | **SRCC in gastrectomy specimen** |
+|----|----|----|
+| Cambridge (Lee 2023; 92 carriers) | 53% | 26 of 28 (93%) |
+| NIH (Asif 2023; 270 patients) | 37% at first endoscopy | 39 of 42 endoscopy-negative patients (93%) |
+| Memorial Sloan Kettering (Laszkowska 2023) | 20% | 50 of 58 (86%) |
+| Netherlands (van Dieren 2020) | 50% | 26 of 30 |
+| Systematic review (Khiabany 2024) | 32% | 81% of endoscopy-negative patients |
 
 - Per-biopsy yield in Cambridge: targeted 8.7%, random 0.7%. Omitting random biopsies would have missed 42% of diagnoses.
 - Superficial biopsies cannot distinguish pT1a from pT1b.
@@ -315,17 +289,12 @@ Per endoscopy, the Bethesda protocol detected SRCC in 36% versus 15% with Cambri
 
 ## Outcomes under surveillance
 
-+----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
-| **Cohort**                                               | **Follow-up**          | **Cancers beyond pT1a**                                                                            |
-+==========================================================+========================+====================================================================================================+
-| NIH (Asif 2023): 120 on surveillance                     | Median 31 months       | 2 (both pT3N0, both heralded by a new ulcer); no stage III/IV, no deaths                           |
-+----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
-| Cambridge (Lee 2023): 36 continuing after SRCC diagnosis | Median 22 months       | 61% without progression; 1 advanced cancer in a patient who had declined surgery 3.5 years earlier |
-+----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
-| Massachusetts General (Li 2026): 40 on surveillance      | Up to median 5.1 years | 2, both resected; no deaths                                                                        |
-+----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
-| France (Benusiglio 2025): 20 carriers                    | Mean 62 months         | None, including 6 with known pT1a foci                                                             |
-+----------------------------------------------------------+------------------------+----------------------------------------------------------------------------------------------------+
+| **Cohort** | **Follow-up** | **Cancers beyond pT1a** |
+|----|----|----|
+| NIH (Asif 2023): 120 on surveillance | Median 31 months | 2 (both pT3N0, both heralded by a new ulcer); no stage III/IV, no deaths |
+| Cambridge (Lee 2023): 36 continuing after SRCC diagnosis | Median 22 months | 61% without progression; 1 advanced cancer in a patient who had declined surgery 3.5 years earlier |
+| Massachusetts General (Li 2026): 40 on surveillance | Up to median 5.1 years | 2, both resected; no deaths |
+| France (Benusiglio 2025): 20 carriers | Mean 62 months | None, including 6 with known pT1a foci |
 
 ::: callout-warning
 Follow-up is short, cohorts are selected, and crossover to surgery is frequent. The Cambridge group reported a pT4aN1 cancer with minimal mucosal involvement in a patient who had declined gastrectomy (Wu et al. 2026). Surveillance trades surgical morbidity for a small, incompletely quantified risk of a missed advanced cancer.
@@ -349,17 +318,12 @@ Follow-up is short, cohorts are selected, and crossover to surgery is frequent. 
 
 ## Guideline positions
 
-+-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
-|                                               | **IGCLC 2020**                                                                                                           | **NCCN v1.2026**                                                                                                  |
-+===============================================+==========================================================================================================================+===================================================================================================================+
-| Default                                       | PTG recommended for P/LP carriers from families with confirmed diffuse gastric cancer, regardless of endoscopic findings | Shared decision-making between gastrectomy and surveillance unless a recommended-gastrectomy criterion is present |
-+-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
-| Timing                                        | Generally age 20–30; not advised over 70                                                                                 | Individualized by a multidisciplinary team, including for patients under 18                                       |
-+-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
-| Lobular-breast-only families                  | Surveillance; PTG considered                                                                                             | Not stratified separately                                                                                         |
-+-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
-| Variant of uncertain significance / HDGC-like | Surveillance; PTG not advised                                                                                            | Tailored surveillance                                                                                             |
-+-----------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------+
+|   | **IGCLC 2020** | **NCCN v1.2026** |
+|----|----|----|
+| Default | PTG recommended for P/LP carriers from families with confirmed diffuse gastric cancer, regardless of endoscopic findings | Shared decision-making between gastrectomy and surveillance unless a recommended-gastrectomy criterion is present |
+| Timing | Generally age 20–30; not advised over 70 | Individualized by a multidisciplinary team, including for patients under 18 |
+| Lobular-breast-only families | Surveillance; PTG considered | Not stratified separately |
+| Variant of uncertain significance / HDGC-like | Surveillance; PTG not advised | Tailored surveillance |
 
 ::: notes
 An IGCLC consensus meeting was held in 2024 and an updated guideline is anticipated; no published update was identified when this lecture was prepared. Check before presenting.
@@ -384,19 +348,13 @@ Minimally invasive cases at Memorial Sloan Kettering retrieved more nodes (media
 
 ## Perioperative outcomes
 
-+------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
-| **Series**                                     | **n**    | **Major morbidity**      | **Leak**           | **Mortality**    | **SRCC in specimen**                    |
-+================================================+==========+==========================+====================+==================+=========================================+
-| Strong 2017 (Memorial Sloan Kettering)         | 41       | 27% needing intervention | —                  | 1 patient (2.5%) | 85%                                     |
-+------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
-| Vos 2020 (Memorial Sloan Kettering)            | 101      | 16% at 30 days           | 3 needing drainage | 1 patient        | 89% with family history; 4 of 6 without |
-+------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
-| Bres 2022 (French network)                     | 77       | 20.8% severe             | —                  | —                | 54.5%                                   |
-+------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
-| Gallanis 2025 (NIH, enhanced recovery pathway) | 150      | 11.3%                    | 7.3%               | 0                | 88%                                     |
-+------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
-| Lim 2024 (systematic review)                   | 353      | 19.2%                    | 4.5%               | 0.3%             | 88.6%                                   |
-+------------------------------------------------+----------+--------------------------+--------------------+------------------+-----------------------------------------+
+| **Series** | **n** | **Major morbidity** | **Leak** | **Mortality** | **SRCC in specimen** |
+|----|----|----|----|----|----|
+| Strong 2017 (Memorial Sloan Kettering) | 41 | 27% needing intervention | — | 1 patient (2.5%) | 85% |
+| Vos 2020 (Memorial Sloan Kettering) | 101 | 16% at 30 days | 3 needing drainage | 1 patient | 89% with family history; 4 of 6 without |
+| Bres 2022 (French network) | 77 | 20.8% severe | — | — | 54.5% |
+| Gallanis 2025 (NIH, enhanced recovery pathway) | 150 | 11.3% | 7.3% | 0 | 88% |
+| Lim 2024 (systematic review) | 353 | 19.2% | 4.5% | 0.3% | 88.6% |
 
 - In the French network, age 40 or older and low-volume centers predicted severe morbidity.
 - A second systematic review (Khiabany 2024; 430 patients) found anastomotic stricture and leak to be the most frequently reported complications.
@@ -419,21 +377,14 @@ Mortality after PTG is 1% or less, and gastric cancer risk after a complete gast
 
 ## A working framework
 
-+------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
-| **Risk profile**                                                                               | **Estimated advanced gastric cancer risk** | **Approach**                                                            |
-+================================================================================================+============================================+=========================================================================+
-| pT1b or deeper, alarm symptoms, or worrisome endoscopic findings                               | Presumed established cancer                | **Gastrectomy recommended** regardless of family history (NCCN)         |
-+------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
-| P/LP variant, two or more affected first-degree relatives, or early-onset deaths in the family | About 28–38% or higher                     | **PTG favored** ; IGCLC recommends, typically age 20–30                 |
-+------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
-| P/LP variant, one affected first- or second-degree relative                                    | About 18%                                  | Equipoise; either strategy after structured shared decision-making      |
-+------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
-| P/LP variant, no gastric cancer in family (lobular-breast-only or incidental)                  | About 7–10%                                | **Surveillance reasonable as initial strategy** ; PTG remains an option |
-+------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
-| Variant of uncertain significance; HDGC-like family                                            | Undefined                                  | Surveillance; **PTG not advised**                                       |
-+------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
-| Age over 70 or major comorbidity                                                               | Competing risks dominate                   | Surveillance; PTG generally not advised                                 |
-+------------------------------------------------------------------------------------------------+--------------------------------------------+-------------------------------------------------------------------------+
+| **Risk profile** | **Estimated advanced gastric cancer risk** | **Approach** |
+|----|----|----|
+| pT1b or deeper, alarm symptoms, or worrisome endoscopic findings | Presumed established cancer | **Gastrectomy recommended** regardless of family history (NCCN) |
+| P/LP variant, two or more affected first-degree relatives, or early-onset deaths in the family | About 28–38% or higher | **PTG favored** ; IGCLC recommends, typically age 20–30 |
+| P/LP variant, one affected first- or second-degree relative | About 18% | Equipoise; either strategy after structured shared decision-making |
+| P/LP variant, no gastric cancer in family (lobular-breast-only or incidental) | About 7–10% | **Surveillance reasonable as initial strategy** ; PTG remains an option |
+| Variant of uncertain significance; HDGC-like family | Undefined | Surveillance; **PTG not advised** |
+| Age over 70 or major comorbidity | Competing risks dominate | Surveillance; PTG generally not advised |
 
 ::: callout-note
 This table is a teaching synthesis of IGCLC 2020, NCCN v1.2026, Ryan et al. 2024, and Corso, Davis, and Strong 2024. It is not a validated algorithm. NCCN itself does not stratify by family history; it defines when gastrectomy is recommended and leaves the remainder to shared decision-making.

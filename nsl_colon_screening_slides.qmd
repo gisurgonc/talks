@@ -1,0 +1,405 @@
+---
+title: "Colon Cancer Sreeening Opportunities"
+format: 
+  revealjs:
+    slide-number: c/t
+    smaller: true
+    width: 1600
+    height: 900
+    scrollable: true
+    fig-width: 9
+    fig-height: 4.2
+    fig-align: center
+    logo: "atriumlogo.jpg"
+    footer: "[GI Surgical Oncology Talks](https://gisurgonc.github.io/talks/)"
+    css: "lci_styles.css"
+    theme: [simple, lci.scss]
+    echo: false
+
+
+editor: visual
+bibliography: colon-screening.bib
+# csl: american-medical-association.csl   # optional: download the CSL file and uncomment for numbered AMA citations
+link-citations: true
+#engine: knitr
+slide-level: 2
+execute:
+  echo: false
+  warning: false
+  message: false
+#format:
+#  revealjs:
+#    theme: simple
+#    slide-number: true
+#    smaller: true
+#    scrollable: true
+#    fig-width: 9
+#    fig-height: 4.2
+#    fig-align: center
+#  beamer:
+#    aspectratio: 169
+#    fontsize: 10pt
+#    fig-width: 8
+#    fig-height: 3.3
+#    fig-align: center
+#  pdf:
+#    includes:
+#      in-header: "preamble.tex"
+#  pptx: 
+#    reference-doc: talks.pptx
+---
+
+```{r, setup}
+library(ggplot2)
+```
+
+## Key messages
+
+- Adults aged 45-49 are the least-screened age group: 33.7% were up to date in 2023, against 20.8% in 2019 [@star2025].
+- Black adults report screening at the same rate as White adults (64% in 2023), yet CRC mortality is 40% higher in Black men and 25% higher in Black women [@saka111].
+- Uninsured adults, recent immigrants, and safety-net patients have the lowest screening prevalence of any groups measured [@siegel233; @amboree671].
+- Alaska Native people carry the highest CRC incidence and mortality in the United States [@siegel233; @kratzer120].
+- Mailed FIT outreach plus patient navigation, with completed follow-up colonoscopy, is the best-supported route to closing these gaps [@dougherty1645; @chua2026].
+
+## Why the gaps matter
+
+- In 2021, 59% of US adults aged 45 and older were up to date with CRC screening [@siegel233].
+- The national goal is 80% screened in every community [@siddiquee2436358].
+- Modelling of an 80% screening rate projected 277,000 cancers and 203,000 deaths averted through 2030 [@meester2281].
+- The remaining gap is concentrated in identifiable groups, which is where outreach yields the most.
+
+# Adults aged 45-49
+
+## Screening now starts at 45
+
+- The American Cancer Society issued a qualified recommendation to start at age 45 in 2018 [@wolf250].
+- The USPSTF added a grade B recommendation for ages 45-49 in 2021, which brought required insurance coverage [@davidson1965; @siddiquee2436358].
+- USPSTF modelling: starting at 45 rather than 50 adds 22-27 life-years and averts about 1 CRC death per 1,000 adults screened [@davidson1965].
+- The US Multi-Society Task Force also recommends starting at 45 for all average-risk adults [@patel57].
+
+## Uptake at 45-49 rose only after 2021
+
+```{r, eval=T}
+#| label: age4549-trend
+d <- data.frame(
+  year = factor(rep(c(2019, 2021, 2023), 3)),
+  measure = rep(c("Any up-to-date screening", "Colonoscopy", "Stool-based test"), each = 3),
+  pct = c(20.8, 19.7, 33.7, 19.5, 17.8, 27.7, 1.3, 2.7, 7.1)
+)
+ggplot(d, aes(year, pct, fill = measure)) +
+  geom_col(position = position_dodge(width = 0.8), width = 0.75) +
+  geom_text(aes(label = pct), position = position_dodge(width = 0.8),
+            vjust = -0.4, size = 3.5) +
+  scale_y_continuous(limits = c(0, 45)) +
+  scale_fill_manual(values = c("#1B4F72", "#5DADE2", "#D95F02")) +
+  labs(x = "National Health Interview Survey year",
+       y = "Adults aged 45-49 (%)", fill = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "top")
+```
+
+Source: National Health Interview Survey data reported by @star2025. Screening in other age groups stayed mostly stable.
+
+## Two of three adults aged 45-49 remain unscreened
+
+- In 2021, fewer than 4 million of 19 million eligible adults aged 45-49 were up to date [@star613].
+- Stool testing is underused: 7.1% in 2023 [@star2025].
+- Among commercially insured adults aged 45-49, only 11.5% were screened in the 20 months after the USPSTF change, with larger gains in metropolitan and higher-income areas [@siddiquee2436358].
+- Clinician recommendation reached only 13.8% of unscreened adults aged 45-49 in 2023 [@hong2025].
+
+::: notes
+The 33.7% figure restricts stool DNA testing to people who had ever had a stool blood test, for consistency with the 2019 survey. Without that restriction the 2023 estimate is 37%.
+:::
+
+## Within 45-49, access determines who is screened
+
+- Uninsured: 7.6% up to date in 2021 [@star613].
+- Less than a high school diploma: 15.4% in 2021 [@star613].
+- Asian adults: 13.1% in 2021 [@star613].
+- With a usual source of care 41.1% were screened in 2023, against 25.5% without one [@hong2025].
+- Federally qualified health centers gained 1.6 million newly eligible patients aged 45-49 in 2023, a rise of nearly 25% in their eligible population [@zhao2026].
+
+## Early signal: more early-stage cancers found at 45-49
+
+- CRC incidence at ages 45-49 rose 1.1% per year in 2004-2019, then 12.0% per year in 2019-2022 [@schafer824].
+- Local-stage incidence went from 9.4 to 17.5 per 100,000 between 2019 and 2022 [@schafer824].
+- The pattern is consistent with first-time screening detecting cancers earlier.
+- An effect on mortality has not yet been shown.
+
+## What works at 45-49: send the kit by default
+
+```{r, eval=T}
+#| label: galoosian
+d <- data.frame(
+  arm = c("Opt-in: colonoscopy only", "Opt-in: FIT only",
+          "Opt-in: FIT or colonoscopy", "Default mailed FIT"),
+  pct = c(14.5, 16.4, 17.4, 26.2)
+)
+d$arm <- factor(d$arm, levels = d$arm)
+ggplot(d, aes(pct, arm, fill = arm == "Default mailed FIT")) +
+  geom_col(show.legend = FALSE) +
+  geom_text(aes(label = paste0(pct, "%")), hjust = -0.15, size = 4) +
+  scale_fill_manual(values = c("grey65", "#D95F02")) +
+  scale_x_continuous(limits = c(0, 32)) +
+  labs(x = "Screened within 6 months (%)", y = NULL) +
+  theme_minimal(base_size = 13)
+```
+
+Source: randomized trial of 20,509 adults aged 45-49 in one health system [@galoosian2025].
+
+```{=html}
+<!-- OPTIONAL LITERATURE FIGURE. Obtain reuse permission, save the image in a figures folder, then remove the comment markers.
+
+## Screening prevalence by age group, 2019 to 2023
+
+![Star et al., JAMA 2025, Figure.](figures/star-2025-figure.png){height="75%"}
+
+-->
+```
+
+## Screening Prevalence by Age Group
+
+![](images/colon_screen/jld250042f1.jpg)
+
+# Black and African American adults
+
+## A higher burden at every step
+
+- Incidence is 20% higher in Black men and 14% higher in Black women than in White men and women [@saka111].
+- Mortality is 40% higher in Black men and 25% higher in Black women [@saka111].
+- Five-year relative survival is 59% in Black patients and 65% in White patients, and lower at every stage [@saka111].
+- About 20,560 new cases and 7,250 deaths were projected among Black people for 2025 [@saka111].
+- An estimated 19% of the mortality gap is attributed to less screening and 36% to lower stage-specific survival [@giaquinto202].
+
+## Survey parity hides gaps in the screening process
+
+- Self-reported screening was 64% in both Black and White adults aged 45 and older in 2023 [@saka111].
+- Health centers serving mostly Black patients had the lowest screening rates every year from 2014 to 2022 [@zhao2026].
+- Their median rate was 34.7% in 2023, against 41.4% at centers serving mostly White patients [@zhao2026].
+- Their rates also improved more slowly: an annual increase of 0.98%, against 1.75% at centers serving mostly White patients [@zhao2026].
+
+## Colonoscopy quality and follow-up are the modifiable gaps
+
+- In Medicare, 52.8% of Black and 46.2% of White beneficiaries had colonoscopy from physicians with lower polyp detection rates [@fedewa857].
+- Interval cancer risk was higher in Black beneficiaries (hazard ratio 1.32) [@fedewa857].
+- Across US health systems, 56.1% of patients had a colonoscopy within about a year of a positive stool test, with lower rates in Black patients [@mohle2251384].
+- Modelling: equal follow-up and colonoscopy quality would close 49% of the Black-White incidence gap and 59% of the mortality gap [@alagoz2024].
+
+## Organized screening removed the disparity at Kaiser Permanente
+
+```{r, eval=T}
+#| label: kpnc
+d <- data.frame(
+  panel = rep(c("Screening up to date (%)", "CRC deaths per 100,000"), each = 4),
+  period = c("2000", "2019", "2000", "2019",
+             "2007-2009", "2017-2019", "2007-2009", "2017-2019"),
+  group = rep(rep(c("Black members", "White members"), each = 2), 2),
+  value = c(42, 80, 40, 83, 54, 21, 33, 20)
+)
+d$panel <- factor(d$panel, levels = unique(d$panel))
+ggplot(d, aes(period, value, group = group, colour = group)) +
+  geom_line(linewidth = 1.2) +
+  geom_point(size = 3) +
+  geom_text(aes(label = value), vjust = -0.9, size = 3.5, show.legend = FALSE) +
+  facet_wrap(~panel, scales = "free") +
+  expand_limits(y = 0) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
+  scale_colour_manual(values = c("#D95F02", "#1B4F72")) +
+  labs(x = NULL, y = NULL, colour = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "top")
+```
+
+Source: Kaiser Permanente Northern California mailed FIT program [@doubeni796; @may2025].
+
+## Delaware and guideline positions
+
+- Delaware's statewide program raised screening in Black residents from 47.8% to 73.5% between 2001 and 2009 [@grubbs1928; @may2025].
+- CRC mortality in Black residents fell from 31.2 to 18.0 per 100,000, against 19.5 to 16.9 in White residents [@grubbs1928; @may2025].
+- The USPSTF makes no race-specific recommendation but urges clinicians to ensure Black patients receive screening, follow-up, and treatment [@davidson1965].
+- The ACG guideline calls for dedicated outreach to increase screening in Black adults [@shaukat458].
+
+## CRC Death Rates in Black and White Individuals 1969 to 2022
+
+![](images/colon_screen/41575_2025_1087_Fig3_HTML.jpg)
+
+```{=html}
+<!-- OPTIONAL LITERATURE FIGURE. Obtain reuse permission, save the image in a figures folder, then remove the comment markers.
+
+## CRC death rates in Black and White individuals, 1969 to 2022
+
+![May et al., Nat Rev Gastroenterol Hepatol 2025, Figure 3.](figures/may-2025-figure3.png){height="75%"}
+
+-->
+```
+
+# Other vulnerable populations
+
+## The lowest-screened groups in national survey data
+
+```{r, eval=T}
+#| label: lowest-groups
+d <- data.frame(
+  group = c("All adults 45 and older", "Age 50-54", "Asian adults",
+            "Less than high school", "In the US under 10 years",
+            "Uninsured", "Age 45-49", "Age 45-49 and uninsured"),
+  pct = c(59, 50, 50, 48, 29, 21, 20, 7.6)
+)
+d$group <- reorder(d$group, d$pct)
+ggplot(d, aes(pct, group)) +
+  geom_col(fill = "#1B4F72") +
+  geom_vline(xintercept = 80, linetype = "dashed") +
+  geom_text(aes(label = paste0(pct, "%")), hjust = -0.15, size = 3.5) +
+  scale_x_continuous(limits = c(0, 90)) +
+  labs(x = "Up to date with CRC screening, 2021 (%)", y = NULL) +
+  theme_minimal(base_size = 13)
+```
+
+Source: National Health Interview Survey 2021 [@siegel233; @star613]. Dashed line: 80% national goal.
+
+## Uninsured and safety-net patients
+
+- Screening was below 50% in 2021 among adults without a usual source of care and among uninsured adults [@sabatinoe94].
+- In federally qualified health centers, 40.2% of patients were screened in 2020, against 72.3% of the general population [@amboree671].
+- Health center patients make up 14.7% of all under-screened US adults [@amboree671].
+- The median health center screening rate was 41.2% in 2022 and 38.9% in 2023, the first year that counted ages 45-49 [@zhao2026].
+
+## Health center share of the under-screened US population
+
+![](images/colon_screen/ioi240015f3.jpg)
+
+```{=html}
+<!-- OPTIONAL LITERATURE FIGURE. Obtain reuse permission, save the image in a figures folder, then remove the comment markers.
+
+## Health center share of the under-screened US population
+
+![Amboree et al., JAMA Intern Med 2024, Figure 3.](figures/amboree-2024-figure3.png){height="75%"}
+
+-->
+```
+
+## American Indian and Alaska Native people
+
+- Alaska Native incidence is 88.5 per 100,000, against 35.7 in White people [@siegel233].
+- Alaska Native mortality is 35.9 per 100,000, against 13.1 in White people [@siegel233].
+- CRC death rates are 46% higher in American Indian and Alaska Native men than in White men [@siegel233].
+- The incidence gap with White people widened from 21% to 41% over a decade [@siegel233].
+- Early-onset incidence in Alaska Native adults aged 20-49 rose from 18.8 to 34.8 per 100,000 [@kratzer120].
+
+## Rural residents, recent immigrants, Asian and Hispanic adults
+
+- Rural residents are less likely to be screened than urban residents (pooled odds ratio 0.81) [@sepassie431].
+- People living in the US for under 10 years: 29% up to date in 2021 [@siegel233].
+- Asian adults: 50% up to date in 2021, the lowest of the major racial and ethnic groups reported [@siegel233].
+- Hispanic adults aged 45-49: 25.3% up to date in 2023 [@star2025].
+
+
+
+## What Works modeling
+
+![](images/colon_screen/ANNALS2400910ff1.jpg)
+
+## Stool test first or colonoscopy first? Ages 45–59
+
+| **Strategy from age 45** | **Life-years gained per 1,000** | **CRC deaths relative to no screening** | **Lifetime colonoscopies per 1,000** | **Lifetime cost per person** |
+|---------------|---------------|---------------|---------------|---------------|
+| Colonoscopy every 10 years | 337 | 0.19 | About 4,000 | \$5,221 |
+| Annual FIT | 318 | 0.25 | About 2,000 | \$3,575 |
+| Stool DNA-FIT every 3 years | 303 | 0.27 | About 1,900 | \$6,566 |
+
+Models assume full participation; no screening costs \$5,997 per person. Life-years gained: @knudsen1998. Other columns: @ladabaum1610.
+
+- Starting at 45 instead of 50 costs \$7,700 per quality-adjusted life-year (QALY) with annual FIT and \$33,900 with colonoscopy [@ladabaum137].
+- At 60% uptake, or 60% follow-up colonoscopy after a positive FIT, the gain from annual FIT falls from 125–163 to 75–98 QALYs per 1,000 [@vandenputtelaar368].
+- Ages 50–69, invitation trial: 39.9% took up FIT and 31.8% colonoscopy; 10-year CRC mortality was 0.24% and 0.22% [@castells1231].
+
+::: notes
+No model or trial reports ages 45–59 as a single band. The table gives lifetime results for cohorts that start screening at 45. Life-years gained come from the CISNET models, with screening to age 75; the other columns come from a separate single model. The trial enrolled ages 50–69, and no trial has randomized adults aged 45–49.
+
+Colonoscopy and annual FIT both cost less than no screening. Both are more effective and less costly than stool DNA-FIT every 3 years, which costs \$6,300 per QALY gained against no screening. Colonoscopy instead of annual FIT costs \$729,500 per additional QALY [@ladabaum1610].
+
+Annual FIT at 45–49 followed by colonoscopy from 50 costs \$2,500 per QALY gained against colonoscopy from 50 [@ladabaum137].
+
+Advanced neoplasia at screening colonoscopy: 5.0% at 45–49, 6.2% at 50–54, 7.0% at 55–59 [@liang742].
+
+Offered a choice at 45–49, 12.0% chose colonoscopy and 5.6% chose FIT [@galoosian2025].
+:::
+
+## Mailed FIT outreach and patient navigation
+
+- Stool-test outreach: relative risk 2.26, an absolute gain of 22 percentage points across US trials [@dougherty1645].
+- Patient navigation: relative risk 2.01, an absolute gain of 18 percentage points [@dougherty1645].
+- Multicomponent programs gained 19 points; single-component programs gained 6 [@dougherty1645].
+- Mailed outreach raised screening by 28 points, with about 3.6 people invited per additional person screened [@jager2489].
+
+## Mailed FIT trial
+
+![](images/colon_screen/joi250049f2.jpg)
+
+## Mailed FIT in uninsured and health center populations
+
+```{r,eval=T}
+#| label: safety-net-trials
+d <- data.frame(
+  trial = c(rep("Uninsured safety-net patients (Gupta 2013)", 3),
+            rep("Community health centers (SCORE 2024)", 2)),
+  arm = c("Usual care", "Colonoscopy outreach", "Mailed FIT outreach",
+          "Usual care", "Centralized mailed FIT + navigation"),
+  pct = c(12.1, 24.6, 40.7, 9.7, 30.0)
+)
+d$trial <- factor(d$trial, levels = unique(d$trial))
+d$arm <- factor(d$arm, levels = c("Usual care", "Colonoscopy outreach",
+                                  "Mailed FIT outreach",
+                                  "Centralized mailed FIT + navigation"))
+ggplot(d, aes(pct, arm, fill = arm == "Usual care")) +
+  geom_col(show.legend = FALSE) +
+  geom_text(aes(label = paste0(pct, "%")), hjust = -0.15, size = 3.5) +
+  facet_wrap(~trial, ncol = 1, scales = "free_y") +
+  scale_fill_manual(values = c("#D95F02", "grey65")) +
+  scale_x_continuous(limits = c(0, 50)) +
+  labs(x = "Screening completed (%)", y = NULL) +
+  theme_minimal(base_size = 13)
+```
+
+Sources: @gupta1725; @reulande2446693.
+
+## How the program is delivered changes the result
+
+- Clinic-run mailing in health centers (STOP CRC) raised screening by 3.8 percentage points; clinics mailed kits to 21-82% of eligible patients [@coronado1174].
+- Centralized mailing with navigation (SCORE) raised screening from 9.7% to 30.0% at 6 months [@reulande2446693].
+- Among rural Medicaid enrollees, mailed FIT plus navigation gave 11.8% screened against 4.5% [@coronado2025].
+- Over 3 years, the full screening process was completed by 28.0% with FIT outreach, 38.4% with colonoscopy outreach, and 10.7% with usual care [@singal806].
+- A CDC-sponsored summit sets out the operating components of a mailed FIT program [@gupta283].
+
+## A positive stool test is not a completed screen
+
+- Follow-up colonoscopy is completed by 47.8% of patients without an intervention and 69.1% with one [@chua2026].
+- Patient navigation raises completion (relative risk 1.24) [@chua2026].
+- Colonoscopy at 10-12 months after a positive FIT: odds ratio 1.48 for any CRC and 1.97 for advanced-stage CRC [@corley1631].
+- Beyond 12 months: odds ratio 2.25 for any CRC and 3.22 for advanced-stage CRC [@corley1631].
+- In a veterans cohort, colonoscopy delayed to 19 months or later was associated with higher CRC mortality [@sanmiguel1997].
+
+## Where the opportunity is greatest
+
+| Population | Screening gap | Best-supported action |
+|------------------------|------------------------|------------------------|
+| Ages 45-49 | 33.7% up to date (2023) | Default mailed FIT; clinician recommendation |
+| Black adults | Lower-quality colonoscopy, less follow-up | Organized outreach; navigation to colonoscopy |
+| Uninsured, health center patients | About 40% screened | Centralized mailed FIT plus navigation |
+| Alaska Native and American Indian people | Highest incidence and mortality | Support for tribal health care; trials needed |
+| Recent immigrants, rural residents | 29% (under 10 years in US) | Mailed FIT plus navigation |
+
+Sources: @star2025; @galoosian2025; @alagoz2024; @amboree671; @reulande2446693; @kratzer120; @coronado2025; @siegel233.
+
+## Limits of the evidence
+
+- Survey screening rates are self-reported; record-based rates in health centers are far lower [@amboree671; @zhao2026].
+- The Kaiser Permanente and Delaware results are before-and-after comparisons, not randomized trials [@doubeni796; @grubbs1928].
+- The only large trial in adults aged 45-49 enrolled a mostly privately insured population [@galoosian2025].
+- Randomized evidence in American Indian and Alaska Native communities remains sparse.
+- Most outreach trials measure one-time test completion, not repeat testing or cancer outcomes [@singal806].
+
+## References {.allowframebreaks .scrollable}
+
+::: {#refs}
+:::
