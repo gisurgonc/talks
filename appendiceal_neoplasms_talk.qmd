@@ -190,7 +190,7 @@ NCCN also notes that appendiceal tumors are more common among patients with comp
 
 ## Classification: four groups, four behaviors
 
-```{mermaid}         
+```{mermaid, eval=F}         
 flowchart LR
   A["Appendiceal neoplasm"] --> B["Epithelial"]
   A --> C["Neuroendocrine"]
@@ -345,7 +345,7 @@ Extensive prior dissection predicted worse survival in Sugarbaker's series becau
 - Nodal metastases in 0 of 246 LAMN and 0 of 34 HAMN vs 17.8% of adenocarcinomas in 443 right colectomies (Dartigues et al. 2025)
 - 193 pTis/pT3 LAMN after specialist pathology review: **no pseudomyxoma** at a median 6.45 years (Lakmal et al. 2024)
 
-``` {mermaid}        
+``` {mermaid, eval=F}        
 flowchart TD
   P["Pathology review after appendectomy"] --> M["LAMN or HAMN,<br/>appendix only"]
   P --> A["Adenocarcinoma, GCA, or UC-NOS,<br/>appendix only"]
@@ -420,7 +420,7 @@ Follow-up runs to 10 years because pseudomyxoma can appear a decade or more afte
 
 ## Peritoneal disease from LAMN/HAMN: the decision tree
 
-``` {mermaid}  
+``` {mermaid, eval=F}  
 
 
 
@@ -578,7 +578,7 @@ The surgery removes what you can see; the perfusion treats what you cannot. That
 
 ## Technique
 
-``` {mermaid}        
+``` {mermaid, eval=F}        
 flowchart LR
   R["Reservoir<br/>perfusate + drug"] --> P["Roller pump"] --> H["Heat exchanger"] --> I["Inflow catheters"] --> C["Peritoneal cavity<br/>41-43 C<br/>temperature probes"] --> O["Outflow catheters"] --> R
 ```
@@ -784,7 +784,7 @@ The surgical implication: do not delay cytoreduction in low-grade mucinous disea
 
 ## Adenocarcinoma with peritoneal-only disease
 
-```   {mermaid}      
+```   {mermaid, eval=F}      
 flowchart TD
   S["AA / GCA / UC-NOS, peritoneal-only,<br/>or high-grade deposits from LAMN/HAMN"] --> B["Biomarker testing"]
   B --> N["Neoadjuvant systemic therapy<br/>up to 6 months, preferred"]
@@ -873,7 +873,7 @@ Note that stage III (node-positive) survival equals stage I. That observation un
 
 ## Appendiceal NET: management by size
 
-``` {mermaid}        
+``` {mermaid, eval=F}        
 flowchart TD
   A["Well-differentiated NET found<br/>after simple appendectomy"] --> S1["Under 1 cm"] --> O1["No surveillance indicated"]
   A --> S2["1 to 2 cm"] --> O2["Optional surveillance<br/>every 2-5 years"]

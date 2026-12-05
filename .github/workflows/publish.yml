@@ -38,10 +38,10 @@ jobs:
       #    echo "$MERMAID"
 ####################
 
-      - name: Setup mermaid-cli
-        uses: AnimMouse/setup-mermaid-cli@v1
-      - name: convert .mmd to SVG
-        run: mmdc -i diagram.mmd -o diagram.svg
+#      - name: Setup mermaid-cli
+#        uses: AnimMouse/setup-mermaid-cli@v1
+#      - name: convert .mmd to SVG
+#        run: mmdc -i diagram.mmd -o diagram.svg
 
 
       - name: Set up Quarto
