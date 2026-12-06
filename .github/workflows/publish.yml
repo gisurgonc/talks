@@ -14,45 +14,6 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
- #     - name: Render images for every Mermaid diagram in all Markdown files (*.md) in the repo
-#        uses: nielsvaneck/render-md-mermaid@v2
-
-#      - name: Commit rendered png and svg files
-#        uses: stefanzweifel/git-auto-commit-action@v4
-#        with:
-#          file_pattern: "*[.svg,.png]"
-#          commit_message: automatically rendered mermaid diagrams
-
-## Added 12/5 for Mermaid #########
-      # Get Mermaid diagram for the action repository this workflow runs in
-      # Use `nwo` option to change the action repository
-    #  - name: Get Mermaid diagram
-    #    id: mermaid
-    #    uses: imjohnbo/action-to-mermaid@v1.1.0
-
-      # Do something with Mermaid diagram, e.g. update README, output to separate file, etc.
-      #- name: Echo Mermaid diagram
-      #  env:
-      #    MERMAID: ${{ steps.mermaid.outputs.mermaid }}
-      #  run: |-
-      #    echo "$MERMAID"
-####################
-
-#      - name: Setup mermaid-cli
-#        uses: AnimMouse/setup-mermaid-cli@v1
-#      - name: convert .mmd to SVG
-#        run: mmdc -i diagram.mmd -o diagram.svg
-
-
-      - name: Set up Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          tinytex: true
-
-
-
   #### Added Dec 5 ##########################
       - name: Install Chrome Headless Shell for Mermaid
         run: quarto install chrome-headless-shell --no-prompt
