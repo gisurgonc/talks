@@ -51,6 +51,13 @@ jobs:
         with:
           tinytex: true
 
+
+
+  #### Added Dec 5 ##########################
+      - name: Install Chrome Headless Shell for Mermaid
+        run: quarto install chrome-headless-shell --no-prompt
+################
+
       - name: Set up Dependencies
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
