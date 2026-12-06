@@ -2,6 +2,7 @@
 title: "Appendiceal Neoplasms"
 format: 
   revealjs:
+    mermaid-format: svg
     slide-number: c/t
     width: 1600
     height: 900
@@ -19,6 +20,8 @@ format:
 editor: visual
 bibliography: zotero.bib
 ---
+
+
 
 ## Classification of Appendiceal Neoplasms
 

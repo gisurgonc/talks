@@ -1,0 +1,40 @@
+---
+title: "Appendiceal Neoplasms"
+format: 
+  revealjs:
+    mermaid-format: svg
+    slide-number: c/t
+    width: 1600
+    height: 900
+    logo: "atriumlogo.jpg"
+    footer: "[GI Surgical Oncology Talks](https://gisurgonc.github.io/talks/)"
+    css: "lci_styles.css"
+    theme: [simple, lci.scss]
+    echo: false
+  #nanotes_pdf: default
+  pdf:
+    includes:
+      in-header: "preamble.tex"
+  #pptx: 
+    #reference-doc: talks.pptx
+editor: visual
+bibliography: zotero.bib
+---
+
+
+
+## Classification: four groups, four behaviors
+
+```{mermaid, eval=F}         
+flowchart LR
+  A["Appendiceal neoplasm"] --> B["Epithelial"]
+  A --> C["Neuroendocrine"]
+  B --> D["Mucinous neoplasm<br/>LAMN / HAMN<br/>pushing, non-infiltrative"]
+  B --> E["Adenocarcinoma<br/>mucinous, non-mucinous,<br/>signet ring cell"]
+  B --> F["Goblet cell<br/>adenocarcinoma"]
+  C --> G["NET G1-G3, NEC, MiNEN"]
+  D --> H["Spreads to peritoneum;<br/>nodes essentially never"]
+  E --> I["Spreads to nodes<br/>and peritoneum"]
+  F --> I
+  G --> J["Nodal risk rises with size;<br/>distant spread rare"]
+```
