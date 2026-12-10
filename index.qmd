@@ -24,6 +24,8 @@ title: "GI Surgical Oncology"
 
 [LCI Esophageal Cancer Treatment](EsoCa_treatment.qmd)
 
+[Esophagectomy](esophagectomy_talk.qmd)
+
 # Acute Care Surgery of the GI Cancer Patient
 
 [Esophageal Cancer Acute Care Surgery](acs_gi_cancers.qmd)

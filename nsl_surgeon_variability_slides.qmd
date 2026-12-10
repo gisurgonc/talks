@@ -1,0 +1,872 @@
+---
+title: "Colon Cancer Sreeening Opportunities"
+format: 
+  revealjs:
+    slide-number: c/t
+    smaller: true
+    width: 1600
+    height: 900
+    scrollable: true
+    fig-width: 9
+    fig-height: 4.2
+    fig-align: center
+    logo: "atriumlogo.jpg"
+    footer: "[GI Surgical Oncology Talks](https://gisurgonc.github.io/talks/)"
+    css: "lci_styles.css"
+    theme: [simple, lci.scss]
+    echo: false
+
+
+editor: visual
+bibliography: colon-screening.bib
+# csl: american-medical-association.csl   # optional: download the CSL file and uncomment for numbered AMA citations
+link-citations: true
+#engine: knitr
+slide-level: 2
+execute:
+  echo: false
+  warning: false
+  message: false
+#format:
+#  revealjs:
+#    theme: simple
+#    slide-number: true
+#    smaller: true
+#    scrollable: true
+#    fig-width: 9
+#    fig-height: 4.2
+#    fig-align: center
+#  beamer:
+#    aspectratio: 169
+#    fontsize: 10pt
+#    fig-width: 8
+#    fig-height: 3.3
+#    fig-align: center
+#  pdf:
+#    includes:
+#      in-header: "preamble.tex"
+pptx: 
+    reference-doc: talks.pptx
+---
+
+```{r, setup}
+library(ggplot2)
+```
+
+
+slides.qmd - Surgeon variability in GI cancer surgery (Quarto: revealjs, beamer PDF, pptx)
+
+title: "The Surgeon as a Source of Outcome Variability"
+subtitle: "Gastrointestinal cancer surgery: evidence and remedies"
+author: "Prepared for a multidisciplinary oncology audience"
+date: today
+bibliography: references.bib
+link-citations: true
+slide-level: 2
+execute:
+echo: false
+warning: false
+message: false
+format:
+revealjs:
+theme: simple
+slide-number: true
+smaller: true
+scrollable: true
+fig-width: 9
+fig-height: 4.6
+beamer:
+aspectratio: 169
+fontsize: 10pt
+fig-width: 5.6
+fig-height: 2.5
+pptx:
+fig-width: 9
+fig-height: 4.6
+suppress-bibliography: true
+
+<!--
+HOW TO USE
+1.	Save this file as slides.qmd next to references.bib.
+2.	quarto render slides.qmd (builds revealjs, beamer PDF, pptx)
+3.	Needs R with knitr, rmarkdown and ggplot2 (3.4 or later),
+and a LaTeX install for the PDF (quarto install tinytex).
+4.	Published figures are NOT embedded (copyright, no files).
+To add a licensed image, save it under figures/ and insert
+a slide such as:
+## Title of the figure slide
+
+<image: name.png>
+5.	All charts below are redrawn with ggplot2 from published
+numbers; each caption names the data source.
+-->
+
+```{r}
+#| label: setup
+#| include: false
+library(ggplot2)
+bs <- if (knitr::is_latex_output()) 9 else 16
+ts <- bs / 3.2
+theme_set(theme_minimal(base_size = bs))
+pal <- c("#1b6ca8", "#d1495b", "#66a182", "#edae49")
+f <- function(x) factor(x, levels = unique(x))
+
+bar2 <- function(d, ylab) {
+  ggplot(d, aes(x, y, fill = g)) +
+    geom_col(position = position_dodge(width = 0.8), width = 0.75) +
+    geom_text(aes(label = y), position = position_dodge(width = 0.8),
+              vjust = -0.4, size = ts) +
+    scale_fill_manual(values = pal, name = NULL) +
+    scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
+    labs(x = NULL, y = ylab) +
+    theme(legend.position = "top")
+}
+
+forest <- function(d, xlab) {
+  d$lab <- factor(d$lab, levels = rev(unique(d$lab)))
+  ggplot(d, aes(x = est, y = lab, colour = grp)) +
+    geom_vline(xintercept = 1, linetype = 2) +
+    geom_linerange(aes(xmin = lo, xmax = hi), linewidth = 1) +
+    geom_point(size = 3) +
+    scale_x_log10() +
+    scale_colour_manual(values = pal, name = NULL) +
+    labs(x = xlab, y = NULL) +
+    theme(legend.position = "top")
+}
+
+rangeplot <- function(d, xlab) {
+  d$lab <- factor(d$lab, levels = rev(unique(d$lab)))
+  d$txt <- ifelse(d$lo == d$hi, as.character(d$lo),
+                  paste(d$lo, "to", d$hi))
+  ggplot(d, aes(y = lab)) +
+    geom_linerange(aes(xmin = lo, xmax = hi), linewidth = 3,
+                   colour = pal[1], alpha = 0.5) +
+    geom_point(aes(x = lo), size = 3, colour = pal[1]) +
+    geom_point(aes(x = hi), size = 3, colour = pal[2]) +
+    geom_text(aes(x = hi, label = txt), hjust = -0.3, size = ts) +
+    scale_x_continuous(expand = expansion(mult = c(0.05, 0.25))) +
+    labs(x = xlab, y = NULL)
+}
+
+```
+
+
+## Why the surgeon matters
+•	Glasgow, 645 patients: 13 surgeons compared
+•	Curative resection rate ranged from 40% to 76%
+•	Local recurrence ranged from 0% to 21%
+•	German rectal study: recurrence 4% to 55% by surgeon
+•	Esophagectomy: surgeon volume predicts survival
+•	Colectomy: skill explained 26% of complication variance
+•	Even high-volume surgeons differ two-fold
+[@McArdle1501; @Hermanek559; @Derogar551]
+[@Stulberg960; @Aquina4059]
+Scope of this talk
+•	Sites: esophagus, stomach, pancreas, liver, colon, rectum
+•	Surgeon volume versus hospital volume
+•	Specialization and structured training
+•	Learning curves for new operations
+•	Video-rated technical skill
+•	Oncologic quality: plane, margins, nodes
+•	Remedies: audit, centralization, training, coaching
+•	Evidence is largely observational; sources are cited
+
+
+
+## A simple framework
+
+```{r}
+#| label: framework
+#| fig-cap: "Original schematic for this talk; not reproduced from a publication."
+bx <- data.frame(
+  x = c(1, 3, 5),
+  lab = c("SURGEON\nvolume, training,\nexperience, skill",
+          "OPERATION\nplane, margins,\nnodes, anastomosis",
+          "OUTCOME\nmortality, morbidity,\nrecurrence, survival"))
+ggplot(bx) +
+  geom_tile(aes(x, 2, fill = factor(x)), width = 1.6, height = 1.2) +
+  geom_text(aes(x, 2, label = lab), colour = "white", size = ts,
+            lineheight = 0.95) +
+  annotate("segment", x = c(1.85, 3.85), xend = c(2.15, 4.15),
+           y = 2, yend = 2, linewidth = 1,
+           arrow = arrow(length = unit(0.25, "cm"))) +
+  annotate("label", x = 3, y = 0.7, size = ts,
+           label = "CONTEXT: hospital volume, team, rescue, pathology, case mix") +
+  annotate("segment", x = 3, xend = 3, y = 0.95, yend = 1.35,
+           arrow = arrow(length = unit(0.2, "cm"))) +
+  scale_fill_manual(values = pal[1:3], guide = "none") +
+  coord_cartesian(xlim = c(0, 6), ylim = c(0.3, 2.9)) +
+  theme_void()
+```
+
+
+## Surgeon volume
+Medicare: surgeon volume and mortality
+•	474,108 Medicare patients, 8 procedures, 1998-1999
+•	Surgeon volume inversely related to death in all 8
+•	Low vs high volume, pancreatic resection: OR 3.61
+•	Low vs high volume, esophagectomy: OR 2.30
+•	Surgeon volume carried much of the hospital effect
+•	55% for pancreatic resection, 46% for esophagectomy
+•	Low-volume surgeons did worse at most hospital volumes
+[@Birkmeyer2117]
+
+
+## Surgeon share of the hospital-volume effect
+
+```{r}
+#| label: mediation
+#| fig-cap: "Share of the hospital-volume effect on operative mortality attributable to surgeon volume. Data: @Birkmeyer2117."
+d <- data.frame(
+  proc = c("Aortic valve replacement", "Elective AAA repair",
+           "Pancreatic resection", "CABG", "Esophagectomy",
+           "Cystectomy", "Lung resection"),
+  pct = c(100, 57, 55, 49, 46, 39, 24),
+  gi = c("Other", "Other", "GI cancer", "Other", "GI cancer",
+         "Other", "Other"))
+ggplot(d, aes(reorder(proc, pct), pct, fill = gi)) +
+  geom_col() +
+  geom_text(aes(label = paste0(pct, "%")), hjust = -0.2, size = ts) +
+  coord_flip() +
+  scale_y_continuous(limits = c(0, 112)) +
+  scale_fill_manual(values = c("GI cancer" = pal[2], "Other" = "grey70"),
+                    name = NULL) +
+  labs(x = NULL, y = "Hospital effect explained by surgeon volume (%)") +
+  theme(legend.position = "top")
+```
+
+## Esophagectomy: the surgeon effect persists
+•	Swedish national cohort, 1,335 patients
+•	High surgeon volume: mortality HR 0.78 (0.65-0.92)
+•	Hospital volume had no independent effect
+•	Pooled surgeon effect, hospital-adjusted: HR 0.91
+•	Pooled hospital effect, surgeon-adjusted: HR 1.01
+•	England: 3.4% lower odds of 30-day death per extra case
+•	No plateau up to about 30 cases per surgeon per year
+[@Derogar551; @Brusselaers1393]
+[@Mamidanna727]
+
+
+## Pancreatic resection: large but debated effect
+•	US sample, 3,581 resections: death 2.4% vs 6.4%
+•	High volume was defined as 5 or more per year
+•	Medicare PD, 12 or more per year: death 1.8% vs 4.7%
+•	OR 0.39 (0.23-0.66) after hospital adjustment
+•	Only 5.3% of surgeons reached 12 per year
+•	State data: hospital effect largely due to surgeon
+•	Trial emulation: 90-day difference under 1 point
+[@Eppsteiner635; @Sheetze203850]
+[@Nathan528; @Madencie221766]
+
+## Low- versus high-volume surgeons
+
+```{r}
+#| label: volume-bars
+#| fig-cap: "Mortality or failure to rescue by surgeon volume. Data: @Eppsteiner635; @Sheetze203850; @Buettner1004."
+d <- data.frame(
+  x = f(rep(c("Pancreatic resection:\nin-hospital death",
+              "Pancreatoduodenectomy:\noperative death",
+              "Liver resection:\nfailure to rescue"), each = 2)),
+  g = f(rep(c("Low-volume surgeon", "High-volume surgeon"), times = 3)),
+  y = c(6.4, 2.4, 4.7, 1.8, 11.1, 4.1))
+bar2(d, "Patients (%)")
+```
+
+
+## Stomach and liver: mixed signals
+•	Japan, 145,523 distal gastrectomies
+•	Crude death 1.6% (0-3 per year) vs 0.3% (51 or more)
+•	After adjustment only hospital volume remained
+•	England: 7.2% lower death odds per extra gastrectomy
+•	Liver: surgeon volume did not predict mortality
+•	Liver failure to rescue: 11.1%, 9.1%, 4.1%
+•	by low, intermediate and high surgeon volume
+[@Iwatsuki190; @Mamidanna727]
+[@Nathan528; @Buettner1004]
+
+## Colon and rectum: volume matters less for rectum
+•	Cochrane review, case-mix adjusted analyses
+•	High surgeon volume, operative death: OR 0.77
+•	High surgeon volume, 5-year survival: HR 0.88
+•	Hospital volume, operative death: OR 0.93 (0.84-1.04)
+•	Rectal cancer 5-year survival: HR 0.99 (0.86-1.14)
+•	Rectal permanent stoma: OR 0.75 (0.64-0.88)
+•	Glasgow: specialization, not volume, drove survival
+[@ArchampongCD005391; @McArdle610]
+
+## Volume is a blunt proxy for the surgeon
+•	Medicare surgeons who all met volume standards
+•	Complication rates still differed two-fold
+•	Esophagectomy complications: 28% to 55%
+•	Pancreatectomy complications: 16% to 35%
+•	Esophagectomy 90-day mortality: 3.5% to 9.3%
+•	PD mortality 1.2% to 8.4% among lower-volume surgeons
+•	Volume alone should not define surgeon quality
+[@Aquina4059; @Sheetze203850]
+
+## Spread among high-volume surgeons
+
+```{r}
+#| label: aquina-range
+#| fig-cap: "Best to worst adjusted rates among surgeons meeting volume standards. Data: @Aquina4059."
+d <- data.frame(
+  lab = c("Esophagectomy: complications",
+          "Pancreatectomy: complications",
+          "Proctectomy: complications",
+          "Esophagectomy: 90-day mortality"),
+  lo = c(28, 16, 16, 3.5),
+  hi = c(55, 35, 28, 9.3))
+rangeplot(d, "Adjusted rate (%)")
+```
+
+
+
+
+## Caveats on the volume literature
+•	Mostly administrative, observational data
+•	Selective referral and case mix can confound
+•	Target-trial emulation shrank the pancreatic effect
+•	Rising hospital volume explained 67% of the mortality
+•	fall for pancreatectomy, 32% for esophagectomy
+•	Thresholds and definitions vary between studies
+•	Surgeon and hospital volume are closely correlated
+[@Madencie221766; @Finks2128]
+
+
+# Specialization and training
+
+## The surgeon as a prognostic factor
+•	Glasgow, 645 patients, 13 consultants, 1974-1979
+•	Postoperative mortality ranged from 8% to 30%
+•	Anastomotic leak ranged from 0% to 25%
+•	10-year survival after cure: 20% to 63%
+•	Surgeon hazard ratios ranged from 0.56 to 2.03
+•	German study, 1,121 rectal patients:
+•	recurrence 4% to 55%; 5-year survival 57% to 85%
+•	Surgeon was an independent prognostic factor
+[@McArdle1501; @Hermanek559]
+
+## Range of outcomes across 13 surgeons
+
+
+```{r}
+#| label: mcardle-range
+#| fig-cap: "Lowest to highest surgeon-level result among 13 consultants. Data: @McArdle1501."
+d <- data.frame(
+  lab = c("Curative resection rate", "Postoperative mortality",
+          "Anastomotic leak", "Local recurrence",
+          "10-year survival (curative resection)"),
+  lo = c(40, 8, 0, 0, 20),
+  hi = c(76, 30, 25, 21, 63))
+rangeplot(d, "Patients (%)")
+```
+
+
+## Colorectal specialization
+•	Edmonton, 683 rectal patients, 52 surgeons
+•	Not colorectal-trained: local recurrence HR 2.5
+•	Fewer than 21 resections: local recurrence HR 1.8
+•	APR rate 27% (colorectal-trained) vs 47%
+•	Glasgow, 3,200 patients: cancer survival 72.7% vs 63.8%
+•	Non-specialist adjusted HR 1.35 (1.13-1.62)
+•	West of Scotland: specialist share 14.9% to 72.8%
+•	Specialization explained 18.9% of survival gain
+[@Porter157; @McArdle610]
+[@Oliphant1388]
+
+
+## Cochrane review: specialist and volume effects
+
+```{r}
+#| label: cochrane-forest
+#| fig-cap: "Pooled estimates; values below 1 favour specialist or high-volume surgeons. Data: @ArchampongCD005391."
+d <- data.frame(
+  lab = c("Specialist: 5-year survival (HR)",
+          "Specialist: operative mortality (OR)",
+          "Specialist: permanent stoma (OR)",
+          "Specialist: rectal local recurrence (HR, unadjusted)",
+          "High volume: operative mortality (OR)",
+          "High volume: 5-year survival (HR)",
+          "High volume: rectal 5-year survival (HR)"),
+  est = c(0.81, 0.74, 0.70, 0.55, 0.77, 0.88, 0.99),
+  lo  = c(0.71, 0.60, 0.53, 0.40, 0.66, 0.83, 0.86),
+  hi  = c(0.94, 0.91, 0.94, 0.75, 0.91, 0.93, 1.14),
+  grp = f(c(rep("Specialist surgeon", 4), rep("High-volume surgeon", 3))))
+forest(d, "Effect estimate (95% CI, log scale)")
+```
+
+
+## TME training programmes
+•	Heald series: 5-year local recurrence 4%
+•	Stockholm workshops, 5-year local recurrence:
+•	21.9% and 19.1% before, 8.2% after
+•	Permanent stoma fell from about 60% to 26.5%
+•	Cancer-specific survival HR 0.62 (0.49-0.80)
+•	Norway: TME use rose from 78% to 92%
+•	Norway: local recurrence 14.5% to 5.0% (1993-2010)
+•	Historical controls: radiotherapy and MRI also changed
+[@MacFarlane457; @Martling225]
+[@Wibe857; @Guren1714]
+
+
+## Local recurrence before and after TME training
+
+```{r}
+#| label: tme-training
+#| fig-cap: "Local recurrence before and after national TME training programmes. Data: @Martling225; @Guren1714."
+d <- data.frame(
+  x = f(c("Stockholm I\ntrial", "Stockholm II\ntrial",
+          "Stockholm\nTME project", "Norway\nearly years",
+          "Norway\nlate years")),
+  g = f(c("Before programme", "Before programme", "After programme",
+          "Before programme", "After programme")),
+  y = c(21.9, 19.1, 8.2, 14.5, 5.0))
+bar2(d, "Local recurrence (%)")
+```
+
+
+## Specialization beyond the rectum
+•	Review of cancer surgery: specialists did better
+•	in 25 of 27 studies
+•	Authors judged the evidence too weak for policy
+•	HPB: benefit was specific to the procedure done
+•	Volume of related procedures added no benefit
+•	Stomach: certified surgeons had lower mortality
+•	No randomized specialist-vs-generalist trial found
+[@Bilimoria1799; @Nathan528]
+[@Misawa4627]
+
+# Learning curves
+
+## Esophagectomy: proficiency gain and survival
+•	Sweden: 1,821 patients, 139 surgeons
+•	30-day mortality 7.9% to 3.1% after 15 cases
+•	1-year mortality 34.9% to 27.7%
+•	Long-term change points at 35 to 59 cases
+•	Involved margin 20.9% to 15.2% after 17 cases
+•	Reoperation 12.6% to 5.0% after 55 cases
+•	Node harvest kept rising without a plateau
+[@Markar1528]
+
+## Before and after the change point
+
+```{r}
+#| label: markar-bars
+#| fig-cap: "Esophagectomy outcomes before and after each proficiency change point. Data: @Markar1528."
+d <- data.frame(
+  x = f(rep(c("30-day mortality\n(15 cases)",
+              "1-year mortality\n(35-59 cases)",
+              "Involved margin\n(17 cases)",
+              "Reoperation\n(55 cases)"), each = 2)),
+  g = f(rep(c("Before change point", "After change point"), times = 4)),
+  y = c(7.9, 3.1, 34.9, 27.7, 20.9, 15.2, 12.6, 5.0))
+bar2(d, "Patients (%)")
+```
+
+
+## Minimally invasive esophagectomy
+•	Four European centres, 646 patients
+•	Learning curve length: 119 cases
+•	Anastomotic leak fell from 18.8% to 4.5%
+•	36 patients (10.1%) had a learning-associated leak
+•	Textbook outcome rose from 28% to 53%
+•	Operating time fell from 344 to 270 minutes
+•	The learning curve has a measurable patient cost
+[@vanWorkum88]
+
+## Pancreatoduodenectomy
+•	Open PD, first 60 vs second 60 cases per surgeon:
+•	positive or suspicious margin 30% to 8%
+•	Robotic PD, 200 cases: fistula 27.5% to 14.4%
+•	after 40 cases; operating time fell after 80
+•	LEOPARD-2: surgeons had done 20 or more cases
+•	Complication-related death 10% vs 2%
+•	RR 4.90 (0.59-40.44); trial stopped early
+[@Tseng694; @Boone416]
+[@vanHilst199]
+Stomach and liver
+•	Open D2 audit: plateau after 15 to 25 cases
+•	Dutch D1D2 trial: operative death 10% vs 4%
+•	At 15 years gastric cancer death 37% vs 48%
+•	Laparoscopic liver: learning curve 60 cases
+•	Conversion 15.5% to 3.4%; morbidity 17.2% to 3.4%
+•	Trained adopters matched pioneers after 46 cases
+[@Parikh1595; @Songun439]
+[@Vigano772; @Halls221]
+
+
+## Colorectal surgery and transanal TME
+•	Laparoscopic colorectal: 4,852 cases, 19 surgeons
+•	88 to 152 cases needed, depending on the endpoint
+•	Transanal TME in Norway: 157 patients
+•	Local recurrence 11.6% vs 2.4% in the registry
+•	Adjusted HR 6.71 (2.94-15.32)
+•	8 of 12 recurrences were multifocal
+•	The procedure was suspended nationally
+[@Miskovic1300; @Wasmuth121]
+
+
+## Cases needed to reach proficiency
+
+```{r}
+#| label: learning-range
+#| fig-cap: "Reported learning-curve lengths; endpoints differ between studies. Data: @Markar1528; @Parikh1595; @Halls221; @Vigano772; @Boone416; @Miskovic1300; @vanWorkum88."
+d <- data.frame(
+  lab = c("Open esophagectomy (30-day mortality)",
+          "Open D2 gastrectomy",
+          "Laparoscopic liver (trained adopters)",
+          "Laparoscopic liver (pioneers)",
+          "Robotic PD (operating time)",
+          "Laparoscopic colorectal resection",
+          "Minimally invasive esophagectomy (leak)"),
+  lo = c(15, 15, 46, 60, 80, 88, 119),
+  hi = c(15, 25, 46, 60, 80, 152, 119))
+rangeplot(d, "Cases per surgeon or centre")
+```
+
+
+# Technical skill
+
+## Video-rated skill: proof of concept
+•	Michigan: 20 bariatric surgeons, 10,343 patients
+•	One video each, rated by at least 10 peers
+•	Bottom vs top skill quartile:
+•	complications 14.5% vs 5.2%
+•	reoperation 3.4% vs 1.6%
+•	mortality 0.26% vs 0.05%
+•	Skill tracked volume: 53 vs 157 bypasses per year
+•	Not cancer surgery, but the conceptual foundation
+[@Birkmeyer1434]
+
+## Colectomy: skill and complications
+•	17 surgeons; one laparoscopic colectomy video each
+•	Scores ranged from 2.8 to 4.6 out of 5
+•	1,120 colectomies linked to registry outcomes
+•	Any complication: 20.6% (low) vs 15.5% (high)
+•	Reoperation: 7.2% vs 4.7%
+•	Death or serious morbidity: 21.4% vs 15.9%
+•	Skill explained 25.8% of complication variation
+•	No significant correlation with mortality
+[@Stulberg960]
+
+
+## Outcomes by skill quartile
+
+```{r}
+#| label: skill-quartiles
+#| fig-cap: "Bottom versus top skill quartile. Data: @Birkmeyer1434 (gastric bypass); @Stulberg960 (colectomy)."
+d <- data.frame(
+  study = f(rep(c("Gastric bypass", "Colectomy"), each = 6)),
+  x = f(rep(c("Any\ncomplication", "Reoperation", "Readmission",
+              "Any\ncomplication", "Reoperation",
+              "Death or serious\nmorbidity"), each = 2)),
+  g = f(rep(c("Bottom skill quartile", "Top skill quartile"), times = 6)),
+  y = c(14.5, 5.2, 3.4, 1.6, 6.3, 2.7,
+        20.6, 15.5, 7.2, 4.7, 21.4, 15.9))
+bar2(d, "Patients (%)") + facet_wrap(~study, scales = "free_x")
+```
+
+
+## Colon cancer: skill and survival
+•	609 colectomies for cancer, 15 surgeons
+•	5-year survival 60%, 55%, 79% by skill tercile
+•	High vs low skill: adjusted HR 0.31 (0.18-0.54)
+•	Stage III: HR 0.54 (0.30-0.95)
+•	Nodes examined 20.3 vs 23.9 (not significant)
+•	Adjuvant chemotherapy use was similar
+•	Caveat: 15 surgeons, one video per surgeon
+[@Brajcich127]
+
+## Five-year survival by skill tercile
+
+```{r}
+#| label: brajcich-bars
+#| fig-cap: "Five-year overall survival after colectomy for cancer by surgeon skill tercile. Data: @Brajcich127."
+d <- data.frame(x = f(c("Low skill", "Middle skill", "High skill")),
+                y = c(60, 55, 79))
+ggplot(d, aes(x, y, fill = x)) +
+  geom_col(width = 0.65, show.legend = FALSE) +
+  geom_text(aes(label = paste0(y, "%")), vjust = -0.4, size = ts) +
+  scale_fill_manual(values = pal) +
+  scale_y_continuous(limits = c(0, 100)) +
+  labs(x = "Surgeon skill tercile", y = "5-year overall survival (%)",
+       subtitle = "High vs low skill: adjusted HR 0.31 (95% CI 0.18 to 0.54)")
+```
+
+## Rectal cancer: skill and the TME specimen
+•	34 credentialed trial surgeons, 176 cases
+•	Skill groups: lower, interquartile, upper
+•	Mesorectal plane: 58.6%, 88.9%, 93.3%
+•	30-day morbidity: 50.0%, 55.3%, 23.3%
+•	Operating time: 290, 255, 178 minutes
+•	Node yield did not differ (16, 17, 17)
+•	Upper group operated on harder cases
+[@Curtis590]
+TME plane and morbidity by skill group
+#| label: curtis-bars
+#| fig-cap: "Specimen plane and morbidity by surgeon skill group in laparoscopic TME. Data: @Curtis590."
+d <- data.frame(
+  x = f(rep(c("Mesorectal\nplane", "Any 30-day\nmorbidity",
+              "Surgical\nmorbidity"), each = 3)),
+  g = f(rep(c("Lower quartile", "Interquartile", "Upper quartile"),
+            times = 3)),
+  y = c(58.6, 88.9, 93.3, 50.0, 55.3, 23.3, 28.1, 27.2, 3.3))
+bar2(d, "Patients (%)")
+
+Stomach, pancreas and esophagus
+•	Laparoscopic gastrectomy, 61 cases: low score
+•	predicted major complications, OR 6.49
+•	Robotic pancreatic anastomosis, 133 cases:
+•	fistula OR 0.82 per skill point (0.70-0.96)
+•	Dutch MIE, 15 hospitals, 970 patients:
+•	severe complications 18.7% vs 39.2%
+•	nodes 38.9 vs 26.2 (top vs bottom quartile)
+[@Fecso115; @Hogg482; @Ketele246556]
+Japan: certification by unedited video
+•	EnSSURE: 3,188 stage II-III rectal cancers
+•	Certified surgeon: complications aOR 0.68
+•	Conversion aOR 0.20; R0 resection aOR 2.10
+•	Overall survival HR 0.88, not significant
+•	Gastrectomy registry, non-certified surgeons:
+•	mortality aOR 1.92 (distal) and 2.23 (total)
+•	Short-term gains; survival benefit unproven
+[@Ichikawae160; @Misawa4627]
+Limits of the skill evidence
+•	Null study: 21 specialist colorectal surgeons
+•	Complications 17.5% vs 16.8% (bottom vs top)
+•	England: failing sign-off score, morbidity 25% vs 8.7%
+•	Median nodes 13 vs 18 with a failing score
+•	Raters can disagree on the same video
+•	Skill correlates with volume and training
+•	Survival link rests on one 15-surgeon study
+[@Kanters444; @Mackenzie991]
+[@Hogg482; @Brajcich127]
+Oncologic quality
+The specimen as a report card
+•	Plane, margins and node count are graded by pathology
+•	CR07: plane did not worsen with advancing stage
+•	This points to the surgeon, not only the tumour
+•	Pathologist grading predicted local recurrence
+•	The surgeon's own grading did not
+•	Feedback during CR07: CRM involvement 21% to 10%
+[@Quirke821; @Kitze181607]
+Rectum: plane of surgery and margin
+•	CR07, 1,156 patients: mesorectal plane in 52%
+•	3-year local recurrence 4%, 7%, 13% by plane
+•	Involved margin: local recurrence 17% vs 6%
+•	Mesorectal plane plus radiotherapy: 1%
+•	Dutch trial: incomplete mesorectum in 24%
+•	Recurrence 36.1% vs 20.3%
+•	German trial: muscularis plane HR 4.19 (1.94-9.05)
+[@Quirke821; @Nagtegaal1729]
+[@Kitze181607]
+Local recurrence by plane of surgery
+#| label: plane-bars
+#| fig-cap: "Three-year local recurrence by plane of surgery in two randomized trials. Data: @Quirke821; @Kitze181607."
+d <- data.frame(
+  x = f(rep(c("Mesorectal", "Intramesorectal", "Muscularis propria"),
+            times = 2)),
+  g = f(rep(c("MRC CR07", "CAO/ARO/AIO-04"), each = 3)),
+  y = c(4, 7, 13, 3.2, 4.8, 12.0))
+bar2(d, "3-year local recurrence (%)")
+
+Margin involvement varies by surgeon and hospital
+•	Leeds, 608 patients: involved margin in 28.2%
+•	Local recurrence 38.2% vs 10.0%
+•	Rates fell for 2 specialist surgeons, not others
+•	US database, 16,619 patients: involved margin 17.2%
+•	Dutch audit: involved margin 14.2% to 5.6%
+•	Margin reporting rose from 52.7% to 94.2%
+[@Birbeck449; @Rickles891]
+[@Gietelink1111]
+Colon: complete mesocolic excision
+•	Erlangen CME vs Leeds standard specimens
+•	Denmark, 364 CME vs 1,031 conventional resections
+•	4-year disease-free survival 85.8% vs 75.9%
+•	Hazard ratio 0.44 (stage II) and 0.64 (stage III)
+•	Retrospective data; technique varies by surgeon
+[@West272; @Bertelsen161]
+CME versus standard specimens
+Measure	CME	Standard
+Mesocolic plane	92%	40%
+Lymph nodes (number)	30	18
+Tumour to high tie	131 mm	90 mm
+
+: Erlangen CME versus Leeds standard specimens [@West272]
+Lymph node yield: a team metric
+•	Intergroup trial, 3,411 colon cancers
+•	Survival rose with the number of nodes examined
+•	New York State, 12,332 colectomies
+•	Fewer than 12 nodes in 32%
+•	Clustering variance: surgeon 8%, pathologist 23%,
+•	hospital 70%
+•	Node count reflects the whole team
+[@LeVoyer2912; @Becerra1299]
+Who drives inadequate node counts?
+#| label: node-variance
+#| fig-cap: "Share of clustering variance in suboptimal lymph node examination after colectomy. Data: @Becerra1299."
+d <- data.frame(x = f(c("Surgeon", "Pathologist", "Hospital")),
+                y = c(8, 23, 70))
+ggplot(d, aes(x, y, fill = x)) +
+  geom_col(width = 0.65, show.legend = FALSE) +
+  geom_text(aes(label = paste0(y, "%")), vjust = -0.4, size = ts) +
+  scale_fill_manual(values = pal) +
+  scale_y_continuous(limits = c(0, 80)) +
+  labs(x = NULL, y = "Share of clustering variance (%)")
+
+Stomach and esophagus: lymphadenectomy
+•	Dutch D1D2: local recurrence 12% (D2) vs 22% (D1)
+•	Gastric cancer death 37% vs 48% at 15 years
+•	Price paid: operative mortality 10% vs 4%
+•	33 gastro-esophageal trials reviewed for quality:
+•	locoregional recurrence 1.1% to 46.2% across arms
+•	Dutch audit: 15 or more nodes rose to about 73%
+•	Esophagectomy node harvest rises with experience
+[@Songun439; @Markare23]
+[@Busweiler1855; @Markar1528]
+Pancreas and liver: margins
+•	Pancreatic R1 rate depends on the pathology protocol
+•	Standardized protocol: R1 found in 85%
+•	Open PD: margin positivity 30% to 8% with experience
+•	Surgeon-level margin studies were not identified
+•	Interpret margin rates with the protocol in mind
+[@Verbeke1232; @Tseng694]
+Reducing variability
+Audit and feedback
+•	Dutch upper GI audit, 9,862 patients
+•	Esophagectomy mortality 4.2% to 2.5%
+•	Gastrectomy mortality 7.1% to 4.3%
+•	No sign of risk-averse patient selection
+•	Dutch colorectal audit: involved margin 14.2% to 5.6%
+•	French cluster trial of control-chart feedback:
+•	major adverse events OR 0.89 (0.83-0.96)
+[@Voeten866; @Gietelink1111]
+[@Duclosm3840]
+National audit: first versus latest years
+#| label: audit-bars
+#| fig-cap: "Outcomes in the first and latest years of Dutch national audits. Data: @Gietelink1111; @Voeten866."
+d <- data.frame(
+  x = f(rep(c("Involved margin\n(rectum)", "Mortality\n(esophagectomy)",
+              "Mortality\n(gastrectomy)"), each = 2)),
+  g = f(rep(c("First audit years", "Latest audit years"), times = 3)),
+  y = c(14.2, 5.6, 4.2, 2.5, 7.1, 4.3))
+bar2(d, "Patients (%)")
+
+Centralization
+•	Netherlands PD: hospitals 48 to 30
+•	Mortality 9.8% to 5.1%
+•	England esophagogastric: units 113 to 43
+•	30-day mortality 7.4% to 2.5%
+•	Dutch regional esophagectomy: mortality 12% to 4%
+•	Policy meta-analysis: OR 0.68 (0.54-0.85)
+•	Mostly uncontrolled before-and-after comparisons
+[@deWilde404; @Varagunam524]
+[@Wouters1789; @Grilli289]
+Mortality before and after centralization
+#| label: central-bars
+#| fig-cap: "Postoperative mortality before and after centralization. Data: @deWilde404; @Varagunam524; @Wouters1789; @Simunovic2537."
+d <- data.frame(
+  x = f(rep(c("PD,\nNetherlands", "Esophagogastric,\nEngland",
+              "Esophagectomy,\nDutch region", "Pancreas,\nOntario",
+              "Pancreas,\nQuebec"), each = 2)),
+  g = f(rep(c("Before", "After"), times = 5)),
+  y = c(9.8, 5.1, 7.4, 2.5, 12, 4, 10.4, 2.2, 7.2, 9.8))
+bar2(d, "Postoperative mortality (%)")
+
+Centralization: limits and trade-offs
+•	Ontario and Quebec centralized to a similar degree
+•	Mortality 10.4% to 2.2% vs 7.2% to 9.8%
+•	England: volume explained only part of the gain
+•	Netherlands: resection rate 10.7% to 15.3%
+•	Travel distance rose 72% (esophagus), 40% (pancreas)
+•	Two-fold spread persists among high-volume surgeons
+[@Simunovic2537; @Varagunam524]
+[@Gooiker1000; @Stitzenberg4671]
+[@Aquina4059]
+Structured training and credentialing
+•	English laparoscopic colorectal programme (LAPCO):
+•	30-day mortality change -1.6% (-3.4 to -0.2)
+•	Low rectal cancer programme: 147 of 164 teams trained
+•	No patient-outcome data published for that programme
+•	Korean trial: 12 of 27 surgeons passed video review
+•	Trials with credentialing reported lower mortality
+[@Hanna1149; @Moran173]
+[@Han315; @Markare23]
+Coaching and rescue
+•	Michigan peer coaching (bariatric surgeons):
+•	complications RR 0.91 (0.64-1.17); no clear change
+•	operating time shorter by 14.0 minutes
+•	No GI cancer coaching outcome trial was identified
+•	Dutch rescue algorithm after pancreatic resection:
+•	90-day mortality 3% vs 5%; RR 0.42 (0.19-0.92)
+•	Low surgeon volume: more failure to rescue (liver)
+[@Greenberg1034; @Smits1867]
+[@Buettner1004]
+Participation alone is not enough
+•	Quality registry participation: mortality RR 0.96
+•	(0.89-1.03) in a controlled comparison
+•	Mandated checklists in Ontario: mortality OR 0.91
+•	(0.80-1.03)
+•	Coaching: no measurable fall in complications
+•	Measurement needs active implementation to work
+[@Osborne496; @Urbach1029]
+[@Greenberg1034]
+Strategies compared
+#| label: strategy-forest
+#| fig-cap: "Reported effect estimates; outcomes and designs differ and are not directly comparable. Data: @Osborne496; @Urbach1029; @Greenberg1034; @Duclosm3840; @Grilli289; @Smits1867."
+d <- data.frame(
+  lab = c("Registry participation: mortality (RR)",
+          "Mandated checklist: mortality (OR)",
+          "Peer coaching: complications (RR)",
+          "Control-chart feedback: adverse events (OR)",
+          "Centralization policies: mortality (OR)",
+          "Rescue algorithm: 90-day mortality (RR)"),
+  est = c(0.96, 0.91, 0.91, 0.89, 0.68, 0.42),
+  lo  = c(0.89, 0.80, 0.64, 0.83, 0.54, 0.19),
+  hi  = c(1.03, 1.03, 1.17, 0.96, 0.85, 0.92),
+  grp = f(c(rep("95% CI includes 1", 3), rep("95% CI excludes 1", 3))))
+forest(d, "Effect estimate (95% CI, log scale)")
+
+Synthesis
+Strongest surgeon-level signals by site
+Site	Signal	Sources
+Esophagus	Volume; learning curve	[@Derogar551; @Markar1528]
+Stomach	D2 training; certification	[@Songun439; @Misawa4627]
+Pancreas	Volume; anastomosis skill	[@Sheetze203850; @Hogg482]
+Liver	Rescue; learning curve	[@Buettner1004; @Vigano772]
+Colon	Skill; mesocolic plane	[@Brajcich127; @Bertelsen161]
+Rectum	Specialization; TME plane	[@ArchampongCD005391; @Quirke821]
+
+Implications for the multidisciplinary team
+•	Ask who will operate, not only where
+•	Review plane, margin and node count for each case
+•	Feed pathology grading back to the surgeon
+•	Radiotherapy adds to, not replaces, a good plane
+•	Introduce new techniques with proctoring and audit
+•	Build rescue pathways for major complications
+•	Treat node count as a shared team metric
+[@Quirke821; @Wasmuth121; @Smits1867]
+Key messages
+•	Surgeons differ, even within high-volume hospitals
+•	Volume and specialization explain only part of this
+•	Learning curves carry measurable patient harm
+•	Rated skill tracks complications and specimen quality
+•	Plane and margin link the surgeon to recurrence
+•	Audit, training and centralization have helped
+•	Passive measurement and mandates have not
+Limits of the evidence
+•	Nearly all studies are observational
+•	Surgeon, team and hospital effects are entangled
+•	Skill studies include few surgeons and single videos
+•	Before-and-after designs ignore secular trends
+•	Survival effects of skill need confirmation
+•	Thresholds for volume and proficiency vary widely
+References {.allowframebreaks .scrollable .smaller}
+:::: {.content-visible when-format="pptx"}
+The full reference list is in the accompanying
+bibliography file; it is too long for one slide.
+::::
+:::: {.content-visible unless-format="pptx"}
+::: {#refs}
+:::
+::::
