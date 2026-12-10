@@ -177,7 +177,7 @@ Most residents meet these tumors as a pathology surprise a week after a routine 
 ## The appendicitis connection
 
 | **Study** | **Population** | **Neoplasm rate** |
-|------------------|-----------------------------|--------------------------|
+|----|----|----|
 | Peri-APPAC RCT (Mällinen et al. 2019) | Periappendicular abscess, interval appendectomy vs MRI follow-up; stopped early | 20% overall; 29% in patients over 40; all neoplasms in patients over 40 |
 | Finnish cohort (Salminen et al. 2025) | 6,165 with appendicitis | Abscess 14.3% vs uncomplicated 1.5% vs complicated without abscess 2.4% |
 | Meta-analysis (Wu et al. 2026) | 12 studies, 1,340 interval appendectomies | 12.2% pooled; under 40: 2.1%; 40 or older: 15.2% |
@@ -212,7 +212,7 @@ NCCN lists the WHO categories as serrated lesions and polyps, mucinous neoplasm,
 ## Terminology you will see in old and new reports
 
 | **Older term** | **Current term** |
-|--------------------------------------|----------------------------------|
+|----|----|
 | Mucinous cystadenoma, mucinous tumor of uncertain malignant potential | LAMN (low-grade appendiceal mucinous neoplasm) |
 | (no prior equivalent) | HAMN: non-infiltrative, high-grade cytology |
 | Disseminated peritoneal adenomucinosis (DPAM) | Low-grade mucinous carcinoma peritonei |
@@ -231,7 +231,7 @@ The PSOGI modified Delphi consensus (Carr et al. 2016) standardized this languag
 ## Staging essentials (AJCC, as reproduced in NCCN)
 
 | **Category** | **Definition** |
-|-----------------|-------------------------------------------------------|
+|----|----|
 | Tis(LAMN) | LAMN confined to the muscularis propria; T1 and T2 do not apply to LAMN |
 | T3 | Through muscularis propria into subserosa or mesoappendix |
 | T4a | Visceral peritoneum involved, including acellular mucin or mucinous epithelium on the serosa |
@@ -362,7 +362,7 @@ The diagram is a teaching summary of the NCCN algorithm for localized disease (N
 ## Who develops pseudomyxoma after a "localized" LAMN?
 
 | **Feature** | **Peritoneal recurrence or progression** | **Source** |
-|---------------------------|---------------------------|------------------|
+|----|----|----|
 | All localized LAMN (n = 217) | 3.2% at median 51 months | Baumgartner et al. 2021 |
 | Perforation vs none | 15.2% vs 0% | Baumgartner et al. 2021 |
 | Extra-appendiceal acellular mucin vs none | 10.2% vs 1.2% | Baumgartner et al. 2021 |
@@ -379,7 +379,7 @@ NCCN draws the same line: extra-appendiceal acellular mucin is low risk for diss
 ## Positive margin and perforation: guidelines differ
 
 | **Scenario** | **NCCN v1.2027** | **ASCRS 2025** | **PSM Consortium 2025** | **PSOGI** |
-|--------------|--------------|----------------|--------------|--------------|
+|----|----|----|----|----|
 | Positive margin, LAMN | Consider cecal cuff resection | Microscopically positive margin in non-perforated LAMN does not predict recurrence; no further treatment | Re-resect only for viable epithelium at the margin; most conservative option | Cecectomy or ileocecectomy |
 | Perforation, no peritoneal disease | Risk factor; closer surveillance | Surveillance | Cytoreduction only for cellular disease or disease beyond the periappendiceal region | May consider cytoreduction and HIPEC |
 
@@ -404,7 +404,7 @@ The first step for any HAMN is expert pathology review to exclude infiltrative a
 ## Surveillance after resection (NCCN Appendiceal v1.2027)
 
 |   | **Resected localized LAMN/HAMN** | **Resected metastatic, no high-grade deposits** |
-|-----------------|----------------------------|---------------------------|
+|----|----|----|
 | History and exam | Every 6 to 12 months for 2 years, then annually up to 10 years | Every 6 months for 2 years, then annually up to 10 years |
 | CEA, CA 19-9, CA-125 | Every 6 to 12 months for 2 years, then annually up to 10 years | Same |
 | Imaging | Abdomen/pelvis CT or MRI every 6 to 12 months for 2 years, then every 12 to 24 months up to 10 years | Chest/abdomen/pelvis CT or MRI every 6 months for 2 years, then every 12 months up to 10 years |
@@ -512,7 +512,7 @@ NCCN emphasizes individualizing the extent of surgery, with organ preservation. 
 ## Outcomes of cytoreduction with HIPEC in pseudomyxoma
 
 | **Series** | **n** | **Survival** | **Morbidity and mortality** |
-|-----------------|-----------------|----------------------|-----------------|
+|----|----|----|----|
 | PSOGI registry (Chua et al. 2012) | 2,298 at 16 centers | Median OS 16.3 years; 10-year OS 63%; 15-year OS 59%; median PFS 8.2 years | Mortality 2%; major complications 24% |
 | Basingstoke (Chandrakumaran et al. 2023) | 1,102 complete cytoreductions with HIPEC | Median OS 16.5 years; 5-year OS 80.2% | Clavien-Dindo III to IV 8.9%; 30-day mortality 0.82% |
 
@@ -525,7 +525,7 @@ These are the numbers behind the statement that cytoreduction with HIPEC is the 
 ## Grade and cellularity drive long-term outcome
 
 | **Peritoneal histology (PSOGI)** | **10-year OS after cytoreduction and HIPEC** |
-|----------------------------------|--------------------------------------|
+|----|----|
 | Acellular mucin | 89.6% |
 | Low-grade mucinous carcinoma peritonei | 63.2% |
 | High-grade mucinous carcinoma peritonei | 40.1% |
@@ -585,7 +585,7 @@ flowchart LR
 ```
 
 |   | **Open ("coliseum")** | **Closed** |
-|-----------------|-----------------------------|---------------------------|
+|----|----|----|
 | Setup | Skin edges suspended on a retractor; perfusate stirred by hand | Skin closed watertight around catheters; abdomen agitated externally |
 | Advantage | Uniform distribution | Less heat loss; less staff exposure |
 | Outcomes | No demonstrated difference (Gaertner et al. 2025; van Stein et al. 2021) | Severe complications 14% open vs 13% closed (Hassan et al. 2023) |
@@ -601,7 +601,7 @@ Perfusion typically runs 60 to 120 minutes in appendiceal protocols. Anesthesia 
 ## Regimens used in appendiceal disease
 
 | **Regimen** | **Dose and schedule** | **Source** |
-|----------------------|-------------------------------|-------------------|
+|----|----|----|
 | Mitomycin C, fixed dose | 40 mg, closed technique, 120 minutes | Levine et al. 2018 |
 | Mitomycin C, body-surface dosing | 35 mg/m² at 41 to 42 °C | Kusamura, Bhatt, et al. 2024 |
 | Mitomycin C, low dose | 10 mg/m², 60 minutes at 42 to 43 °C | Milovanov et al. 2026 |
@@ -620,7 +620,7 @@ Doses here come from trials and consensus documents, not from NCCN. The variatio
 **PSOGI registry, propensity-weighted (Kusamura et al. 2021)**: 1,924 patients with appendiceal pseudomyxoma; 1,548 cytoreduction with HIPEC vs 376 cytoreduction alone
 
 | **Group** | **5-year OS, CRS alone vs CRS + HIPEC** | **Weighted HR** |
-|------------------|---------------------------------|----------------------|
+|----|----|----|
 | Overall | 46.2% vs 57.8% | 0.65 (95% CI 0.50 to 0.83) |
 | CC-0/1 | 71.4% vs 77.4% | 0.58 |
 | CC-2/3 | 16.1% vs 28.4% | 0.66 |
@@ -658,7 +658,7 @@ The primary endpoint was hematologic toxicity, and the trial was not powered for
 ## Colorectal HIPEC trials: relevant, but not the same disease
 
 | **Trial** | **Design** | **Result** |
-|------------------|--------------------------------|----------------------|
+|----|----|----|
 | PRODIGE 7 (Quénet et al. 2021) | 265 patients, colorectal peritoneal metastases; cytoreduction with or without oxaliplatin 460 mg/m² (360 closed) for 30 minutes | Median OS 41.7 vs 41.2 months (HR 1.00); grade 3 or higher events at 60 days 26% vs 15% |
 | PROPHYLOCHIP (Goéré et al. 2020) | 150 high-risk patients; second-look surgery plus oxaliplatin HIPEC vs surveillance | 3-year DFS 44% vs 53% |
 | COLOPEC (Zwanenburg et al. 2024) | 202 patients, T4 or perforated colon cancer; adjuvant oxaliplatin HIPEC | 5-year OS 69.6% vs 70.9% |
@@ -681,7 +681,7 @@ ASCRS 2025 explicitly notes that PRODIGE 7 enrolled colorectal, not appendiceal,
 **Drug-specific**
 
 | **Agent** | **Signature toxicity** | **Data** |
-|-----------------|----------------------|---------------------------------|
+|----|----|----|
 | Mitomycin C | Neutropenia, around postoperative days 5 to 10 | 39% overall; women 57.6% vs men 21.3% (Lambert et al. 2009) |
 | Oxaliplatin | Hemorrhage | 15.7% vs 2.6% with other drugs (Charrier et al. 2016) |
 | Cisplatin | Acute kidney injury | 30.7% without vs 6.5% with sodium thiosulfate (Kurreck et al. 2022) |
@@ -717,7 +717,7 @@ In high-grade appendiceal disease, PCI did not predict survival once cytoreducti
 ## What the guidelines say about HIPEC
 
 | **Body** | **Position** |
-|-----------------|-------------------------------------------------------|
+|----|----|
 | NCCN v1.2027 | CRS/IPC recommended for low-grade (and select high-grade) mucinous tumors; algorithms state "CRS ± IPC"; mitomycin C most commonly used |
 | ASCRS 2025 | Cytoreduction: strong recommendation, moderate-quality evidence. Intraperitoneal chemotherapy may reduce peritoneal recurrence; effect on overall survival not established; added cost and toxicity |
 | PSM Consortium 2025 | Consider intraperitoneal chemotherapy with optimal cytoreduction; mitomycin C most widely used; PIPAC only in trials |
@@ -745,7 +745,7 @@ A randomized comparison of mitomycin HIPEC with early postoperative floxuridine 
 **NCCN:** most patients with adenocarcinoma should be recommended for right hemicolectomy with lymphadenectomy; it may not be needed for well-differentiated histology on the prior appendectomy
 
 | **Nodal positivity** | **Rate** | **Source** |
-|--------------------------------|----------------------|------------------|
+|----|----|----|
 | Signet ring cell | 47.4% | Webb et al. 2021 |
 | Non-mucinous | 28.8% | Webb et al. 2021 |
 | Goblet cell adenocarcinoma | 21.9% | Webb et al. 2021 |
@@ -806,7 +806,7 @@ Teaching summary of the NCCN algorithm (NCCN Appendiceal v1.2027)
 ## High-grade and signet ring disease: what cytoreduction achieves
 
 | **Series** | **Population** | **Outcome** |
-|------------------|----------------------|--------------------------------|
+|----|----|----|
 | Votanopoulos et al. 2018 | 521 high-grade, 3 centers | Complete cytoreduction in 50%: median OS 6.1 years; 5-year OS 51.7% |
 | Munoz-Zuluaga et al. 2019 | High-grade without vs with signet ring cells | 5-year OS 64% vs 25%; median 7.5 vs 2.2 years |
 | Levinsky et al. 2020 | 125 with signet ring cells of 514 | Median OS 32.0 vs 91.4 months without signet ring cells |
@@ -860,7 +860,7 @@ No study shows that oophorectomy itself improves survival; the recommendation re
 - Location: tip 67%, body 24%, base 9%; size under 1 cm in 62%, 1 to 2 cm in 30%, over 2 cm in 8%; 91% grade 1 (Rault-Petit et al. 2019)
 
 | **AJCC T** | **Definition (NCCN Neuroendocrine v2.2026)**                   |
-|-----------------|-------------------------------------------------------|
+|------------|----------------------------------------------------------------|
 | T1         | 2 cm or smaller                                                |
 | T2         | Over 2 cm, up to 4 cm                                          |
 | T3         | Over 4 cm, or subserosal invasion, or mesoappendix involvement |
@@ -925,7 +925,7 @@ When extended surgery is needed in children and young adults, ENETS 2023 accepts
 ## One slide to remember
 
 | **Histology** | **Primary operation** | **Nodal risk** | **Peritoneal disease** | **Systemic therapy** |
-|--------------|----------------|--------------|--------------|--------------|
+|----|----|----|----|----|
 | LAMN | Appendectomy to negative margins | Essentially none | CRS ± intraperitoneal chemotherapy by cellularity and extent | Responds poorly |
 | HAMN | Appendectomy to negative margins after expert review; hemicolectomy debated | None found in available series | As LAMN; high-grade deposits follow the adenocarcinoma pathway | Limited data |
 | Adenocarcinoma | Right hemicolectomy for most | About 20 to 47% by subtype | Systemic therapy first (preferred), then CRS ± IPC if suitable | Considered; grade-dependent |

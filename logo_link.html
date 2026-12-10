@@ -1,0 +1,14 @@
+<script>
+window.document.addEventListener("DOMContentLoaded", function () {
+  const logo = document.querySelector(".reveal .slide-logo");
+  if (!logo) return;
+
+  const link = document.createElement("a");
+  link.href = "https://example.com";
+  link.target = "_blank";
+  link.rel = "noopener";
+
+  logo.replaceWith(link);
+  link.appendChild(logo);
+});
+</script>
