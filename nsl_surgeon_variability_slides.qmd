@@ -49,7 +49,7 @@ pptx:
     reference-doc: talks.pptx
 ---
 
-```{r, setup}
+```{r, setup_ggplot}
 library(ggplot2)
 ```
 
